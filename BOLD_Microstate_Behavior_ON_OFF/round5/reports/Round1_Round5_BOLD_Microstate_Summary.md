@@ -470,10 +470,10 @@ $$
 每名患者贡献一个影像变化值（ON 减 OFF）和一个临床改善值。持续时间和转移概率配绝对减分，占用率配相对改善率。Spearman 检验比较两列数值的排名是否同向或反向变化，再按原先规定的比较范围做 BH 校正。
 
 $$
-\rho_s=\operatorname{corr}\bigl(\operatorname{rank}(\Delta X),\operatorname{rank}(Y)\bigr)
+\rho_s=\mathrm{corr}\left(\mathrm{rank}(\Delta X),\mathrm{rank}(Y)\right)
 $$
 
-**符号**　$`\Delta X`$ 是各患者某一影像指标的 ON 减 OFF 差值，$`Y`$ 是同一批患者逐人对应的绝对减分或改善率。$`\operatorname{rank}`$ 表示分别给两列数值排名，并列值取平均名次。$`\operatorname{corr}`$ 是两列名次的 Pearson 相关，所得 $`\rho_s`$ 就是 Spearman 相关系数。
+**符号**　$`\Delta X`$ 是各患者某一影像指标的 ON 减 OFF 差值，$`Y`$ 是同一批患者逐人对应的绝对减分或改善率。$`\mathrm{rank}`$ 表示分别给两列数值排名，并列值取平均名次。$`\mathrm{corr}`$ 是两列名次的 Pearson 相关，所得 $`\rho_s`$ 就是 Spearman 相关系数。
 
 ### 实验结果
 
