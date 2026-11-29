@@ -25,127 +25,116 @@ HC 指健康对照。本队列有 15 名 HC 提供影像参照，WEiDA 原论文
 
 ### 1.2 微状态怎么计算
 
-**方法流程：** 将 BOLD 信号转换为 78 个脑区的时间序列，计算 GFP 峰值，使用五折折外训练生成四张空间模板，逐帧解码并统一状态编号，最后提取时间动力学指标。
+一帧是一个时刻的脑图，一张模板描述 78 个脑区反复出现的一种信号分布。M1 到 M4 是四种模板的编号，微状态序列记录每个有效时刻被分给哪一种模板。
 
-M1–M4 是四种 78 维**空间模式**；每次扫描对每帧分配一个状态标签，标签随时间的变化才是微状态序列。空间模板整体反号不影响极性不敏感的匹配结果。
+#### 第一步　提取 78 个脑区的信号
 
-#### 第一步　提取 78 个 ROI 的 BOLD 时间序列
+每隔 2.1 秒取一帧已按 0.01–0.08 Hz 预处理的 BOLD 图像，按 AAL 图谱分别求 78 个脑区的体素平均信号。
 
-对预处理后的 BOLD 影像按 AAL78 图谱提取各 ROI 的体素均值，之后沿用冻结流程中的 0.01–0.08 Hz 信号口径、去趋势和标准化。
+```math
+x_{t,r}=\frac{1}{|V_r|}\sum_{v\in V_r}b_{t,v}
+```
 
-$$
-x_{t,r}=\frac{1}{|V_r|}\sum_{v\in V_r}b_{t,v},
-\qquad X=(x_{t,r})\in\mathbb{R}^{T\times78}
-$$
+**符号**　$`t`$ 是帧号，$`r`$ 是脑区编号，$`V_r`$ 是该区的体素集合，$`|V_r|`$ 是体素数。$`b_{t,v}`$ 是帧 $`t`$ 中体素 $`v`$ 的信号，$`x_{t,r}`$ 是该区在这一帧的平均信号。将这些值按帧和脑区排列，就得到 $`T\times78`$ 的矩阵，$`T`$ 是原扫描帧数。
 
-**符号：** $t$ 是帧号，$r\in\{1,\ldots,78\}$ 是脑区编号，$V_r$ 是该脑区的体素集合，$b_{t,v}$ 为体素信号，$x_{t,r}$ 为 ROI 均值，$T$ 为扫描时间点数。TR 为 2.1 秒。此式表示 ROI 提取，不意味着重新滤波已滤波的体素图像。
+#### 第二步　挑出脑区间差异突出的帧
 
-#### 第二步　计算 GFP 并选择峰值帧
+对每个脑区去趋势并按时间标准化，再选出脑区间差异严格高于前后相邻有效帧的时刻作为训练峰值。
 
-对每个 ROI 在有效连续段内去趋势、在扫描内按时间标准化为 $y_{t,r}$，计算一帧的空间标准差，仅选取严格高于前后相邻有效帧的局部峰用于训练。
+```math
+g_t=\sqrt{\frac{1}{78}\sum_{r=1}^{78}\left(y_{t,r}-\bar y_t\right)^2}
+```
 
-$$
-\begin{aligned}
-\bar y_t&=\frac{1}{78}\sum_{r=1}^{78}y_{t,r},\\
-g_t&=\sqrt{\frac{1}{78}\sum_{r=1}^{78}(y_{t,r}-\bar y_t)^2},\\
-t\in\mathcal T_{\mathrm{peak}}
-&\iff g_t>g_{t-1}\ \text{且}\ g_t>g_{t+1}.
-\end{aligned}
-$$
+**符号**　$`y_{t,r}`$ 是脑区 $`r`$ 在帧 $`t`$ 的标准化信号，$`\bar y_t`$ 是这一帧 78 个脑区的均值。$`g_t`$ 是这一帧的空间总体标准差，即全局场功率（GFP）。
 
-**符号：** $\bar y_t$ 是该帧的 ROI 空间均值，$g_t$ 为全局场功率（GFP），$\mathcal T_{\mathrm{peak}}$ 为峰值时间点集合。前后两帧必须属于同一连续有效段。
+#### 第三步　用训练组的峰值帧学习四张模板
 
-#### 第三步　从峰值帧训练四张空间模板
+按受试者分五折，同一患者的 ON 和 OFF 放在同一折，每轮只用另外四折的峰值帧拟合四张模板，保留总体得分最高的一套。
 
-对每个峰值脑图进行空间去均值与 L2 归一化，以空间相关系数平方和 GFP 峰权重衡量模板拟合，并将同一患者的 ON/OFF 放在同一留出折。
+```math
+Q=\frac{\sum_{m=1}^{M}a_m\max_{1\le k\le4}c_{m,k}^{2}}{\sum_{m=1}^{M}a_m}
+```
 
-$$
-\begin{aligned}
-\widetilde{\boldsymbol y}_t
-&=\frac{\boldsymbol y_t-\bar y_t\boldsymbol 1}
-{\|\boldsymbol y_t-\bar y_t\boldsymbol 1\|_2},\\
-c_{m,k}&=\operatorname{corr}
-(\widetilde{\boldsymbol y}_m,\boldsymbol M_k),\\
-Q&=\frac{\displaystyle\sum_{m=1}^{M}a_m\max_{1\le k\le4}c_{m,k}^{\,2}}
-{\displaystyle\sum_{m=1}^{M}a_m}.
-\end{aligned}
-$$
+**符号**　$`m`$ 是训练峰的序号，$`M`$ 是训练峰总数，$`k`$ 是模板编号。$`c_{m,k}`$ 是峰值图与模板的空间相关系数，每帧取四个相关平方中的最大值。$`a_m`$ 是该峰的训练权重，$`Q`$ 是所有峰加权平均后的匹配得分。
 
-**符号：** $\boldsymbol M_k\in\mathbb R^{78}$ 为第 $k$ 张空间模板，$m$ 为峰值帧编号，$M$ 为训练峰值总数，$c_{m,k}$ 为 Pearson 空间相关，$a_m$ 为训练权重。每位受试者的总训练权重为 1，同一患者的 ON/OFF 各占 0.5，再分配给峰值帧。$Q$ 是加权拟合分数，相关平方使模板整体正负号不改变得分。
+#### 第四步　给留出扫描的有效帧标上状态
 
-#### 第四步　使用动态规划逐帧解码
+在留出扫描的共同有效窗内，逐段选择与四张模板匹配最好、同时计入每次切换代价的标签序列。
 
-对留出扫描的每个连续有效块，联合最小化逐帧模板拟合误差与状态切换惩罚，得到该块的最优标签序列。
+```math
+L_B(z)=\sum_{t\in B}w_t\left(1-c_{t,z_t}^{2}\right)+0.04\cdot S_B(z)
+```
 
-$$
-\begin{aligned}
-\boldsymbol z_B^{\,*}
-&=\underset{\boldsymbol z_B\in\{1,2,3,4\}^{|B|}}{\arg\min}L_B(\boldsymbol z_B),\\
-L_B(\boldsymbol z_B)
-&=\sum_{t\in B}w_t(1-c_{t,z_t}^{\,2})
-+\lambda\!\!\sum_{\substack{t\in B\\t-1\in B}}
-\mathbf1(z_t\ne z_{t-1}),\\
-w_t&=\frac{g_t^2}
-{\displaystyle\frac{1}{F}\sum_{u\in\mathcal T_{\mathrm{valid}}}g_u^2},
-\qquad\lambda=0.04.
-\end{aligned}
-$$
+**符号**　$`B`$ 是一个连续有效段，$`z`$ 是一条候选序列，$`z_t`$ 是帧 $`t`$ 的候选标签。$`c_{t,z_t}`$ 是该帧与候选模板的空间相关，$`w_t`$ 是由该帧 GFP 平方得到的权重。$`S_B(z)`$ 是段内切换次数，0.04 是每次切换的固定代价。动态规划选择总代价 $`L_B(z)`$ 最低的序列。
 
-**符号：** $B$ 是连续有效时间块，$z_t\in\{1,2,3,4\}$ 是候选状态标签，$c_{t,z_t}$ 为该帧与所选模板的空间相关，$w_t$ 为本扫描 GFP 平方归一化权重，$F$ 是有效帧数。指示函数 $\mathbf1(\cdot)$ 在相邻标签不同时为 1；不同有效块之间不累计切换次数。
+#### 第五步　让五折使用相同的 M1–M4 编号
 
-#### 第五步　五折模板统一 M1–M4 编号
+将每折的四张模板与参考折（第 0 折）的四张模板一一配对，用总相似度最高的配法统一标签编号。
 
-将各折的四张模板与第 0 折的参考模板做一一匹配，以绝对空间相关总和最大的映射统一状态编号。
+```math
+A_f(\pi)=\sum_{k=1}^{4}\left|h^{(f)}_{k,\pi(k)}\right|
+```
 
-$$
-\begin{aligned}
-h_{k,j}&=\operatorname{corr}
-(\boldsymbol M_k^{(\mathrm{fold})},\boldsymbol M_j^{(0)}),\\
-\pi^*&=\underset{\pi\in\mathfrak S_4}{\arg\max}
-\sum_{k=1}^{4}|h_{k,\pi(k)}|,\\
-s_t&=\pi^*(z_t).
-\end{aligned}
-$$
+**符号**　$`f`$ 是折号，$`k`$ 是本折模板编号，$`\pi(k)`$ 是配对方案 $`\pi`$ 为它指定的参考编号。$`h^{(f)}_{k,\pi(k)}`$ 是这对模板的空间相关系数。竖线表示取绝对值，所以模板整体变号时，配对得分 $`A_f(\pi)`$ 相同。
 
-**符号：** $\mathfrak S_4$ 为四个状态的一一排列集合，$\pi^*(k)$ 为本折状态 $k$ 对应的参考编号，$s_t$ 为统一后的状态标签。本研究复用已冻结的匹配及质量门槛，不重新训练或重新匹配。
+#### 第六步　用标签计算持续时间、占用率、出现率和转移概率
 
-#### 第六步　从标签序列提取时间动力学
+把连续同号的有效帧算作一段，遇到缺帧或换号就分段，并只在同一有效块内统计紧邻两帧的状态去向。
 
-把每个状态的相邻有效帧合并为连续段，缺帧和状态改变均构成分段边界，据此计算平均持续时间、占用率、出现率与转移概率。
+```math
+\left(D_k,C_k,O_k,P_{ij}\right)
+=\left(\frac{\tau F_k}{R_k},\frac{F_k}{F},\frac{R_k}{\tau F},\frac{N_{ij}}{N_i}\right)
+```
 
-$$
-\begin{aligned}
-D_k&=\frac{F_k\,\mathrm{TR}}{R_k}
-&&\text{(平均持续时间，秒)},\\
-C_k&=\frac{F_k}{F}
-&&\text{(占用率)},\\
-O_k&=\frac{R_k}{F\,\mathrm{TR}}
-&&\text{(出现率，段/秒)},\\
-C_k&=D_k\,O_k
-&&\text{(同一窗口下的恒等式)},\\
-P_{ij}&=\frac{N_{ij}}{\sum_{j'=1}^{4}N_{ij'}}
-&&\text{(包含自循环的转移概率)}.
-\end{aligned}
-$$
-
-**符号：** $F_k$ 为状态 $k$ 的有效帧数，$R_k$ 为其连续段数，$F=\sum_k F_k$ 为全部有效帧数，$N_{ij}$ 是同一连续有效块内从状态 $i$ 到状态 $j$ 的相邻标签对数。无可计算分母时对应指标记为未定义。若出现率显示为“段/分钟”，需使用 $60O_k$。
+**符号**　$`D_k`$ 是状态 $`k`$ 的平均段长（秒），$`C_k`$ 是占用比例，$`O_k`$ 是每个有效秒内的段数，$`P_{ij}`$ 是从状态 $`i`$ 到 $`j`$ 的概率。$`F_k`$、$`R_k`$ 分别是该状态的帧数和段数，$`F`$ 是共同窗中全部已标记帧数，$`\tau`$ 是一帧的时长（TR，2.1 秒）。$`N_{ij}`$ 是从 $`i`$ 到 $`j`$ 的有效相邻帧对数，$`N_i`$ 是从 $`i`$ 出发且有有效下一帧的总对数，含留在原状态的帧对。分母为零时，对应指标记为未定义。
 
 ### 1.3 计算口径与表格读法
 
-**差值怎么看。** 同一患者的影像差值按 ON 减 OFF 计算，负数表示 ON 时该指标较小；运动改善按 OFF 减 ON 计算，正数表示评分下降。原始 $P$ 为单项检验结果，$q$ 为同一预设检验家族中的 BH-FDR 校正值。BH4、BH20、BH36、BH80 的检验家族不同，不应混用。
+**差值和校正。** 同一患者的影像变化按 ON 减 OFF 计算，运动评分改善按 OFF 减 ON 计算。原始 $`P`$ 来自单项检验，BH4、BH20、BH36 和 BH80 中的数字指一起校正的预设比较数。
 
-$
-q_{(i)}=\min\left\{1,\ \min_{j\ge i}\frac{m}{j}p_{(j)}\right\},
-\qquad p_{(1)}\le\cdots\le p_{(m)}.
-$
+```math
+q_{(i)}=\min\left(1,\min_{i\le j\le m}\frac{m}{j}p_{(j)}\right)
+```
 
-**符号：** $m$ 为预先规定的检验总数，$i$ 为升序排列位置。报告 $q<0.05$ 时，表示该项通过对应家族的 BH-FDR 校正。
+**符号**　$`m`$ 是该家族的检验总数，$`p_{(j)}`$ 是按从小到大排列的第 $`j`$ 个原始 P 值。$`q_{(i)}`$ 是第 $`i`$ 项的 BH 校正值，报表时还原到原检验项目，$`q\lt 0.05`$ 表示该项通过本家族校正。
 
-**复核 A3 时用到的细节。** 每次扫描保留原有的 210 帧时间轴，仅分析有效帧。 [输入与滤波核查](https://github.com/vanor-lavigine/WEiDA-DBS-Reproduction/blob/2d66fb12b5883aa3a81f30c5cf9bd749d6ffaaad/V3_BOLD_Microstate_Method_Optimization/reports/input_and_filter_audit.md) · [冻结 A3 方法](https://github.com/vanor-lavigine/WEiDA-DBS-Reproduction/blob/2d66fb12b5883aa3a81f30c5cf9bd749d6ffaaad/V4_Microstate_Statistical_Significance/reports/Statistical_Methods.md) · [标签核验](https://github.com/vanor-lavigine/WEiDA-DBS-Reproduction/blob/58bb1ad27964150cfa5765018967f4604804222f/BOLD_Microstate_Behavior_ON_OFF/round4/transition/results/Transition_Run_Manifest.json)
+**冻结 A3 的计算细节。** 每次扫描使用原有的 210 帧时间轴。五折训练、解码和统一编号依照既有结果，本次统计复用冻结标签。 [输入与滤波核查](https://github.com/vanor-lavigine/WEiDA-DBS-Reproduction/blob/2d66fb12b5883aa3a81f30c5cf9bd749d6ffaaad/V3_BOLD_Microstate_Method_Optimization/reports/input_and_filter_audit.md) · [冻结 A3 方法](https://github.com/vanor-lavigine/WEiDA-DBS-Reproduction/blob/2d66fb12b5883aa3a81f30c5cf9bd749d6ffaaad/V4_Microstate_Statistical_Significance/reports/Statistical_Methods.md) · [标签核验](https://github.com/vanor-lavigine/WEiDA-DBS-Reproduction/blob/58bb1ad27964150cfa5765018967f4604804222f/BOLD_Microstate_Behavior_ON_OFF/round4/transition/results/Transition_Run_Manifest.json)
 
-- F1 和 N0 用于处理信号。每个连续有效段先去线性趋势和均值，各脑区再在扫描内做时间标准化。比较脑图形状时，每帧减去 78 区的平均值，再缩放到单位长度。
-- G1 用于学习模板。每位受试者的总训练权重为 1，患者的 ON 和 OFF 各占 0.5，每次扫描再把自身权重均分给峰值帧。
-- S1 用动态规划逐段求出第四步的最小代价序列，缺帧两侧分别标记。
+**从脑区信号到峰值图。** F1 在每个连续有效段内去除线性趋势和均值，N0 再按每个脑区在本次扫描有效帧上的样本标准差做时间标准化。下面三行依次给出帧内均值、用于比较形状的单位图以及 GFP 峰值条件。
+
+```math
+\begin{aligned}
+\bar y_t &= \frac{1}{78}\sum_{r=1}^{78} y_{t,r} \\[2pt]
+\mathbf u_t &= \frac{\mathbf y_t-\bar y_t\mathbf 1}{\lVert\mathbf y_t-\bar y_t\mathbf 1\rVert_2} \\[2pt]
+t\in\mathcal T_{\mathrm{peak}} &\iff g_t>\max(g_{t-1},g_{t+1})
+\end{aligned}
+```
+
+**符号**　$`\mathbf y_t`$ 是一帧的 78 区标准化信号，$`\mathbf 1`$ 是 78 个 1 构成的向量，$`\lVert\cdot\rVert_2`$ 是欧氏长度，$`\mathbf u_t`$ 是缩放到单位长度后的图。$`\mathcal T_{\mathrm{peak}}`$ 是训练峰值帧集合，判断峰值的三帧必须相邻且均有效。
+
+**训练和跨折匹配。** G1 的每名训练受试者总权重为 1，患者 ON 和 OFF 各占 0.5，各次扫描再把自身权重均分给峰值帧。峰值图与模板之间、模板与模板之间，都按同一 78 个脑区的 Pearson 空间相关比较。
+
+```math
+\begin{aligned}
+c_{m,k} &= \mathrm{corr}(\mathbf u_m,\mathbf M_k^{(f)}) \\[2pt]
+h^{(f)}_{k,j} &= \mathrm{corr}(\mathbf M_k^{(f)},\mathbf M_j^{(0)}) \\[2pt]
+\pi_f &= \underset{\pi}{\arg\max}\ A_f(\pi)
+\end{aligned}
+```
+
+**符号**　$`\mathbf M_k^{(f)}`$ 是留出折为 $`f`$ 时、用其余四折训练得到的第 $`k`$ 张单位模板。$`\pi_f`$ 是四个编号全部一一排列中得分最高的冻结映射。统一后的标签用 $`s_t=\pi_f(z_t^*)`$ 表示，其中 $`z_t^*`$ 是最优序列在帧 $`t`$ 的本折编号。
+
+**逐帧解码。** S1 用下式计算第四步中的帧权重和切换次数，再在每个连续块中独立选择一条总代价最低的序列。
+
+```math
+\begin{aligned}
+w_t &= \frac{g_t^2}{\left(\sum_{u\in\mathcal V}g_u^2\right)/|\mathcal V|} \\[2pt]
+S_B(z) &= \sum_{(s,t)\in E_B}\mathbf 1(z_s\ne z_t) \\[2pt]
+z_B^* &= \underset{z}{\arg\min}\ L_B(z)
+\end{aligned}
+```
+
+**符号**　$`\mathcal V`$ 是本次扫描原本有效的帧集合，分母是这些帧的 GFP 平方均值。$`E_B`$ 是块 $`B`$ 内前后紧邻的有效帧对。$`\mathbf 1(z_s\ne z_t)`$ 在标签改变时取 1，否则取 0。$`z_B^*`$ 是该块的最优标签序列，每帧可取四个状态中的一个。
 
 ---
 
@@ -155,11 +144,11 @@ $
 
 先算每个人每种状态的平均持续时间，再比较 25 名 OFF 患者与 15 名健康对照。表中报告组均值之差，分布符合预定条件时用 Welch t 检验，其余情况用 Mann–Whitney U 检验。
 
-$$
-\Delta\bar D_k^{\,\mathrm{OFF-HC}}=\bar D_{k,\mathrm{OFF}}-\bar D_{k,\mathrm{HC}}
-$$
+```math
+\Delta\bar D_k^{\mathrm{OFF-HC}}=\bar D_{k,\mathrm{OFF}}-\bar D_{k,\mathrm{HC}}
+```
 
-**符号**　$`k`$ 是状态编号，两项 $`\bar D`$ 分别是 OFF 患者与 HC 的组内平均持续时间；差值单位为秒，正值表示 OFF 组持续时间更长。
+**符号**　$`k`$ 是状态编号，两项 $`\bar D`$ 分别是 OFF 患者与 HC 的组内平均持续时间。左侧差值以秒计，正值表示 OFF 组停留更久。
 
 ### 实验结果
 
@@ -194,14 +183,14 @@ M4 在患者 OFF 条件下表现出更长的连续驻留，说明该空间状态
 
 分别计算每名患者四种状态的 ON/OFF 持续时间差，再根据各态配对差值的分布使用双侧配对 t 检验或 Wilcoxon 符号秩检验，对四态一起做 BH 校正。
 
-$$
+```math
 \begin{aligned}
-\Delta D_{p,k}&=D_{p,k}^{\mathrm{ON}}-D_{p,k}^{\mathrm{OFF}},\\
-\overline{\Delta D}_k&=\frac{1}{n}\sum_{p=1}^{n}\Delta D_{p,k},\qquad n=25.
+\Delta D_{p,k} &= D_{p,k}^{\mathrm{ON}}-D_{p,k}^{\mathrm{OFF}} \\[2pt]
+\overline{\Delta D}_k &= \frac{1}{n}\sum_{p=1}^{n}\Delta D_{p,k}
 \end{aligned}
-$$
+```
 
-**符号**　$`p`$ 表示患者，$`k`$ 表示状态，两项 $`D`$ 是同一患者在 ON 和 OFF 时该状态的平均持续时间。$`\Delta D_{pk}`$ 是配对变化，负值表示 ON 时缩短。
+**符号**　$`p`$ 表示患者，$`k`$ 表示状态，$`D_{p,k}`$ 是该患者在所标条件下的平均段长。$`\Delta D_{p,k}`$ 是患者的配对变化，负值表示 ON 时缩短。横线表示对 $`n=25`$ 名患者求平均。
 
 ### 实验结果
 
@@ -232,17 +221,17 @@ ON 条件与 M2、M4 的连续驻留特征变化有关。它说明特定 BOLD �
 
 ### 方法与公式
 
-15 名健康对照的 M4 平均持续时间为 7.67 秒。对每名患者，分别算 ON 和 OFF 的 M4 持续时间与此均值相差多少秒，两个距离都取绝对值。
+15 名健康对照的 M4 平均持续时间为 7.67 秒。对每名患者，分别算 ON 和 OFF 的 M4 持续时间与此均值相差多少秒，再比较这两个距离。
 
-$$
+```math
 \begin{aligned}
-d_p^{\mathrm{OFF}}&=\left|D_{p,4}^{\mathrm{OFF}}-\bar D_{4,\mathrm{HC}}\right|,\\
-d_p^{\mathrm{ON}}&=\left|D_{p,4}^{\mathrm{ON}}-\bar D_{4,\mathrm{HC}}\right|,\\
-\Delta d_p&=d_p^{\mathrm{OFF}}-d_p^{\mathrm{ON}}.
+d_p^{\mathrm{OFF}} &= \left|D_{p,4}^{\mathrm{OFF}}-\bar D_{4,\mathrm{HC}}\right| \\[2pt]
+d_p^{\mathrm{ON}} &= \left|D_{p,4}^{\mathrm{ON}}-\bar D_{4,\mathrm{HC}}\right| \\[2pt]
+\Delta d_p &= d_p^{\mathrm{OFF}}-d_p^{\mathrm{ON}}
 \end{aligned}
-$$
+```
 
-**符号**　$`D_{p4}`$ 是患者 $`p`$ 的 M4 平均持续时间，上标表示刺激条件，$`\bar{D}_{4,\mathrm{HC}}`$ 是健康对照的 M4 均值。每对竖线取距离的绝对值，$`\Delta d_p`$ 为正表示 ON 时更接近健康参照。
+**符号**　$`D_{p,4}`$ 是患者 $`p`$ 的 M4 平均持续时间，$`\bar D_{4,\mathrm{HC}}`$ 是健康对照的 M4 均值。$`d_p`$ 是竖线内差值的绝对值，上标表示刺激条件。$`\Delta d_p`$ 为正表示 ON 时更接近健康参照。
 
 ### 实验结果
 
@@ -273,38 +262,39 @@ M4 的疾病相关持续时间差异在 ON 条件下有所减小。
 
 ### 方法与公式
 
-在同一连续有效时间段内，对每一帧都记录紧接着的下一帧去了哪个状态，段末无下一帧时停止计数。四种起点各有四种去向，形成一张 4 行 4 列的表。以 M4 到 M1 为例，下一帧仍是 M4 的情况也计入分母。
+在同一连续有效时间段内，对每一帧都记录紧接着的下一帧去了哪个状态，段末无下一帧时停止计数。四种起点各有四种去向，形成一张 4 行 4 列的表。
 
-$$
+```math
 P_{ij}=\frac{N_{ij}}{\sum_{k=1}^{4}N_{ik}}
-$$
+```
 
 **符号**　$`i`$ 是当前状态，$`j`$ 是下一帧的状态，$`N_{ij}`$ 数同一有效段内这样的相邻帧对。分母让 $`k`$ 遍历四个可能去向，包含仍停在 $`i`$ 的次数。$`P_{ij}`$ 是从 $`i`$ 出发下一帧到 $`j`$ 的概率。
 
-对每名患者计算 12 条非对角路径的 ON−OFF 概率差，对**整条 12 维向量**做配对符号翻转，并在每次置换后重新计算固定迹收缩的 Wald 统计量。
+对每名患者计算 12 条非对角路径的 ON−OFF 概率差，将它们放在同一个向量中，用固定比例收缩协方差。
 
-$$
+```math
 \begin{aligned}
-\boldsymbol\delta_p
-&=\left(P_{p,ij}^{\mathrm{ON}}-P_{p,ij}^{\mathrm{OFF}}\right)_{i\ne j}
-\in\mathbb R^{12},\\
-\bar{\boldsymbol\delta}
-&=\frac{1}{n}\sum_{p=1}^{n}\boldsymbol\delta_p,\\
-\widehat\Sigma_{\alpha}
-&=(1-\alpha)\widehat\Sigma+
-\alpha\frac{\operatorname{tr}(\widehat\Sigma)}{12}I_{12},
-\qquad\alpha=0.10,\\
-W_{\mathrm{obs}}
-&=n\,\bar{\boldsymbol\delta}^{\,\mathsf T}
-\widehat\Sigma_{\alpha}^{-1}\bar{\boldsymbol\delta},
-\qquad n=25,\\
-p_{\mathrm{perm}}
-&=\frac{1+\sum_{b=1}^{B}\mathbf1(W_b\ge W_{\mathrm{obs}})}{B+1},
-\qquad B=10\,000.
+\Delta P_{p,ij} &= P_{p,ij}^{\mathrm{ON}}-P_{p,ij}^{\mathrm{OFF}} \\[2pt]
+\boldsymbol\delta_p &= (\Delta P_{p,ij})_{i\ne j} \\[2pt]
+\bar{\boldsymbol\delta} &= \frac{1}{n}\sum_{p=1}^{n}\boldsymbol\delta_p \\[2pt]
+\widehat\Sigma_\alpha &= (1-\alpha)\widehat\Sigma
++\frac{\alpha\,\mathrm{tr}(\widehat\Sigma)}{12}I_{12}
 \end{aligned}
-$$
+```
 
-**符号：** $\widehat\Sigma$ 为配对差向量的样本协方差矩阵，$I_{12}$ 为单位矩阵，$W_b$ 是第 $b$ 次**整人同号翻转**后重新估计协方差得到的平方 Wald 统计量；由右尾置换分布检验整体双侧变化。
+**符号**　$`\boldsymbol\delta_p`$ 是患者 $`p`$ 的 12 维配对差向量，$`\bar{\boldsymbol\delta}`$ 是 $`n=25`$ 人的平均向量。$`\widehat\Sigma`$ 是这些向量的样本协方差，$`\mathrm{tr}`$ 是对角线之和，$`I_{12}`$ 是 12 维单位矩阵。$`\alpha=0.10`$ 是固定收缩比例。
+
+把同一患者的 12 个差值一起翻转符号，每次置换都重估协方差，并计算平方 Wald 统计量。
+
+```math
+\begin{aligned}
+W_{\mathrm{obs}} &= n\,\bar{\boldsymbol\delta}^{\mathsf T}
+  \widehat\Sigma_\alpha^{+}\bar{\boldsymbol\delta} \\[2pt]
+p_{\mathrm{perm}} &= \frac{1+\sum_{b=1}^{B}\mathbf 1(W_b\ge W_{\mathrm{obs}}-\epsilon)}{B+1}
+\end{aligned}
+```
+
+**符号**　上标 $`\mathsf T`$ 表示转置，上标 $`+`$ 表示按冻结代码计算的谱伪逆，本次主模型满秩，等于通常的逆矩阵。$`W_b`$ 是第 $`b`$ 次置换的统计量，$`\epsilon=10^{-12}`$ 是比较时的数值容差。$`B=10000`$ 次置换中有 17 次达到观察值，右尾置换 P 值为 $`18/10001\approx0.00180`$，用于检验任一方向的整体变化。
 
 ### 实验结果
 
@@ -342,25 +332,26 @@ Round 5 整体主检验家族只有一项，BH q 与 Holm P 均为 0.00180。V6 
 
 当前帧是 M4 时，可以问两个不同的问题。第一个是下一帧有多大概率仍是 M4，第二个是已经离开 M4 时有多大概率去了 M1。两者的分母不同。
 
-$$
+```math
 P_{44}=\frac{N_{44}}{N_{41}+N_{42}+N_{43}+N_{44}}
-$$
+```
 
-**符号**　$`N_{4j}`$ 是当前帧为 M4、下一帧为状态 $`j`$ 的次数。$`P_{44}`$ 是下一帧仍为 M4 的概率，离开 M4 的概率为 $`1-P_{44}`$。
+**符号**　$`N_{4j}`$ 是当前帧为 M4、下一帧为状态 $`j`$ 的次数。$`P_{44}`$ 是下一帧仍为 M4 的概率，分母涵盖从 M4 出发的全部有效帧对。
 
-$$
+```math
 P_{41}^{\mathrm{exit}}=\frac{N_{41}}{N_{41}+N_{42}+N_{43}}
-$$
+```
 
-**符号**　上标 $\mathrm{exit}$ 表示已经离开 M4，$P_{41}^{\mathrm{exit}}$ 是这些离开事件中下一帧为 M1 的比例。
+**符号**　上标 $`\mathrm{exit}`$ 表示已经离开 M4，$`P_{41}^{\mathrm{exit}}`$ 是这些离开事件中下一帧为 M1 的比例。
 
-$$
-P_{i4}=\frac{N_{i4}}{\sum_{j=1}^{4}N_{ij}},
-\quad i\in\{1,2,3\},
-\qquad P_{\mathrm{leave},4}=1-P_{44}.
-$$
+```math
+\begin{aligned}
+P_{i4} &= \frac{N_{i4}}{\sum_{j=1}^{4}N_{ij}} \\[2pt]
+P_{\mathrm{leave},4} &= 1-P_{44}
+\end{aligned}
+```
 
-进入 M4 的三条路径各自以 M1、M2、M3 的全部有效来源邻对为分母；离开概率与 M4 自循环概率严格互补。
+**符号**　$`P_{i4}`$ 是从状态 $`i`$ 进入 M4 的概率，$`i`$ 依次取 1、2、3，分母各用该来源状态的全部有效帧对。$`P_{\mathrm{leave},4}`$ 是从 M4 离开的总概率，与 M4 自循环概率之和为 1。
 
 ### 实验结果
 
@@ -404,28 +395,30 @@ M4 自循环下降与连续驻留缩短来自同一标签序列。自循环与�
 
 ### 方法与公式
 
-占用率是该状态帧数占全部有效帧的比例，出现率是该状态的连续段数除以总有效时间。把时间都换算成秒，就能区分某种状态是每次停留变短，还是出现次数变少。
+占用率是该状态帧数占全部有效帧的比例，出现率是该状态的连续段数除以总有效时间。在同一窗口内计算时，两者与平均段长满足下式。
 
-$$
-C_k=\frac{F_k}{F}=D_k O_k,
-\qquad O_k=\frac{R_k}{F\,\mathrm{TR}}\quad(\text{段/秒})
-$$
-
-**符号**　$`F_k`$、$`F`$ 分别为该态和全部有效帧数，$`R_k`$ 为连续段数；$`D_k`$ 以秒/段计，$`O_k`$ 以段/秒计，$`C_k`$ 为无量纲占比。表中按段/分钟展示的出现率，应先除以 60 再代入公式。
-
-对每个人，先算 ON 与 OFF 两个条件的平均出现率和平均持续时间，再把占用率变化拆成两部分。下表的贡献是逐人计算后再取平均，换算为百分点。
-
-$$
+```math
 \begin{aligned}
-\Delta C_k&=\bar O_k\,\Delta D_k+\bar D_k\,\Delta O_k,\\
-\bar O_k&=\frac{O_k^{\mathrm{ON}}+O_k^{\mathrm{OFF}}}{2},
-&\bar D_k&=\frac{D_k^{\mathrm{ON}}+D_k^{\mathrm{OFF}}}{2},\\
-\Delta D_k&=D_k^{\mathrm{ON}}-D_k^{\mathrm{OFF}},
-&\Delta O_k&=O_k^{\mathrm{ON}}-O_k^{\mathrm{OFF}}.
+O_k &= \frac{R_k}{\tau F} \\[2pt]
+C_k &= \frac{F_k}{F}=D_k\cdot O_k
 \end{aligned}
-$$
+```
 
-**符号**　全部差值都表示同一患者 ON 减 OFF，$`O_k`$ 统一以段/秒计算。右侧两项分别是持续时间与出现率的算术贡献；先逐患者分解，再对 25 对患者取平均。
+**符号**　$`F_k`$、$`F`$ 分别是状态 $`k`$ 和全部状态的有效帧数，$`R_k`$ 是该状态的段数，$`\tau`$ 是 2.1 秒。$`D_k`$ 按秒/段计，$`O_k`$ 按段/秒计，$`C_k`$ 是 0 到 1 的比例。以段/分钟显示的出现率等于 $`60O_k`$，代入乘积前要换回段/秒。
+
+对每个人，先算 ON 与 OFF 两个条件的平均出现率和平均持续时间，再把占用率变化拆成两部分。
+
+```math
+\begin{aligned}
+\bar O_k &= (O_k^{\mathrm{ON}}+O_k^{\mathrm{OFF}})/2 \\[2pt]
+\bar D_k &= (D_k^{\mathrm{ON}}+D_k^{\mathrm{OFF}})/2 \\[2pt]
+\Delta D_k &= D_k^{\mathrm{ON}}-D_k^{\mathrm{OFF}} \\[2pt]
+\Delta O_k &= O_k^{\mathrm{ON}}-O_k^{\mathrm{OFF}} \\[2pt]
+\Delta C_k &= \bar O_k\cdot\Delta D_k+\bar D_k\cdot\Delta O_k
+\end{aligned}
+```
+
+**符号**　$`\Delta`$ 表示同一患者的 ON 减 OFF，横线表示该患者两个条件的算术平均。最后一行的第一项是持续时间的贡献，第二项是出现率的贡献。表中数值先逐人分解，再取 25 人的平均，换算为百分点。
 
 ### 实验结果
 
@@ -457,20 +450,17 @@ $$
 
 ### 方法与公式
 
-在 25 名患者中，分别用两次扫描的平均帧间头部位移（FD）差值和标准化帧间信号变化（DVARS）差值做调整。每次只放入一种指标，估计两次扫描在该指标上没有差别时的转移变化。对单条路径和全部 12 条路径使用同一思路。
+在 25 名患者中，分别用平均帧间头部位移（FD）和标准化帧间信号变化（DVARS）做调整。每个模型只使用一项指标，检验两次扫描在该指标上没有差别时的转移变化。
 
-$$
+```math
 \begin{aligned}
-\Delta P_p
-&=\beta_0+\beta_1\,\Delta H_p+\varepsilon_p,\\
-\Delta\boldsymbol P_p
-&=\boldsymbol\beta_0+
-\boldsymbol\beta_1\,\Delta H_p+\boldsymbol\varepsilon_p,
-\qquad H\in\{\mathrm{FD},\mathrm{stdDVARS}\}.
+u_p &= \frac{H_p^{\mathrm{ON}}-H_p^{\mathrm{OFF}}}{s_H} \\[2pt]
+\Delta P_{p,ij} &= \beta_0+\beta_1 u_p+\varepsilon_p \\[2pt]
+\boldsymbol\delta_p &= \boldsymbol\beta_0+\boldsymbol\beta_1 u_p+\boldsymbol\varepsilon_p
 \end{aligned}
-$$
+```
 
-**符号**　$`p`$ 为患者，$`\Delta P_p`$ 为单路径 ON−OFF 差值，$`\Delta\boldsymbol P_p`$ 为 12 维转移差向量，$`\Delta H_p`$ 为同一患者的 FD 或标准化 DVARS 差值。两项协变量分别调整、并非同时入模；截距表示该协变量变化为零时的估计条件差。
+**符号**　$`H`$ 是本次模型选用的 FD 或标准化 DVARS，$`s_H`$ 是 25 个患者配对差值的样本标准差。原代码对差值只除以标准差、保留原点，因此 $`u_p=0`$ 对应两次扫描头动指标相等。$`\Delta P_{p,ij}`$ 是单路径差，$`\boldsymbol\delta_p`$ 是全部 12 条路径的差向量。$`\beta_0`$ 是调整后的条件差，$`\beta_1`$ 是头动差每增加一个样本标准差对应的斜率，$`\varepsilon_p`$ 是残差，粗体表示各路径组成的向量。
 
 ### 实验结果
 
@@ -495,28 +485,25 @@ $$
 
 ### 方法与公式
 
-从同一状态出发，四个去向的概率加起来是 1。为比较去向之间的相对比例，先给四格计数各加 0.5，再用等距对数比变换（ILR）把每一行的四个比例转成三个坐标，检验四行整体和每一行的 ON/OFF 变化。
+从同一状态出发时，四种去向的概率之和是 1。为比较它们的相对比例，先给该行四格计数各加 0.5，再用等距对数比变换（ILR）检验四行整体和每一行的 ON/OFF 变化。
 
-$$
-\widetilde{P}_{ij}=\frac{N_{ij}+0.5}{\sum_{k=1}^{4}N_{ik}+2}
-$$
+```math
+\widetilde P_{ij}=\frac{N_{ij}+0.5}{\sum_{k=1}^{4}N_{ik}+2}
+```
 
-**符号**　$N_{ij}$ 是从状态 $i$ 到 $j$ 的计数，$k$ 遍历四个去向。每格加 0.5 后，一行总数增加 2，$\widetilde P_{ij}$ 是平滑概率。对每个来源状态，用四维组成比例定义三个正交 ILR 坐标：
+**符号**　$`N_{ij}`$ 是从状态 $`i`$ 到 $`j`$ 的次数，$`k`$ 遍历四个去向，每格加 0.5 使一行总数增加 2。$`\widetilde P_{ij}`$ 是平滑概率。原代码对来源总计数为零的整行保留缺失。
 
-$$
+对每个有有效计数的来源状态，将四个平滑概率按 M1、M2、M3、M4 排列，用冻结的 Helmert 基得到三个坐标。
+
+```math
 \begin{aligned}
-z_{i1}&=\frac{1}{\sqrt2}
-\ln\frac{\widetilde P_{i1}}{\widetilde P_{i2}},\\
-z_{i2}&=\frac{1}{\sqrt6}
-\ln\frac{\widetilde P_{i1}\widetilde P_{i2}}
-{\widetilde P_{i3}^{\,2}},\\
-z_{i3}&=\frac{1}{\sqrt{12}}
-\ln\frac{\widetilde P_{i1}\widetilde P_{i2}
-\widetilde P_{i3}}{\widetilde P_{i4}^{\,3}}.
+z_{i1} &= \frac{1}{\sqrt{2}}\ln\frac{a_1}{a_2} \\[2pt]
+z_{i2} &= \frac{1}{\sqrt{6}}\ln\frac{a_1 a_2}{a_3^{2}} \\[2pt]
+z_{i3} &= \frac{1}{\sqrt{12}}\ln\frac{a_1 a_2 a_3}{a_4^{3}}
 \end{aligned}
-$$
+```
 
-这三个坐标使用与冻结代码相同的正交 Helmert 基；四行共得到 12 个 ILR 坐标。ILR 衡量相对去向的组成变化，并未重新定义 M1–M4。
+**符号**　固定来源 $`i`$ 时，$`a_j=\widetilde P_{ij}`$ 表示去往第 $`j`$ 个状态的平滑概率，$`\ln`$ 是自然对数。三个 $`z`$ 依次比较 M1 与 M2、前两种去向与 M3、前三种去向与 M4。四个来源各有三个坐标，共 12 维。
 
 ### 实验结果
 
@@ -546,17 +533,17 @@ M3→M4 下降、M4→M1 上升、M4 自循环下降的方向在平滑及 ILR �
 
 按 33 项人工评分重算运动总分及预设症状分项，再比较每名患者自己的 ON 和 OFF 评分。分数越高表示运动症状越重，正式量表版本待核实。
 
-$$
+```math
 I_p=S_p^{\mathrm{OFF}}-S_p^{\mathrm{ON}}
-$$
+```
 
 **符号**　$`S_p^{\mathrm{OFF}}`$ 和 $`S_p^{\mathrm{ON}}`$ 是患者 $`p`$ 同一指标的两次评分。$`I_p`$ 是绝对改善量，单位为分，正值表示 ON 时症状得分下降。
 
-$$
+```math
 R_p=100\cdot\frac{I_p}{S_p^{\mathrm{OFF}}}
-$$
+```
 
-**符号**　$`R_p`$ 是相对于 OFF 评分的改善百分比，公式只在 $`S_p^{\mathrm{OFF}}>0`$ 时有定义，例如数值 25 表示改善 25%。OFF 分数为零时，改善率记为缺失，绝对减分仍可计算。
+**符号**　$`R_p`$ 是相对于 OFF 评分的改善百分比，公式只在 $`S_p^{\mathrm{OFF}}\gt 0`$ 时有定义，例如数值 25 表示改善 25%。OFF 分数为零时，改善率记为缺失，绝对减分仍可计算。
 
 ### 实验结果
 
@@ -584,20 +571,17 @@ $$
 
 ### 方法与公式
 
-每名患者贡献一个影像变化值（ON−OFF）和一个临床改善值（OFF−ON）。持续时间、转移概率配绝对减分，占用率配相对改善率。Spearman 检验比较患者排名是否同向或反向变化，并按原预设家族进行 BH 校正。
+每名患者贡献一个影像变化值和一个运动改善值。持续时间与转移概率使用绝对减分，占用率使用相对改善率。每项检验按既定终点选定整列改善值，随后按原预设家族做 BH 校正。
 
-$$
+```math
 \begin{aligned}
-\Delta X_p&=X_p^{\mathrm{ON}}-X_p^{\mathrm{OFF}},\\
-I_p&=S_p^{\mathrm{OFF}}-S_p^{\mathrm{ON}},\\
-\rho_s&=\operatorname{corr}
-\left(\operatorname{rank}(\boldsymbol{\Delta X}),
-\operatorname{rank}(\boldsymbol Y)\right),
-\qquad Y_p\in\{I_p,R_p\}.
+\Delta X_p &= X_p^{\mathrm{ON}}-X_p^{\mathrm{OFF}} \\[2pt]
+I_p &= S_p^{\mathrm{OFF}}-S_p^{\mathrm{ON}} \\[2pt]
+\rho_s &= \mathrm{corr}\left(\mathrm{rank}(\Delta X),\mathrm{rank}(Y)\right)
 \end{aligned}
-$$
+```
 
-**符号**　$`\Delta X`$ 是各患者某一影像指标的 ON 减 OFF 差值，$`Y`$ 是同一批患者逐人对应的绝对减分或改善率。$`\mathrm{rank}`$ 表示分别给两列数值排名，并列值取平均名次。$`\mathrm{corr}`$ 是两列名次的 Pearson 相关，所得 $`\rho_s`$ 就是 Spearman 相关系数。
+**符号**　$`\Delta X`$ 是按患者配对的影像变化列，$`Y`$ 是同一批患者按同一顺序排列的绝对减分 $`I_p`$ 或改善率 $`R_p`$。$`\mathrm{rank}`$ 表示给一列数值排名，并列值取平均名次。$`\mathrm{corr}`$ 表示两列名次的 Pearson 相关，所得 $`\rho_s`$ 是 Spearman 相关系数。
 
 ### 实验结果
 
@@ -619,13 +603,16 @@ $$
 
 把 M4→M4、M4→M1 和 M3→M4 三条路径的概率变化同时放进线性模型，估计其与运动总分绝对改善量的关系。
 
-$$
-I_p=\beta_0+\beta_{44}\Delta P_{44,p}
-+\beta_{41}\Delta P_{41,p}
-+\beta_{34}\Delta P_{34,p}+\varepsilon_p.
-$$
+```math
+\begin{aligned}
+I_p &= \beta_0+\beta_{44}\Delta P_{p,44}+\beta_{41}\Delta P_{p,41} \\[2pt]
+    &\quad+\beta_{34}\Delta P_{p,34}+\varepsilon_p
+\end{aligned}
+```
 
-模型在这 25 人中的样本内决定系数为 $R^2=0.259$（描述 25.9% 的样本内改善量变异），整人重排检验 $P=0.09429$。 [Round 5 历史评分关联](https://github.com/vanor-lavigine/WEiDA-DBS-Reproduction/blob/58bb1ad27964150cfa5765018967f4604804222f/BOLD_Microstate_Behavior_ON_OFF/round5/reports/M4_Clinical_Interpretation.md)
+**符号**　$`I_p`$ 是患者 $`p`$ 的运动总分绝对减分。下标 44、41、34 分别指 M4→M4、M4→M1、M3→M4，三个 $`\Delta P`$ 都是 0 到 1 概率尺度上的 ON−OFF 差值。$`\beta_0`$ 是截距，其余三个 $`\beta`$ 是各路径的回归系数，$`\varepsilon_p`$ 是残差。
+
+模型在这 25 人中的样本内决定系数为 $`R^2=0.259`$（描述 25.9% 的样本内改善量变异），整人重排检验 $`P=0.09429`$。 [Round 5 历史评分关联](https://github.com/vanor-lavigine/WEiDA-DBS-Reproduction/blob/58bb1ad27964150cfa5765018967f4604804222f/BOLD_Microstate_Behavior_ON_OFF/round5/reports/M4_Clinical_Interpretation.md)
 
 ### 结论
 
