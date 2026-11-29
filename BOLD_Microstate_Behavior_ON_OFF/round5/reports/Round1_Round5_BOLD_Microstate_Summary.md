@@ -156,10 +156,10 @@ $
 先算每个人每种状态的平均持续时间，再比较 25 名 OFF 患者与 15 名健康对照。表中报告组均值之差，分布符合预定条件时用 Welch t 检验，其余情况用 Mann–Whitney U 检验。
 
 $$
-G_k=\bar{D}_{k,\mathrm{OFF}}-\bar{D}_{k,\mathrm{HC}}
+\Delta\bar D_k^{\,\mathrm{OFF-HC}}=\bar D_{k,\mathrm{OFF}}-\bar D_{k,\mathrm{HC}}
 $$
 
-**符号**　$`k`$ 是状态编号，两项 $`\bar{D}`$ 分别是 OFF 患者和健康对照的组内平均持续时间。$`G_k`$ 的单位是秒，正值表示 OFF 组停留更久。
+**符号**　$`k`$ 是状态编号，两项 $`\bar D`$ 分别是 OFF 患者与 HC 的组内平均持续时间；差值单位为秒，正值表示 OFF 组持续时间更长。
 
 ### 实验结果
 
@@ -195,7 +195,10 @@ M4 在患者 OFF 条件下表现出更长的连续驻留，说明该空间状态
 分别计算每名患者四种状态的 ON/OFF 持续时间差，再根据各态配对差值的分布使用双侧配对 t 检验或 Wilcoxon 符号秩检验，对四态一起做 BH 校正。
 
 $$
-\Delta D_{pk}=D_{pk}^{\mathrm{ON}}-D_{pk}^{\mathrm{OFF}}
+\begin{aligned}
+\Delta D_{p,k}&=D_{p,k}^{\mathrm{ON}}-D_{p,k}^{\mathrm{OFF}},\\
+\overline{\Delta D}_k&=\frac{1}{n}\sum_{p=1}^{n}\Delta D_{p,k},\qquad n=25.
+\end{aligned}
 $$
 
 **符号**　$`p`$ 表示患者，$`k`$ 表示状态，两项 $`D`$ 是同一患者在 ON 和 OFF 时该状态的平均持续时间。$`\Delta D_{pk}`$ 是配对变化，负值表示 ON 时缩短。
@@ -232,7 +235,11 @@ ON 条件与 M2、M4 的连续驻留特征变化有关。它说明特定 BOLD �
 15 名健康对照的 M4 平均持续时间为 7.67 秒。对每名患者，分别算 ON 和 OFF 的 M4 持续时间与此均值相差多少秒，两个距离都取绝对值。
 
 $$
-\Delta d_p=\left|D_{p4}^{\mathrm{OFF}}-\bar{D}_{4,\mathrm{HC}}\right|-\left|D_{p4}^{\mathrm{ON}}-\bar{D}_{4,\mathrm{HC}}\right|
+\begin{aligned}
+d_p^{\mathrm{OFF}}&=\left|D_{p,4}^{\mathrm{OFF}}-\bar D_{4,\mathrm{HC}}\right|,\\
+d_p^{\mathrm{ON}}&=\left|D_{p,4}^{\mathrm{ON}}-\bar D_{4,\mathrm{HC}}\right|,\\
+\Delta d_p&=d_p^{\mathrm{OFF}}-d_p^{\mathrm{ON}}.
+\end{aligned}
 $$
 
 **符号**　$`D_{p4}`$ 是患者 $`p`$ 的 M4 平均持续时间，上标表示刺激条件，$`\bar{D}_{4,\mathrm{HC}}`$ 是健康对照的 M4 均值。每对竖线取距离的绝对值，$`\Delta d_p`$ 为正表示 ON 时更接近健康参照。
@@ -274,7 +281,30 @@ $$
 
 **符号**　$`i`$ 是当前状态，$`j`$ 是下一帧的状态，$`N_{ij}`$ 数同一有效段内这样的相邻帧对。分母让 $`k`$ 遍历四个可能去向，包含仍停在 $`i`$ 的次数。$`P_{ij}`$ 是从 $`i`$ 出发下一帧到 $`j`$ 的概率。
 
-对每名患者，分别算出 12 条不同状态之间路径的 ON 减 OFF 差值，再把这 12 个差值作为一个整体检验。置换时同时翻转同一患者全部差值的正负号，使用固定 0.10 迹收缩协方差的 Wald 统计量。
+对每名患者计算 12 条非对角路径的 ON−OFF 概率差，对**整条 12 维向量**做配对符号翻转，并在每次置换后重新计算固定迹收缩的 Wald 统计量。
+
+$$
+\begin{aligned}
+\boldsymbol\delta_p
+&=\left(P_{p,ij}^{\mathrm{ON}}-P_{p,ij}^{\mathrm{OFF}}\right)_{i\ne j}
+\in\mathbb R^{12},\\
+\bar{\boldsymbol\delta}
+&=\frac{1}{n}\sum_{p=1}^{n}\boldsymbol\delta_p,\\
+\widehat\Sigma_{\alpha}
+&=(1-\alpha)\widehat\Sigma+
+\alpha\frac{\operatorname{tr}(\widehat\Sigma)}{12}I_{12},
+\qquad\alpha=0.10,\\
+W_{\mathrm{obs}}
+&=n\,\bar{\boldsymbol\delta}^{\,\mathsf T}
+\widehat\Sigma_{\alpha}^{-1}\bar{\boldsymbol\delta},
+\qquad n=25,\\
+p_{\mathrm{perm}}
+&=\frac{1+\sum_{b=1}^{B}\mathbf1(W_b\ge W_{\mathrm{obs}})}{B+1},
+\qquad B=10\,000.
+\end{aligned}
+$$
+
+**符号：** $\widehat\Sigma$ 为配对差向量的样本协方差矩阵，$I_{12}$ 为单位矩阵，$W_b$ 是第 $b$ 次**整人同号翻转**后重新估计协方差得到的平方 Wald 统计量；由右尾置换分布检验整体双侧变化。
 
 ### 实验结果
 
@@ -322,7 +352,15 @@ $$
 P_{41}^{\mathrm{exit}}=\frac{N_{41}}{N_{41}+N_{42}+N_{43}}
 $$
 
-**符号**　上标 $`\mathrm{exit}`$ 表示已经离开 M4，$`P_{41}^{\mathrm{exit}}`$ 是这些离开事件中下一帧为 M1 的比例。
+**符号**　上标 $\mathrm{exit}$ 表示已经离开 M4，$P_{41}^{\mathrm{exit}}$ 是这些离开事件中下一帧为 M1 的比例。
+
+$$
+P_{i4}=\frac{N_{i4}}{\sum_{j=1}^{4}N_{ij}},
+\quad i\in\{1,2,3\},
+\qquad P_{\mathrm{leave},4}=1-P_{44}.
+$$
+
+进入 M4 的三条路径各自以 M1、M2、M3 的全部有效来源邻对为分母；离开概率与 M4 自循环概率严格互补。
 
 ### 实验结果
 
@@ -369,18 +407,25 @@ M4 自循环下降与连续驻留缩短来自同一标签序列。自循环与�
 占用率是该状态帧数占全部有效帧的比例，出现率是该状态的连续段数除以总有效时间。把时间都换算成秒，就能区分某种状态是每次停留变短，还是出现次数变少。
 
 $$
-C_k=D_k\cdot O_k
+C_k=\frac{F_k}{F}=D_k O_k,
+\qquad O_k=\frac{R_k}{F\,\mathrm{TR}}\quad(\text{段/秒})
 $$
 
-**符号**　$`k`$ 是状态编号，$`D_k`$ 是平均每段持续的秒数，$`O_k`$ 是每个有效秒内出现的段数，$`C_k`$ 是占用率，取值从 0 到 1。
+**符号**　$`F_k`$、$`F`$ 分别为该态和全部有效帧数，$`R_k`$ 为连续段数；$`D_k`$ 以秒/段计，$`O_k`$ 以段/秒计，$`C_k`$ 为无量纲占比。表中按段/分钟展示的出现率，应先除以 60 再代入公式。
 
 对每个人，先算 ON 与 OFF 两个条件的平均出现率和平均持续时间，再把占用率变化拆成两部分。下表的贡献是逐人计算后再取平均，换算为百分点。
 
 $$
-\Delta C_k=\bar{O}_k\cdot\Delta D_k+\bar{D}_k\cdot\Delta O_k
+\begin{aligned}
+\Delta C_k&=\bar O_k\,\Delta D_k+\bar D_k\,\Delta O_k,\\
+\bar O_k&=\frac{O_k^{\mathrm{ON}}+O_k^{\mathrm{OFF}}}{2},
+&\bar D_k&=\frac{D_k^{\mathrm{ON}}+D_k^{\mathrm{OFF}}}{2},\\
+\Delta D_k&=D_k^{\mathrm{ON}}-D_k^{\mathrm{OFF}},
+&\Delta O_k&=O_k^{\mathrm{ON}}-O_k^{\mathrm{OFF}}.
+\end{aligned}
 $$
 
-**符号**　$`\Delta`$ 均表示同一患者 ON 减 OFF，$`\bar{O}_k`$ 和 $`\bar{D}_k`$ 分别表示该患者两个条件下出现率和持续时间的算术平均。右侧第一项是持续时间的贡献，第二项是出现率的贡献。
+**符号**　全部差值都表示同一患者 ON 减 OFF，$`O_k`$ 统一以段/秒计算。右侧两项分别是持续时间与出现率的算术贡献；先逐患者分解，再对 25 对患者取平均。
 
 ### 实验结果
 
