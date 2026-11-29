@@ -25,71 +25,121 @@ HC 指健康对照。本队列有 15 名 HC 提供影像参照，WEiDA 原论文
 
 ### 1.2 微状态怎么计算
 
-一帧记录一个时刻 78 个脑区的信号强弱。一张模板概括一种反复出现的空间分布，M1 到 M4 是四张模板的编号。下面的“空间相关”指两张图在 78 个脑区上的 Pearson 相关，整张图一起变号仍可匹配同一模板。
+**方法流程：** 将 BOLD 信号转换为 78 个脑区的时间序列，计算 GFP 峰值，使用五折折外训练生成四张空间模板，逐帧解码并统一状态编号，最后提取时间动力学指标。
 
-#### 第一步　把一帧脑图变成 78 个数
+M1–M4 是四种 78 维**空间模式**；每次扫描对每帧分配一个状态标签，标签随时间的变化才是微状态序列。空间模板整体反号不影响极性不敏感的匹配结果。
 
-扫描仪每 2.1 秒采一帧，对已做 0.01–0.08 Hz 滤波的图像，按 AAL 图谱分别计算 78 个脑区各自的体素平均信号。
+#### 第一步　提取 78 个 ROI 的 BOLD 时间序列
 
-$$
-x_{tr}=\frac{1}{n_r}\sum_{v\in V_r} b_{tv}
-$$
-
-**符号**　$`t`$ 是帧号，$`r`$ 是脑区编号。$`V_r`$ 是这个脑区的体素集合，$`n_r`$ 是其中的体素数。$`b_{tv}`$ 是第 $`t`$ 帧中体素 $`v`$ 的信号，$`x_{tr}`$ 是该脑区在这一帧的平均信号。
-
-#### 第二步　找出脑区差异突出的帧
-
-对每个脑区的信号去趋势并按时间标准化，选出脑区间差异严格高于前后两个相邻有效帧的时刻作为训练峰值。
+对预处理后的 BOLD 影像按 AAL78 图谱提取各 ROI 的体素均值，之后沿用冻结流程中的 0.01–0.08 Hz 信号口径、去趋势和标准化。
 
 $$
-g_t=\sqrt{\frac{1}{78}\sum_{r=1}^{78}\left(y_{tr}-\bar{y}_t\right)^2}
+x_{t,r}=\frac{1}{|V_r|}\sum_{v\in V_r}b_{t,v},
+\qquad X=(x_{t,r})\in\mathbb{R}^{T\times78}
 $$
 
-**符号**　$`y_{tr}`$ 是第 $`t`$ 帧第 $`r`$ 个脑区标准化后的信号，$`\bar{y}_t`$ 是这一帧 78 区的均值。$`g_t`$ 是它们的总体标准差，也叫全局场功率（GFP），值越大表示这一帧各脑区的信号相差越大。
+**符号：** $t$ 是帧号，$r\in\{1,\ldots,78\}$ 是脑区编号，$V_r$ 是该脑区的体素集合，$b_{t,v}$ 为体素信号，$x_{t,r}$ 为 ROI 均值，$T$ 为扫描时间点数。TR 为 2.1 秒。此式表示 ROI 提取，不意味着重新滤波已滤波的体素图像。
 
-#### 第三步　从峰值帧中学出四张模板
+#### 第二步　计算 GFP 并选择峰值帧
 
-将受试者分成五组，同一患者的 ON 和 OFF 放在同组，每轮用其中四组的峰值脑图拟合四张模板，保留训练得分最高的一套。
-
-$$
-Q=\frac{\sum_{m=1}^{M} a_m \max_{1\le k\le 4} c_{mk}^{2}}{\sum_{m=1}^{M} a_m}
-$$
-
-**符号**　$`m`$ 是训练峰值帧的序号，$`M`$ 是这些帧的总数，$`k`$ 是模板编号。$`c_{mk}`$ 是第 $`m`$ 张峰值图与第 $`k`$ 张模板的空间相关系数。每帧在四个相关系数平方中取最大值，再按峰权重 $`a_m`$ 求平均，就得到整套模板的得分 $`Q`$。
-
-#### 第四步　给留出组的每个有效帧标上状态
-
-对留出组扫描的每个连续有效段，把每一帧与训练得到的四张模板比较，并在每次换状态时加 0.04 的代价，选出整段总代价最低的标签序列。
+对每个 ROI 在有效连续段内去趋势、在扫描内按时间标准化为 $y_{t,r}$，计算一帧的空间标准差，仅选取严格高于前后相邻有效帧的局部峰用于训练。
 
 $$
-L(z)=\sum_{t\in B} w_t\left(1-c_{t,z_t}^{2}\right)+0.04\cdot S(z)
+\begin{aligned}
+\bar y_t&=\frac{1}{78}\sum_{r=1}^{78}y_{t,r},\\
+g_t&=\sqrt{\frac{1}{78}\sum_{r=1}^{78}(y_{t,r}-\bar y_t)^2},\\
+t\in\mathcal T_{\mathrm{peak}}
+&\iff g_t>g_{t-1}\ \text{且}\ g_t>g_{t+1}.
+\end{aligned}
 $$
 
-**符号**　$`B`$ 是冻结共同有效窗中的一个连续段，$`z`$ 是候选标签序列，$`z_t`$ 是其中第 $`t`$ 帧的标签。$`c_{t,z_t}`$ 是该帧与所选模板的空间相关，$`w_t`$ 是该帧 GFP 的平方除以本次扫描原有效帧的 GFP 平方均值。$`S(z)`$ 数这一段内相邻标签改变了几次，$`L(z)`$ 是匹配误差和切换代价之和。
+**符号：** $\bar y_t$ 是该帧的 ROI 空间均值，$g_t$ 为全局场功率（GFP），$\mathcal T_{\mathrm{peak}}$ 为峰值时间点集合。前后两帧必须属于同一连续有效段。
 
-#### 第五步　让各组使用相同的状态编号
+#### 第三步　从峰值帧训练四张空间模板
 
-将每折的四张模板与参考折（第 0 折）的四张模板一一配对，选总相似度最高的配法，把该折的帧标签统一为参考编号 M1 至 M4。
-
-$$
-A(\pi)=\sum_{k=1}^{4}\left|h_{k,\pi(k)}\right|
-$$
-
-**符号**　$`k`$ 是本折模板编号，$`\pi`$ 是一种一一配对方案，$`\pi(k)`$ 是它给模板 $`k`$ 指定的参考编号。$`h_{k,\pi(k)}`$ 是这对模板的空间相关系数，两侧竖线表示取绝对值。$`A(\pi)`$ 是四对模板的相似度总和。
-
-#### 第六步　从状态序列算出每次停留多久
-
-把相邻且标签相同的有效帧算作一段，遇到缺帧或状态改变就分段，再把该状态的总时长除以段数。
+对每个峰值脑图进行空间去均值与 L2 归一化，以空间相关系数平方和 GFP 峰权重衡量模板拟合，并将同一患者的 ON/OFF 放在同一留出折。
 
 $$
-D_k=\frac{F_k\cdot\mathrm{TR}}{R_k}
+\begin{aligned}
+\widetilde{\boldsymbol y}_t
+&=\frac{\boldsymbol y_t-\bar y_t\boldsymbol 1}
+{\|\boldsymbol y_t-\bar y_t\boldsymbol 1\|_2},\\
+c_{m,k}&=\operatorname{corr}
+(\widetilde{\boldsymbol y}_m,\boldsymbol M_k),\\
+Q&=\frac{\displaystyle\sum_{m=1}^{M}a_m\max_{1\le k\le4}c_{m,k}^{\,2}}
+{\displaystyle\sum_{m=1}^{M}a_m}.
+\end{aligned}
 $$
 
-**符号**　$`F_k`$ 是状态 $`k`$ 的有效帧数，$`R_k`$ 是它的连续段数，$`\mathrm{TR}`$ 是一帧对应的时间（2.1 秒），$`D_k`$ 是该状态每段的平均持续时间（秒）。例如一段恰有三帧 M4，它就持续 6.3 秒。
+**符号：** $\boldsymbol M_k\in\mathbb R^{78}$ 为第 $k$ 张空间模板，$m$ 为峰值帧编号，$M$ 为训练峰值总数，$c_{m,k}$ 为 Pearson 空间相关，$a_m$ 为训练权重。每位受试者的总训练权重为 1，同一患者的 ON/OFF 各占 0.5，再分配给峰值帧。$Q$ 是加权拟合分数，相关平方使模板整体正负号不改变得分。
+
+#### 第四步　使用动态规划逐帧解码
+
+对留出扫描的每个连续有效块，联合最小化逐帧模板拟合误差与状态切换惩罚，得到该块的最优标签序列。
+
+$$
+\begin{aligned}
+\boldsymbol z_B^{\,*}
+&=\underset{\boldsymbol z_B\in\{1,2,3,4\}^{|B|}}{\arg\min}L_B(\boldsymbol z_B),\\
+L_B(\boldsymbol z_B)
+&=\sum_{t\in B}w_t(1-c_{t,z_t}^{\,2})
++\lambda\!\!\sum_{\substack{t\in B\\t-1\in B}}
+\mathbf1(z_t\ne z_{t-1}),\\
+w_t&=\frac{g_t^2}
+{\displaystyle\frac{1}{F}\sum_{u\in\mathcal T_{\mathrm{valid}}}g_u^2},
+\qquad\lambda=0.04.
+\end{aligned}
+$$
+
+**符号：** $B$ 是连续有效时间块，$z_t\in\{1,2,3,4\}$ 是候选状态标签，$c_{t,z_t}$ 为该帧与所选模板的空间相关，$w_t$ 为本扫描 GFP 平方归一化权重，$F$ 是有效帧数。指示函数 $\mathbf1(\cdot)$ 在相邻标签不同时为 1；不同有效块之间不累计切换次数。
+
+#### 第五步　五折模板统一 M1–M4 编号
+
+将各折的四张模板与第 0 折的参考模板做一一匹配，以绝对空间相关总和最大的映射统一状态编号。
+
+$$
+\begin{aligned}
+h_{k,j}&=\operatorname{corr}
+(\boldsymbol M_k^{(\mathrm{fold})},\boldsymbol M_j^{(0)}),\\
+\pi^*&=\underset{\pi\in\mathfrak S_4}{\arg\max}
+\sum_{k=1}^{4}|h_{k,\pi(k)}|,\\
+s_t&=\pi^*(z_t).
+\end{aligned}
+$$
+
+**符号：** $\mathfrak S_4$ 为四个状态的一一排列集合，$\pi^*(k)$ 为本折状态 $k$ 对应的参考编号，$s_t$ 为统一后的状态标签。本研究复用已冻结的匹配及质量门槛，不重新训练或重新匹配。
+
+#### 第六步　从标签序列提取时间动力学
+
+把每个状态的相邻有效帧合并为连续段，缺帧和状态改变均构成分段边界，据此计算平均持续时间、占用率、出现率与转移概率。
+
+$$
+\begin{aligned}
+D_k&=\frac{F_k\,\mathrm{TR}}{R_k}
+&&\text{(平均持续时间，秒)},\\
+C_k&=\frac{F_k}{F}
+&&\text{(占用率)},\\
+O_k&=\frac{R_k}{F\,\mathrm{TR}}
+&&\text{(出现率，段/秒)},\\
+C_k&=D_k\,O_k
+&&\text{(同一窗口下的恒等式)},\\
+P_{ij}&=\frac{N_{ij}}{\sum_{j'=1}^{4}N_{ij'}}
+&&\text{(包含自循环的转移概率)}.
+\end{aligned}
+$$
+
+**符号：** $F_k$ 为状态 $k$ 的有效帧数，$R_k$ 为其连续段数，$F=\sum_k F_k$ 为全部有效帧数，$N_{ij}$ 是同一连续有效块内从状态 $i$ 到状态 $j$ 的相邻标签对数。无可计算分母时对应指标记为未定义。若出现率显示为“段/分钟”，需使用 $60O_k$。
 
 ### 1.3 计算口径与表格读法
 
-**差值怎么看。** 同一患者的影像差值按 ON 减 OFF 计算，负数表示 ON 时该指标较小。运动改善按 OFF 减 ON 计算，正数表示评分下降。表中的原始 P 指单项检验结果，q 指 BH 多重比较校正后的值。BH4 表示四项一起校正，q 小于 0.05 表示该项通过校正。
+**差值怎么看。** 同一患者的影像差值按 ON 减 OFF 计算，负数表示 ON 时该指标较小；运动改善按 OFF 减 ON 计算，正数表示评分下降。原始 $P$ 为单项检验结果，$q$ 为同一预设检验家族中的 BH-FDR 校正值。BH4、BH20、BH36、BH80 的检验家族不同，不应混用。
+
+$
+q_{(i)}=\min\left\{1,\ \min_{j\ge i}\frac{m}{j}p_{(j)}\right\},
+\qquad p_{(1)}\le\cdots\le p_{(m)}.
+$
+
+**符号：** $m$ 为预先规定的检验总数，$i$ 为升序排列位置。报告 $q<0.05$ 时，表示该项通过对应家族的 BH-FDR 校正。
 
 **复核 A3 时用到的细节。** 每次扫描保留原有的 210 帧时间轴，仅分析有效帧。 [输入与滤波核查](https://github.com/vanor-lavigine/WEiDA-DBS-Reproduction/blob/2d66fb12b5883aa3a81f30c5cf9bd749d6ffaaad/V3_BOLD_Microstate_Method_Optimization/reports/input_and_filter_audit.md) · [冻结 A3 方法](https://github.com/vanor-lavigine/WEiDA-DBS-Reproduction/blob/2d66fb12b5883aa3a81f30c5cf9bd749d6ffaaad/V4_Microstate_Statistical_Significance/reports/Statistical_Methods.md) · [标签核验](https://github.com/vanor-lavigine/WEiDA-DBS-Reproduction/blob/58bb1ad27964150cfa5765018967f4604804222f/BOLD_Microstate_Behavior_ON_OFF/round4/transition/results/Transition_Run_Manifest.json)
 
