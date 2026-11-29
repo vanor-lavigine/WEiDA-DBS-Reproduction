@@ -25,79 +25,69 @@ HC 用于影像参照。项目中的 HC 评分零值仅为描述性约定，原�
 
 ### 1.2 微状态怎么计算｜冻结 A3 流程
 
-**方法流程**　从每次扫描的 AAL78 脑区信号生成逐 TR 空间图，经 N0 标准化后提取 GFP 峰，在训练折用 G1 得到四张模板，再用 S1 给留出扫描的每个有效 TR 贴标签，最后从标签序列计算时间指标。
+[输入与滤波核查](https://github.com/vanor-lavigine/WEiDA-DBS-Reproduction/blob/2d66fb12b5883aa3a81f30c5cf9bd749d6ffaaad/V3_BOLD_Microstate_Method_Optimization/reports/input_and_filter_audit.md) · [冻结 A3 方法](https://github.com/vanor-lavigine/WEiDA-DBS-Reproduction/blob/2d66fb12b5883aa3a81f30c5cf9bd749d6ffaaad/V4_Microstate_Statistical_Significance/reports/Statistical_Methods.md) · [标签核验](https://github.com/vanor-lavigine/WEiDA-DBS-Reproduction/blob/58bb1ad27964150cfa5765018967f4604804222f/BOLD_Microstate_Behavior_ON_OFF/round4/transition/results/Transition_Run_Manifest.json)
 
-#### 步骤 1｜将预处理后的 BOLD 图像转成 AAL78 时序
+#### 步骤 1｜提取 AAL78 时序
 
-沿用冻结队列的 fMRIPrep 21.0.2 和既有后处理缓存。历史后处理包含 0.01–0.08 Hz 五阶 Butterworth 双向滤波、basic36 混杂回归（含头动、脑脊液、白质及全局信号项）和 6 mm 空间平滑。对每个 TR，取 AAL 图谱 78 个皮层 ROI 内的体素均值，得到一行 78 维 BOLD 信号。每次扫描保留 210 TR 的原采集时钟，每 TR 为 2.1 秒，缺失的非稳态首帧保留为无效位置。A3 的 F1 对缓存中的有效连续段做线性去趋势和去均值，并沿用已有频段。 [原始时序与滤波核查](https://github.com/vanor-lavigine/WEiDA-DBS-Reproduction/blob/2d66fb12b5883aa3a81f30c5cf9bd749d6ffaaad/V3_BOLD_Microstate_Method_Optimization/reports/input_and_filter_audit.md)
-
-```math
-X\in\mathbb{R}^{210\times78}
-```
-
-矩阵的行是采集时间点，列是按固定顺序排列的脑区。单行记录该 TR 的全脑皮层空间模式。
-
-#### 步骤 2｜N0 标准化并计算 GFP
-
-先在每次扫描内对每个 ROI 沿时间维度减均值、除以样本标准差。再在每个 TR 内减去 78 个 ROI 的空间均值，得到空间中心化图 $`x_t`$。将其除以 L2 范数，得到只保留相对空间形状的单位图 $`u_t`$。同时保留全局场功率（GFP），用于衡量当帧空间幅度。
+对已在 0.01–0.08 Hz 频段预处理的 BOLD 图像逐 TR 取脑区体素均值，再对归档时序的连续有效段做 F1 去趋势和去均值。
 
 ```math
-u_t=\frac{x_t}{\lVert x_t\rVert_2},
-\qquad
-\mathrm{GFP}_t=\sqrt{\frac{1}{78}\sum_{r=1}^{78}x_{t,r}^2}
+X_{tr}^{\mathrm{ROI}}=\frac{\sum_{v\in V_r}B_{tv}}{\lvert V_r\rvert},\qquad X\in\mathbb R^{210\times78},\quad \mathrm{TR}=2.1\,\mathrm{s}
 ```
 
-当 $`t-1`$、$`t`$、$`t+1`$ 三帧均有效，且该帧 GFP 严格高于左右两帧时，将其标为 GFP 峰。G1 用峰处的单位图训练模板，S1 用有效窗内的全部有效帧生成标签。
+#### 步骤 2｜N0 标准化与 GFP 峰提取
 
-#### 步骤 3｜G1 用训练折的 GFP 峰学习四张模板
-
-按参与者分成五折。同一患者的 ON 和 OFF 保持在同一折。每轮用 52 次训练扫描拟合四张公共模板，再对 13 次留出扫描回填。训练时，每名 HC 的单次扫描权重为 1，患者的 ON 与 OFF 各为 0.5。每次扫描的权重平均分给该扫描的 GFP 峰。
-
-将训练峰图分给平方空间投影最大的模板，再用簇内峰图的加权第一主轴更新模板。原流程设定 50 次初始化，保留收敛后训练目标最高的解。模板和峰图都是单位向量，平方投影使空间图整体翻转正负号时得到同样的匹配分数。
+在扫描内对各脑区时序标准化，再逐帧做空间中心化并计算单位图与 GFP，将连续有效帧内严格高于左右邻帧的位置作为 GFP 峰。
 
 ```math
-\max_{\{c_k\},\,z}\;
-\sum_{m} w_m\bigl(u_m^\top c_{z_m}\bigr)^2,
-\qquad \lVert c_k\rVert_2=1,\quad k=1,\ldots,4
+\begin{aligned}
+y_{tr}&=(X_{tr}-\bar X_{\cdot r})/s_r,& x_{tr}&=y_{tr}-\bar y_{t\cdot}\\
+u_t&=x_t/\lVert x_t\rVert_2,& \mathrm{GFP}_t&=\lVert x_t\rVert_2/\sqrt{78}\\
+\mathrm{GFP}_t&>\max(\mathrm{GFP}_{t-1},\mathrm{GFP}_{t+1})
+\end{aligned}
 ```
 
-这里 $`u_m`$ 是训练峰的单位图，$`w_m`$ 是其峰权重，$`c_k`$ 是第 $`k`$ 张模板。 [冻结方法与 G1 实现](https://github.com/vanor-lavigine/WEiDA-DBS-Reproduction/blob/2d66fb12b5883aa3a81f30c5cf9bd749d6ffaaad/V4_Microstate_Statistical_Significance/workflow/source/V4_BOLD_Microstate_Reliability/scripts/v4_models.py)
+#### 步骤 3｜G1 训练四张模板
 
-#### 步骤 4｜在共同有效窗用 S1 逐帧贴标签
-
-对留出扫描，沿用历史上由两套峰间回填结果（G0/S0 与 G1/S0）交集定义的共同有效窗。A3 用该折的四张 G1 模板，对窗内每个有效 TR 计算四个匹配分数 $`r_{tk}=\lvert u_t^\top c_k\rvert`$。由于帧和模板均已去空间均值并标准化为单位向量，该分数等于绝对空间 Pearson 相关。
-
-动态规划对每个连续有效块寻找总损失最小的标签序列。第一项衡量每帧的空间拟合损失，第二项对每次换状态加一次固定代价。
+按参与者分五折并将同一患者的 ON/OFF 放在同一折，每轮只用训练折的加权 GFP 峰图拟合四张模板。
 
 ```math
-\min_{z}\;
-\sum_{t\in W}w_t(1-r_{t,z_t}^{2})
-+0.04\sum_{(t,t+1)\in\mathcal{A}_W}\mathbf{1}(z_t\ne z_{t+1}),
-\qquad
-w_t=\frac{\mathrm{GFP}_t^2}
-{\operatorname{mean}_{s\in V}(\mathrm{GFP}_s^2)}
+\max_{C,z}\sum_m w_m(u_m^\top c_{z_m})^2,\qquad \lVert c_k\rVert_2=1,\quad k=1,\ldots,4
 ```
 
-$`W`$ 是共同有效窗，$`V`$ 是该扫描在共同窗裁切前的 N0 有效帧集合，$`\mathcal{A}_W`$ 仅含同一连续有效块内的相邻帧对。$`\lambda=0.04`$ 由历史独立模拟预先确定。切换代价抑制匹配证据较弱的来回跳变，证据充分的单 TR 状态仍可保留。无效帧断开序列。 [冻结统计方法](https://github.com/vanor-lavigine/WEiDA-DBS-Reproduction/blob/2d66fb12b5883aa3a81f30c5cf9bd749d6ffaaad/V4_Microstate_Statistical_Significance/reports/Statistical_Methods.md)
+#### 步骤 4｜S1 回填逐帧状态
 
-#### 步骤 5｜统一五折的状态编号
+在每次留出扫描的共同有效窗中，根据各帧与训练模板的匹配分数及 0.04 的切换代价，对每个连续有效块求最优标签序列。
 
-原流程用绝对空间相关和 Hungarian 一对一匹配将各折模板对齐到折 0 的编号，并核查匹配相关、行列余量和跨折一致性。每个有效 TR 最终得到一个 M1–M4 标签，原始时钟中的无效位置保留缺失。M1–M4 分别代表一种覆盖 78 个皮层 ROI 的空间模式。Round 4 与 Round 5 直接读取原留出标签并应用冻结的编号映射。 [标签来源与逐扫描核验](https://github.com/vanor-lavigine/WEiDA-DBS-Reproduction/blob/58bb1ad27964150cfa5765018967f4604804222f/BOLD_Microstate_Behavior_ON_OFF/round4/transition/results/Transition_Run_Manifest.json)
+```math
+\begin{aligned}
+r_{tk}&=\lvert u_t^\top c_k\rvert,\qquad
+w_t=\frac{\mathrm{GFP}_t^2}{\operatorname{mean}_{s\in V}(\mathrm{GFP}_s^2)}\\
+\widehat z&=\arg\min_z\left[\sum_{t\in W}w_t(1-r_{t,z_t}^2)+0.04\sum_{(t,t+1)\in\mathcal{A}_W}\mathbf{1}(z_t\ne z_{t+1})\right]
+\end{aligned}
+```
 
-#### 步骤 6｜从标签序列计算每次扫描的动态指标
+#### 步骤 5｜统一 M1–M4 编号
 
-设 $`T_v`$ 为有效 TR 数，$`n_k`$ 为分到 $`M_k`$ 的有效 TR 数，$`R_k`$ 为该状态的连续段数。一个连续段在状态切换或无效帧处结束。保留观测窗内可见的首尾片段。
+以第 0 折为参照，对各折模板按绝对空间相关做一对一匹配，再按冻结映射统一状态编号。
 
-| 指标 | 计算 | 单位 |
-|---|---|---|
-| 占用率（Coverage） | $`n_k/T_v`$ | 比例，乘 100 为百分比 |
-| 平均持续时间（Duration） | $`2.1\,n_k/R_k`$ | 秒/段。无该状态连续段时为缺失 |
-| 出现率（Occurrence） | $`R_k/(2.1\,T_v)`$ | 段/秒。乘 60 为段/分钟 |
-| 转移概率（Transition probability） | 同一连续有效块内累计 $`i\to j`$ 的次数 $`N_{ij}`$，再算 $`N_{ij}/\sum_{\ell=1}^{4}N_{i\ell}`$ | 条件概率，分母包含自循环。没有有效后继的来源行保留缺失 |
+```math
+\begin{aligned}
+\pi_f&=\arg\max_{\pi\in S_4}\sum_{k=1}^{4}\lvert(c_k^{(f)})^\top c_{\pi(k)}^{(0)}\rvert\\
+z_t^{\mathrm{ref}}&=\pi_f(\widehat z_t)
+\end{aligned}
+```
 
-**标签计数示例**　两个连续有效块分别为「M4、M4、M2、M4」和「M4、M4、M3、M3」，中间有无效帧。按 8 个有效 TR 计，M4 有 5 帧、3 段（长度分别为 2、1、2 TR），占用率为 $`5/8=62.5\%`$，平均持续时间为 $`2.1\times5/3=3.5`$ 秒。块内共有 4 个以 M4 为来源的有效相邻帧对，其中 2 个是 M4→M4，因此自循环概率为 $`2/4=50\%`$。两个块边界的 M4 标签分别计入各自的连续段，转移计数只在各块内部进行。
+#### 步骤 6｜计算微状态指标
 
-**实际数据核验**　冻结主窗的 65 次扫描共保留 12,574 个有效 TR 和 12,509 个有效相邻帧对。后续报告先按扫描计算动态指标，再汇总组间差异或患者 ON−OFF 配对差。 [Round 4 转移矩阵报告](https://github.com/vanor-lavigine/WEiDA-DBS-Reproduction/blob/58bb1ad27964150cfa5765018967f4604804222f/BOLD_Microstate_Behavior_ON_OFF/round4/transition/reports/A3_Transition_Dynamics_Report.md)
+按连续有效块统计总有效帧数、状态帧数、连续段数和相邻转移次数，计算占用率、持续时间、出现率及含自循环的转移概率。
+
+```math
+\begin{aligned}
+\mathrm{Coverage}_k&=\frac{n_k}{T_v},& \mathrm{Duration}_k&=\frac{2.1\,n_k}{R_k}\\
+\mathrm{Occurrence}_k&=\frac{R_k}{2.1\,T_v},& P_{ij}&=\frac{N_{ij}}{\sum_{\ell=1}^4N_{i\ell}}
+\end{aligned}
+```
 
 ---
 
