@@ -460,10 +460,17 @@ $$
 在 25 名患者中，分别用两次扫描的平均帧间头部位移（FD）差值和标准化帧间信号变化（DVARS）差值做调整。每次只放入一种指标，估计两次扫描在该指标上没有差别时的转移变化。对单条路径和全部 12 条路径使用同一思路。
 
 $$
-\Delta P_p=\beta_0+\beta_1\cdot\Delta H_p+\varepsilon_p
+\begin{aligned}
+\Delta P_p
+&=\beta_0+\beta_1\,\Delta H_p+\varepsilon_p,\\
+\Delta\boldsymbol P_p
+&=\boldsymbol\beta_0+
+\boldsymbol\beta_1\,\Delta H_p+\boldsymbol\varepsilon_p,
+\qquad H\in\{\mathrm{FD},\mathrm{stdDVARS}\}.
+\end{aligned}
 $$
 
-**符号**　对某条路径，$`\Delta P_p`$ 是患者 $`p`$ 的 ON 减 OFF 概率差，$`\Delta H_p`$ 是同一人的 FD 或 DVARS 差值。$`\beta_0`$ 是头动差为零时估计的条件差，$`\beta_1`$ 是头动项系数，$`\varepsilon_p`$ 是残差。整体模型同时估计 12 条路径。
+**符号**　$`p`$ 为患者，$`\Delta P_p`$ 为单路径 ON−OFF 差值，$`\Delta\boldsymbol P_p`$ 为 12 维转移差向量，$`\Delta H_p`$ 为同一患者的 FD 或标准化 DVARS 差值。两项协变量分别调整、并非同时入模；截距表示该协变量变化为零时的估计条件差。
 
 ### 实验结果
 
@@ -494,7 +501,22 @@ $$
 \widetilde{P}_{ij}=\frac{N_{ij}+0.5}{\sum_{k=1}^{4}N_{ik}+2}
 $$
 
-**符号**　$`N_{ij}`$ 是从状态 $`i`$ 到 $`j`$ 的次数，$`k`$ 遍历四个去向。每格加 0.5 后，一行总数增加 2，$`\widetilde{P}_{ij}`$ 是由此得到的平滑概率。
+**符号**　$N_{ij}$ 是从状态 $i$ 到 $j$ 的计数，$k$ 遍历四个去向。每格加 0.5 后，一行总数增加 2，$\widetilde P_{ij}$ 是平滑概率。对每个来源状态，用四维组成比例定义三个正交 ILR 坐标：
+
+$$
+\begin{aligned}
+z_{i1}&=\frac{1}{\sqrt2}
+\ln\frac{\widetilde P_{i1}}{\widetilde P_{i2}},\\
+z_{i2}&=\frac{1}{\sqrt6}
+\ln\frac{\widetilde P_{i1}\widetilde P_{i2}}
+{\widetilde P_{i3}^{\,2}},\\
+z_{i3}&=\frac{1}{\sqrt{12}}
+\ln\frac{\widetilde P_{i1}\widetilde P_{i2}
+\widetilde P_{i3}}{\widetilde P_{i4}^{\,3}}.
+\end{aligned}
+$$
+
+这三个坐标使用与冻结代码相同的正交 Helmert 基；四行共得到 12 个 ILR 坐标。ILR 衡量相对去向的组成变化，并未重新定义 M1–M4。
 
 ### 实验结果
 
@@ -534,7 +556,7 @@ $$
 R_p=100\cdot\frac{I_p}{S_p^{\mathrm{OFF}}}
 $$
 
-**符号**　$`R_p`$ 是相对于 OFF 评分的改善率，以百分数表示，例如数值 25 表示改善 25%。该项 OFF 评分为零时，其改善率记为缺失，绝对减分仍可计算。
+**符号**　$`R_p`$ 是相对于 OFF 评分的改善百分比，公式只在 $`S_p^{\mathrm{OFF}}>0`$ 时有定义，例如数值 25 表示改善 25%。OFF 分数为零时，改善率记为缺失，绝对减分仍可计算。
 
 ### 实验结果
 
@@ -562,10 +584,17 @@ $$
 
 ### 方法与公式
 
-每名患者贡献一个影像变化值（ON 减 OFF）和一个临床改善值。持续时间和转移概率配绝对减分，占用率配相对改善率。Spearman 检验比较两列数值的排名是否同向或反向变化，再按原先规定的比较范围做 BH 校正。
+每名患者贡献一个影像变化值（ON−OFF）和一个临床改善值（OFF−ON）。持续时间、转移概率配绝对减分，占用率配相对改善率。Spearman 检验比较患者排名是否同向或反向变化，并按原预设家族进行 BH 校正。
 
 $$
-\rho_s=\mathrm{corr}\left(\mathrm{rank}(\Delta X),\mathrm{rank}(Y)\right)
+\begin{aligned}
+\Delta X_p&=X_p^{\mathrm{ON}}-X_p^{\mathrm{OFF}},\\
+I_p&=S_p^{\mathrm{OFF}}-S_p^{\mathrm{ON}},\\
+\rho_s&=\operatorname{corr}
+\left(\operatorname{rank}(\boldsymbol{\Delta X}),
+\operatorname{rank}(\boldsymbol Y)\right),
+\qquad Y_p\in\{I_p,R_p\}.
+\end{aligned}
 $$
 
 **符号**　$`\Delta X`$ 是各患者某一影像指标的 ON 减 OFF 差值，$`Y`$ 是同一批患者逐人对应的绝对减分或改善率。$`\mathrm{rank}`$ 表示分别给两列数值排名，并列值取平均名次。$`\mathrm{corr}`$ 是两列名次的 Pearson 相关，所得 $`\rho_s`$ 就是 Spearman 相关系数。
@@ -588,7 +617,15 @@ $$
 | M4→M4 | 运动总分改善 | −0.448 | 0.02470 | 0.41432 |
 | M4→M4 | 运动徐缓改善 | −0.488 | 0.01338 | 0.41432 |
 
-把 M4→M4、M4→M1 和 M3→M4 三条路径的概率变化同时放进线性模型，估计它们与运动总分改善量的关系。模型在这 25 人中解释了 25.9% 的改善量变异（样本内决定系数为 0.259），置换 P = 0.09429。 [Round 5 历史评分关联](https://github.com/vanor-lavigine/WEiDA-DBS-Reproduction/blob/58bb1ad27964150cfa5765018967f4604804222f/BOLD_Microstate_Behavior_ON_OFF/round5/reports/M4_Clinical_Interpretation.md)
+把 M4→M4、M4→M1 和 M3→M4 三条路径的概率变化同时放进线性模型，估计其与运动总分绝对改善量的关系。
+
+$$
+I_p=\beta_0+\beta_{44}\Delta P_{44,p}
++\beta_{41}\Delta P_{41,p}
++\beta_{34}\Delta P_{34,p}+\varepsilon_p.
+$$
+
+模型在这 25 人中的样本内决定系数为 $R^2=0.259$（描述 25.9% 的样本内改善量变异），整人重排检验 $P=0.09429$。 [Round 5 历史评分关联](https://github.com/vanor-lavigine/WEiDA-DBS-Reproduction/blob/58bb1ad27964150cfa5765018967f4604804222f/BOLD_Microstate_Behavior_ON_OFF/round5/reports/M4_Clinical_Interpretation.md)
 
 ### 结论
 
