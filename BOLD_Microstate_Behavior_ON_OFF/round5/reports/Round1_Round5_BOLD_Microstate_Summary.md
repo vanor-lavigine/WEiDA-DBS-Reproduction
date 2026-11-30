@@ -25,53 +25,42 @@ HC 指健康对照。本队列有 15 名 HC 提供影像参照，WEiDA 原论文
 
 ### 1.2 微状态怎么计算
 
-**1. 提取脑区信号**　每个时刻取各脑区的体素均值，一次扫描得到 78 列 BOLD 时序。
+使用 0.01–0.08 Hz 的 BOLD 时序，帧间隔为 2.1 秒。按人分五折，同一患者的 ON/OFF 同折，每轮用四折训练模板并标注留出的一折，训练时每人总权重相同。
+
+**1. 提取脑区信号**　第 $`t`$ 帧，在 AAL78 的每个脑区 $`V_i`$ 内，对各体素的 BOLD 信号 $`B_v(t)`$ 取平均。
 
 ```math
-x_{ti}=\frac{1}{|V_i|}\sum_{v\in V_i} B_v(t),\qquad
-\mathbf X=(x_{ti})\in\mathbb R^{T\times78}.
+x_{ti}=\frac{1}{|V_i|}\sum_{v\in V_i} B_v(t).
 ```
 
-**2. 标准化空间图**　脑区时序去线性趋势得 $`y_{ti}`$，沿时间标准化后逐帧减去空间均值。
+**2. 沿时间标准化**　每个脑区先去线性趋势，再用该区有效帧的时间均值 $`\bar y_i`$ 和样本标准差 $`s_i`$ 标准化信号 $`y_{ti}`$。
 
 ```math
-z_{ti}=\frac{y_{ti}-\bar y_i}{s_i},\qquad
-u_{ti}=z_{ti}-\frac{1}{78}\sum_{j=1}^{78} z_{tj}.
+z_{ti}=\frac{y_{ti}-\bar y_i}{s_i}.
 ```
 
-**3. 选取训练峰**　取空间幅度 $`A_t`$ 高于前后有效帧的时刻，用其单位空间图 $`\mathbf q_t`$ 训练。
+**3. 用 GFP 选取训练峰**　GFP（Global Field Power）是每帧 78 个脑区信号相对该帧均值 $`\bar z_t`$ 的空间标准差，连续三帧均有效时，选取 GFP 严格高于两侧的中间帧。
 
 ```math
-A_t=\frac{\|\mathbf u_t\|_2}{\sqrt{78}},\qquad
-\mathbf q_t=\frac{\mathbf u_t}{\|\mathbf u_t\|_2},\qquad
-A_t>\max(A_{t-1}, A_{t+1}).
+\mathrm{GFP}_t=\sqrt{\frac{1}{78}\sum_{i=1}^{78}\left(z_{ti}-\bar z_t\right)^2}.
 ```
 
-**4. 学习四张模板**　按人分五折（同人 ON/OFF 同折），在训练折用参与者等权的改进 K 均值将峰图聚为四类。
+**4. 用改进 K 均值学习四张模板**　将训练峰图减去帧内均值并缩放到单位长度，得到 $`\mathbf q_t`$，把它分给绝对空间相关最高的模板 $`\mathbf m_k`$，再用各组的加权第一主方向更新模板，直至分组稳定。
 
 ```math
-\widehat{\mathbf M}=\arg\max_{\|\mathbf m_k\|_2=1}
-\sum_{p\in\mathcal P_{\mathrm{train}}} w_p
-\max_{1\le k\le4}(\mathbf q_p^{\mathsf T}\mathbf m_k)^2.
+k(t)=\arg\max_{k\in\{1,2,3,4\}}\left|\mathbf q_t^{\mathsf T}\mathbf m_k\right|.
 ```
 
-**5. 逐帧标注状态**　对留出扫描逐帧算空间相关绝对值，在每个连续块内选总代价最低的序列，每切换一次加 0.04。
+**5. 给留出扫描标注状态**　在每个连续有效段，结合按 GFP 平方加权的逐帧匹配误差之和 $`E_{\mathrm{fit}}`$ 与状态切换次数 $`S`$，选总代价最低的标签序列。
 
 ```math
-\begin{aligned}
-r_{tk}&=\left|\mathbf q_t^{\mathsf T}\mathbf m_k\right|,\qquad
-c_t(k)=\frac{A_t^2}{\langle A^2\rangle_{\mathrm{valid}}}(1-r_{tk}^2),\\[0pt]
-\widehat{\boldsymbol\ell}_B&=\arg\min_{\boldsymbol\ell}
-\left[\sum_{t\in B}c_t(\ell_t)+0.04\sum_{t,\,t+1\in B}\mathbb I(\ell_t\ne\ell_{t+1})\right].
-\end{aligned}
+E=E_{\mathrm{fit}}+0.04\,S.
 ```
 
-**6. 汇总每次扫描**　在 $`N`$ 帧内按各态帧数 $`n_k`$、段数 $`b_k`$ 和拟合度，求占用率、平均停留时间与解释方差贡献（GEV）。
+**6. 汇总每次扫描**　在共同有效窗内，按帧数占比算占用率，按相邻帧去向算转移概率，用状态 $`k`$ 的帧数 $`n_k`$ 和连续段数 $`b_k`$ 算平均持续时间。
 
 ```math
-C_k=\frac{n_k}{N},\qquad
-D_k=2.1\,\frac{n_k}{b_k}\ \mathrm{s},\qquad
-\mathrm{GEV}_k=\frac{\sum_{t:\,\hat\ell_t=k} A_t^2 r_{tk}^2}{\sum_{t\in\mathcal W}A_t^2}.
+D_k=\frac{2.1\,n_k}{b_k}\ \mathrm{s}.
 ```
 
 ### 1.3 计算口径与表格读法
