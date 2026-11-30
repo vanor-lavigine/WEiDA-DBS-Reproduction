@@ -1,0 +1,73 @@
+{
+  "shared_template_shape": [
+    4,
+    78
+  ],
+  "fixed_initializations": 50,
+  "qualified_states": [
+    "M1",
+    "M2",
+    "M3",
+    "M4"
+  ],
+  "scans": 65,
+  "participants": 40,
+  "verified_pairs": 25,
+  "same_window_scans": 65,
+  "acquired_trs_per_scan": 210,
+  "common_valid_trs": 12574,
+  "fd_valid_trs": 10940,
+  "adjacent_common_tr_pairs": 12509,
+  "scans_with_valid_transition_recount": 65,
+  "condition_counts": {
+    "HC": 15,
+    "ON": 25,
+    "OFF": 25
+  },
+  "verified_test_family_slots": {
+    "clinical_paired_R1": 5,
+    "duration_paired_R1": 4,
+    "duration_clinical_R1": 20,
+    "coverage_rate_R3": 20,
+    "coverage_absolute_R3": 20,
+    "clinical_transition_R4": 80,
+    "clinical_transition_R5": 80,
+    "duration_clinical_R1_date_verified": 20,
+    "duration_clinical_R1_fd_censor_s1": 20,
+    "OFF_HC_duration_fd_censor_s1": 4,
+    "OFF_HC_duration_original_common": 4,
+    "V4 Coverage: HC contrasts": 8,
+    "V4 Coverage: paired": 4,
+    "V4 Duration: HC contrasts": 8,
+    "V4 Duration: paired": 4,
+    "V4 GEV": 12,
+    "V4 Occurrence: HC contrasts": 8,
+    "V4 Occurrence: paired": 4,
+    "V4 Spatial Dispersion": 12,
+    "V4 Switching Rate": 3,
+    "V4 Transition Probability": 36,
+    "R4_ExitConditional": 36,
+    "R4_WEiDA": 36,
+    "R5_Wald": 1,
+    "R5_ILR": 5,
+    "R5_motion": 8,
+    "R5_joint": 1,
+    "R5_baseline": 7
+  },
+  "primary_wald_dimensions": 12,
+  "reports": 4,
+  "comparison_figures": 7,
+  "key_results": 10,
+  "comparison_result_rows": 1152,
+  "additional_public_inventory_counts": {
+    "results": 55,
+    "manifests": 3,
+    "reports": 4
+  },
+  "unit_and_frozen_parity_tests": {
+    "tests": 16,
+    "skipped": 0,
+    "failures": 0,
+    "errors": 0
+  }
+}

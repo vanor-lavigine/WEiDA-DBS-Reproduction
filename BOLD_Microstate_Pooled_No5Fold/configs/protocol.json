@@ -1,0 +1,70 @@
+{
+  "frozen_commit": "0504f7e844b22db1bf0ea565b902a9b732013abb",
+  "freeze_branch": "freeze/a3-fivefold-r1-r5-20261130",
+  "experiment_branch": "experiment/a3-pooled-no5fold-20261130",
+  "cohort": {"participants": 40, "scans": 65, "HC": 15, "ON": 25, "OFF": 25, "pd_pairs": 25},
+  "analysis": {
+    "atlas": "AAL78",
+    "acquired_trs": 210,
+    "tr_seconds": 2.1,
+    "band_hz": [0.01, 0.08],
+    "band_profile": "F1",
+    "normalization": "N0",
+    "states": 4,
+    "learner": "G1",
+    "decoder": "S1",
+    "polarity_invariant": true,
+    "lambda": 0.04,
+    "training_banks": 1,
+    "g1_settings": {
+      "seed": 961407,
+      "n_init": 50,
+      "max_iter": 240,
+      "axis_tolerance": 0.00002,
+      "relative_objective_tolerance": 0.000001
+    },
+    "scan_weights": {"HC": 1, "ON": 0.5, "OFF": 0.5},
+    "matching": {"reference_fold": 0, "min_abs_cosine": 0.60, "min_row_and_column_gap": 0.05},
+    "fd": {"strict_threshold_mm": 0.50, "preceding_trs": 1, "following_trs": 2},
+    "frozen_window": "A3 held-out common support retained per scan",
+    "training_includes_evaluated_scans": true
+  },
+  "frozen_references": [
+    {
+      "role": "A3_Rounds_1_to_5_and_V4_to_V7_public",
+      "checkout": ".",
+      "commit": "0504f7e844b22db1bf0ea565b902a9b732013abb",
+      "roots": [
+        "BOLD_Microstate_Behavior_ON_OFF",
+        "BOLD_Microstate_M1_Robustness",
+        "BOLD_Microstate_Mechanistic_Decomposition",
+        "V3_BOLD_Microstate_Method_Optimization",
+        "V4_Microstate_Statistical_Significance",
+        "V4_WEiDA_Statistical_Framework_Microstate",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization",
+        "V6_DBS_ON_OFF_Microstate_Dynamics",
+        "experiments/bold_microstates_v1"
+      ]
+    },
+    {
+      "role": "OFF_HC_Duration_BH4_and_FD",
+      "checkout": "WEiDA-Behavior-OFFHC",
+      "commit": "97e471a3fea058d469c60a023d8f028d3ad82b6d",
+      "published_report_commit": "ddfb95da200fabcb5b84b0663ad5bf074e52a080",
+      "roots": ["BOLD_Microstate_Behavior_OFF_HC"]
+    },
+    {
+      "role": "V4_runtime_source",
+      "checkout": "WEiDA-DBS-V4",
+      "commit": "0771606a7a6687fb9cd2816130c9924f79f47c0e",
+      "roots": [
+        "V4_BOLD_Microstate_Reliability/configs",
+        "V4_BOLD_Microstate_Reliability/scripts",
+        "V3_BOLD_Microstate_Method_Optimization/scripts",
+        "V3_BOLD_Microstate_Method_Optimization/manifests",
+        "V4_WEiDA_Statistical_Framework_Microstate/scripts",
+        "experiments/bold_microstates_v1"
+      ]
+    }
+  ]
+}

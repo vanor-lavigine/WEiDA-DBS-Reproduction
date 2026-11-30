@@ -1,0 +1,21 @@
+state,clinical_endpoint,clinical_definition,n,n_off_zero,n_missing,n_excluded,analysis,rho,raw_p,direction,reason,fdr_q,bh_family_size,passes_fdr,evidence
+M1,total,原表运动总分，33 项人工条目重算,25,0,0,0,absolute_same_cases,0.030408015168895738,0.8852721429306023,positive,,0.9474939113892219,20,False,no_evidence
+M1,rigidity,强直五项合计,25,0,0,0,absolute_same_cases,0.22162553250665923,0.28700843283353394,positive,,0.94531611896544609,20,False,no_evidence
+M1,bradykinesia,运动徐缓十一项合计,25,0,0,0,absolute_same_cases,-0.1908623692484287,0.36077172179112293,negative,,0.94531611896544609,20,False,no_evidence
+M1,tremor,震颤十项合计,19,6,0,6,absolute_same_cases,0.25067620315855854,0.3006043643582913,positive,,0.94531611896544609,20,False,no_evidence
+M1,gait_balance,三项步态与平衡探索性合计,25,0,0,0,absolute_same_cases,0.1058815292971181,0.61445547732753991,positive,,0.94531611896544609,20,False,no_evidence
+M2,total,原表运动总分，33 项人工条目重算,25,0,0,0,absolute_same_cases,-0.13356431979249139,0.52445484691507716,negative,,0.94531611896544609,20,False,no_evidence
+M2,rigidity,强直五项合计,25,0,0,0,absolute_same_cases,0.11081276625332961,0.59796681516397632,positive,,0.94531611896544609,20,False,no_evidence
+M2,bradykinesia,运动徐缓十一项合计,25,0,0,0,absolute_same_cases,-0.073260303347881722,0.72782786493612206,negative,,0.9474939113892219,20,False,no_evidence
+M2,tremor,震颤十项合计,19,6,0,6,absolute_same_cases,-0.18335679877675481,0.45242405134645014,negative,,0.94531611896544609,20,False,no_evidence
+M2,gait_balance,三项步态与平衡探索性合计,25,0,0,0,absolute_same_cases,-0.37521515325062382,0.064571227655625021,negative,,0.89108144229191766,20,False,no_evidence
+M3,total,原表运动总分，33 项人工条目重算,25,0,0,0,absolute_same_cases,0.046189390129968214,0.82646311914621418,positive,,0.9474939113892219,20,False,no_evidence
+M3,rigidity,强直五项合计,25,0,0,0,absolute_same_cases,-0.33011355541201687,0.10704552555526899,negative,,0.89108144229191766,20,False,no_evidence
+M3,bradykinesia,运动徐缓十一项合计,25,0,0,0,absolute_same_cases,0.17543914749097991,0.40156974163653192,positive,,0.94531611896544609,20,False,no_evidence
+M3,tremor,震颤十项合计,19,6,0,6,absolute_same_cases,-0.17804210895713873,0.46585555183227978,negative,,0.94531611896544609,20,False,no_evidence
+M3,gait_balance,三项步态与平衡探索性合计,25,0,0,0,absolute_same_cases,0.30838498646993329,0.13366221634378764,positive,,0.89108144229191766,20,False,no_evidence
+M4,total,原表运动总分，33 项人工条目重算,25,0,0,0,absolute_same_cases,0.061970765091040679,0.76854908060475435,positive,,0.9474939113892219,20,False,no_evidence
+M4,rigidity,强直五项合计,25,0,0,0,absolute_same_cases,0.022085061805733525,0.91654689630825237,positive,,0.9474939113892219,20,False,no_evidence
+M4,bradykinesia,运动徐缓十一项合计,25,0,0,0,absolute_same_cases,0.013880899581703906,0.9474939113892219,positive,,0.9474939113892219,20,False,no_evidence
+M4,tremor,震颤十项合计,19,6,0,6,absolute_same_cases,0.12578099239758059,0.60788770710462403,positive,,0.94531611896544609,20,False,no_evidence
+M4,gait_balance,三项步态与平衡探索性合计,25,0,0,0,absolute_same_cases,0.015701063279800781,0.94062012026679365,positive,,0.9474939113892219,20,False,no_evidence

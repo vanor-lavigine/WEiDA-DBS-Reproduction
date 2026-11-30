@@ -1,0 +1,138 @@
+{
+  "scans": 65,
+  "groups": {
+    "OFF": 25,
+    "ON": 25,
+    "HC": 15
+  },
+  "patient_pairs": 25,
+  "clinical_eligibility": {
+    "total": {
+      "absolute_available": 25,
+      "rate_available": 25,
+      "off_zero": 0,
+      "other_missing_rate": 0,
+      "negative_rate": 0,
+      "zero_rate": 0
+    },
+    "rigidity": {
+      "absolute_available": 25,
+      "rate_available": 25,
+      "off_zero": 0,
+      "other_missing_rate": 0,
+      "negative_rate": 1,
+      "zero_rate": 1
+    },
+    "bradykinesia": {
+      "absolute_available": 25,
+      "rate_available": 25,
+      "off_zero": 0,
+      "other_missing_rate": 0,
+      "negative_rate": 1,
+      "zero_rate": 2
+    },
+    "tremor": {
+      "absolute_available": 25,
+      "rate_available": 19,
+      "off_zero": 6,
+      "other_missing_rate": 0,
+      "negative_rate": 0,
+      "zero_rate": 1
+    },
+    "gait_balance": {
+      "absolute_available": 25,
+      "rate_available": 25,
+      "off_zero": 0,
+      "other_missing_rate": 0,
+      "negative_rate": 2,
+      "zero_rate": 7
+    }
+  },
+  "m4_hc_reference": {
+    "distance_definition": "abs(M4_OFF - HC mean) minus abs(M4_ON - same HC mean), seconds",
+    "primary_estimand": "mean within-patient distance reduction",
+    "distance_zero_tolerance_seconds_only_for_counts": 1e-12,
+    "n_closer_and_m4_shorter": 16,
+    "n_m4_shorter": 17,
+    "interval": "95% bootstrap percentile with joint patient pairs and resampled HC mean in each draw",
+    "draws": 9999,
+    "seed": 20261127
+  },
+  "motion_order": {
+    "n_pairs": 25,
+    "on_first": 24,
+    "off_first": 0,
+    "order_unknown": 1,
+    "order_effect_identifiable": false,
+    "legacy_date_verified": 22,
+    "round4_both_same_day": 21,
+    "round4_both_same_visit": 0,
+    "head_motion_available_pairs": 25,
+    "std_dvars_source": "mean standardized DVARS (ON minus OFF), fixed V6 variable",
+    "quality": {
+      "status": "pooled labels on verified V4/V10 mask-only exposure",
+      "mode": "fd_censor_frozen_labels",
+      "scans": 50,
+      "counts": {
+        "OFF": {
+          "original_frames": 4852,
+          "retained_frames": 4334,
+          "valid_blocks": 94,
+          "adjacency_pairs": 4240
+        },
+        "ON": {
+          "original_frames": 4810,
+          "retained_frames": 4112,
+          "valid_blocks": 134,
+          "adjacency_pairs": 3978
+        }
+      }
+    },
+    "motion_family_slots": 8
+  },
+  "families": {
+    "V4_scalar": {
+      "all": 99,
+      "Coverage: HC contrasts": 8,
+      "Coverage: paired": 4,
+      "Duration: HC contrasts": 8,
+      "Duration: paired": 4,
+      "GEV": 12,
+      "Occurrence: HC contrasts": 8,
+      "Occurrence: paired": 4,
+      "Spatial Dispersion": 12,
+      "Switching Rate": 3,
+      "Transition Probability": 36
+    },
+    "OFF_HC_duration": {
+      "fd_censor_s1": 4,
+      "original_common": 4
+    },
+    "round1": {
+      "clinical": 5,
+      "duration": 4,
+      "duration_motor": 20,
+      "date_verified": 20,
+      "fd_censor_s1": 20
+    },
+    "round3": {
+      "coverage_rate": 20,
+      "coverage_absolute_same_cases": 20
+    },
+    "round4": {
+      "ExitConditional": 36,
+      "WEiDA": 36,
+      "Clinical_WEiDA": 80
+    },
+    "round5": {
+      "P0_primary": 1,
+      "P2_ILR": 5,
+      "P3_motion": 8,
+      "P4_historical_spearman": 80,
+      "P4_joint": 1,
+      "P4_baseline": 7
+    }
+  },
+  "consumed_input_file_count": 85,
+  "input_collection_sha256": "4d0de47fadb0def59689341ba97f67ba8e652625e7e4c3a307a106a290940faf"
+}

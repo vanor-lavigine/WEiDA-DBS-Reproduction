@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-30",
+  "timezone": "Asia/Shanghai",
+  "historical_105_source": {
+    "direct_ssh_check": "host reached, non-interactive authentication rejected",
+    "frozen_derivative_access": "local copies of the historical ROI series, with the original 105 transfer and source-audit receipts",
+    "input_level": "AAL78 preprocessed ROI series on the acquired 210-TR timeline",
+    "upstream_preprocessing_rerun": false
+  },
+  "secondary_server_check": "Configured lab-server accepted SSH. The historical 105 derivative directory and the checked mirror locations were unavailable there.",
+  "original_frozen_cache_and_linkage": "See the experiment preflight, source SHA256 receipts and run verification for the locally accessed V4/V6 cache, clinical, motion and order inputs."
+}

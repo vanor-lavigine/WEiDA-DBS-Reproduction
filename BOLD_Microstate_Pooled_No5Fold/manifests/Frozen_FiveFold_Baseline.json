@@ -1,0 +1,2272 @@
+{
+  "freeze_branch": "freeze/a3-fivefold-r1-r5-20261130",
+  "frozen_commit": "0504f7e844b22db1bf0ea565b902a9b732013abb",
+  "frozen_tracked_files": {
+    "A3_Rounds_1_to_5_and_V4_to_V7_public": {
+      "commit": "0504f7e844b22db1bf0ea565b902a9b732013abb",
+      "tree": "4d267a94d4e2a67e8785cedb77f112614a867d2f",
+      "git_blob_byte_sha256": {
+        "BOLD_Microstate_Behavior_ON_OFF/.gitignore": "7da89eb4a6b1ca81f2f687bbd8959a811684aaa4dcb55103cb43505d7429f9c6",
+        "BOLD_Microstate_Behavior_ON_OFF/ANALYSIS_PLAN.md": "5ddfacb3c73c5562ab31e23e7c3f1261d64290e5bdfefa3718a41e507d877cc8",
+        "BOLD_Microstate_Behavior_ON_OFF/configs/protocol.json": "60fa9362d891a740ada3403556d934d15185db22f920c9e40d07403e84df638c",
+        "BOLD_Microstate_Behavior_ON_OFF/configs/test_registry.csv": "97d51742968c2d455be38ea33e4d85d16088d09a2156e896e950e1e4fa9798f5",
+        "BOLD_Microstate_Behavior_ON_OFF/figures/Clinical_Paired_Changes.png": "5b5ad87f201904cf7fcdbb6dcfc49e95aada34d505dd1741084eab51a068220c",
+        "BOLD_Microstate_Behavior_ON_OFF/figures/Duration_Motor_Associations.png": "5d2d29c1add9fa41a658de21a82ce8865f5a7e407628f24b0d082c10eb0ed5c3",
+        "BOLD_Microstate_Behavior_ON_OFF/reports/Behavior_ON_OFF_Report.md": "d20af88c040c27fa224e66acfa391eb02dd9a5b151246ee343a5d6b1947340c4",
+        "BOLD_Microstate_Behavior_ON_OFF/reports/Data_and_Score_Audit.md": "355b4a6e916d45a43c71710f8d06cda2c12983222917e6c06ee78f03cabbe341",
+        "BOLD_Microstate_Behavior_ON_OFF/results/Association_Sensitivities.csv": "6e99375635e7f545dcb9836c9f6a0af6e0e52bc0af66761f41d03baad648ebd3",
+        "BOLD_Microstate_Behavior_ON_OFF/results/Clinical_Paired_Results.csv": "fba402cc3ec67ab46ca00c233749cbf4a5c21c6c275184c2d2c5403379979f5e",
+        "BOLD_Microstate_Behavior_ON_OFF/results/Clinical_Reference_Descriptives.csv": "f0ecf95f66993eb87004bfb2e4e88aeb567c276b3a1e5dbe73cc65b516318dd4",
+        "BOLD_Microstate_Behavior_ON_OFF/results/Cohort_Flow.csv": "d87481f058eb66f450bd03a397c0efb4fcacd04250afeea291e1851bb02faca1",
+        "BOLD_Microstate_Behavior_ON_OFF/results/Duration_Motor_Associations.csv": "aa123641779a016789d5c1022593276280b7d4bd3eb5221f178f562ef0dd5069",
+        "BOLD_Microstate_Behavior_ON_OFF/results/Duration_Paired_Results.csv": "acc1cd3fb7f3aed4a2a04cd1b259d5c9600b1de43317f302cc2b0e461fa58be4",
+        "BOLD_Microstate_Behavior_ON_OFF/results/Run_Manifest.json": "189aa2163f245c5ce317c64771106cc2e01c7f1fcf11e1207b452d9dcfef92ae",
+        "BOLD_Microstate_Behavior_ON_OFF/results/Score_Item_Dictionary.csv": "f4dcf9e9b04c7786ed8b4b4e0b7fa5e63ec551ad6d471ec9eb33f1f49388765f",
+        "BOLD_Microstate_Behavior_ON_OFF/results/Score_Item_Dictionary.json": "9cba7e0e84a6c9a3afd40cb6e06c328c10566410233fdc9511106d426e4f5ca2",
+        "BOLD_Microstate_Behavior_ON_OFF/round2/ANALYSIS_PLAN.md": "97335d63aa12f52cd283551fb863f7d3aa7bcc0d868d8e9549f772502d6b0664",
+        "BOLD_Microstate_Behavior_ON_OFF/round2/configs/protocol.json": "ced0789a93082444f32f93ebe0a47e031c8ee71aac7eb649bde85c705ac68f33",
+        "BOLD_Microstate_Behavior_ON_OFF/round2/figures/Clinical_Improvement_Composition.png": "d15fd974994cd84714d3952dd90d8cc8c03946ce3789cc875d73864a106671a5",
+        "BOLD_Microstate_Behavior_ON_OFF/round2/figures/Clinical_Response_Proportions.png": "4933b26eaf987aa1bb5e3973dc25a1d4834dc3140ff6a217d283587699db7661",
+        "BOLD_Microstate_Behavior_ON_OFF/round2/figures/M2_M4_Response_Patterns.png": "bb6cf30dd5fcb3963d754f3eff4b744bca59f228b6481f1d1416d225bb458734",
+        "BOLD_Microstate_Behavior_ON_OFF/round2/figures/M4_HC_Reference.png": "5a427a186d4245e17b811b45964a84a728b8c672910ba347f5b4989c9e4e9187",
+        "BOLD_Microstate_Behavior_ON_OFF/round2/reports/ON_OFF_Round2_Report.md": "f04c368ea52be1e9078068a09be1cfb58baec34596397482a4dcd404a03d1b65",
+        "BOLD_Microstate_Behavior_ON_OFF/round2/results/Clinical_Improvement_Composition.csv": "21cebfe7bbf00e6132d51ab431549f31d974839dfa73c6ec062111c8a547fe12",
+        "BOLD_Microstate_Behavior_ON_OFF/round2/results/Clinical_Response_Profile.csv": "66f559374a652de59f757dc8a28c8199a9b9c33605e228b1f2a1481f69d1c773",
+        "BOLD_Microstate_Behavior_ON_OFF/round2/results/M2_M4_Duration_Change_Summary.csv": "f49ace6951f90e165411e4bdf836178f235cc777fe027940440aec41bf663411",
+        "BOLD_Microstate_Behavior_ON_OFF/round2/results/M2_M4_Response_Patterns.csv": "fb7f88011532757fdf776c0ec6d3c3486d3e7426dd61d3098420a8ddb606cf6d",
+        "BOLD_Microstate_Behavior_ON_OFF/round2/results/M4_HC_Reference_Summary.csv": "017fd14b06aaf86be0760b0078407d6000ddbc4618eb9b454519160d0000eebd",
+        "BOLD_Microstate_Behavior_ON_OFF/round2/results/Round2_Run_Manifest.json": "1ae1307c1242fb13e67d081be5dc1b9cb440adc127f72b411abe9718a9ab42b7",
+        "BOLD_Microstate_Behavior_ON_OFF/round2/scripts/brain.py": "ab3fc1ee73258af4801f07e9e86b4f7e2dd0dd6f1bf5a62e7c99a6141679c64d",
+        "BOLD_Microstate_Behavior_ON_OFF/round2/scripts/clinical.py": "e8d5715441dc42979410d24c89943ccb5de5b7ff98a2f9a7270741c11030a03c",
+        "BOLD_Microstate_Behavior_ON_OFF/round2/scripts/figures.py": "538abcc13106db279ed20dbc033fe6197663368edc960050b4f2b7871adcfbe0",
+        "BOLD_Microstate_Behavior_ON_OFF/round2/scripts/report_round2.py": "4f5e02b6d6f092d315133462fcf90bff5fb474a8715ab3222abfd62e393ff2d7",
+        "BOLD_Microstate_Behavior_ON_OFF/round2/scripts/round2_io.py": "2e156f5b7ce472c5cac7071e193de24d74bc9a6187ee2beb35d1055ea73dccc5",
+        "BOLD_Microstate_Behavior_ON_OFF/round2/scripts/run_round2.py": "0a1a0fd87cc441ecf37bcb542ea798ce1d411211ad9df9d1b71e3177695bf40e",
+        "BOLD_Microstate_Behavior_ON_OFF/round2/scripts/verify_round2.py": "943d874a1e0a005baabd7068ae3efaa0b222c199b219a8d4d13412f2f681138f",
+        "BOLD_Microstate_Behavior_ON_OFF/round2/tests/test_clinical.py": "b1938b9b85a8f04039ac0ace7085a3f7adfa6d2cabee1181368293375d2555ac",
+        "BOLD_Microstate_Behavior_ON_OFF/round2/tests/test_round2_brain.py": "882dd92ac01874896585d4725137674fd28bfebd110a72b32bc492be50a47cf2",
+        "BOLD_Microstate_Behavior_ON_OFF/round3/ANALYSIS_PLAN.md": "25bb03f7a96d4898b46499132e8a7c49f03ddef43070bd9ba00d7f2126a27443",
+        "BOLD_Microstate_Behavior_ON_OFF/round3/configs/protocol.json": "6d23436463e89b679c070f68912e44771efe11361616a4cd613b0fd2d0cab6fc",
+        "BOLD_Microstate_Behavior_ON_OFF/round3/configs/test_registry.csv": "52b00422cdbd612807bbf0fc2c9610b4f1a4f9d9ed0f8ea5ac9a249a0e9b2698",
+        "BOLD_Microstate_Behavior_ON_OFF/round3/figures/Coverage_Clinical_Rate_Heatmap.png": "d30aefc74121585d0da2fb879ae6357ce322c984a6418d1d9d7aaa16833c0315",
+        "BOLD_Microstate_Behavior_ON_OFF/round3/reports/ON_OFF_Coverage_Clinical_Rate_Report.md": "1f9335563d00be627109cc553352b2b00c37102e71b18fa861d5d94879bea0bf",
+        "BOLD_Microstate_Behavior_ON_OFF/round3/results/Clinical_Rate_Eligibility.csv": "f51ac19fb3aad0dbdd180d6b8245c01e218a21808d3e94a4a99d744a7861ac38",
+        "BOLD_Microstate_Behavior_ON_OFF/round3/results/Coverage_Change_Summary.csv": "6758de635137bb412ab586319a4f904e47ba99a5e951b6508bbb7324af54e46b",
+        "BOLD_Microstate_Behavior_ON_OFF/round3/results/Coverage_Clinical_Absolute_Associations.csv": "a0906182fcb716bfbaf9397336f5a7560fed9d7c97e9ae5bd5bdbacb65a1cc1e",
+        "BOLD_Microstate_Behavior_ON_OFF/round3/results/Coverage_Clinical_Rate_Associations.csv": "a602e11a5c76e75a5e020135b216f5af22cf72c47870e69932ed5bd44f1e0f51",
+        "BOLD_Microstate_Behavior_ON_OFF/round3/results/Round3_Run_Manifest.json": "4acc949bf8cb4ad16e466141b79b7e5b90107fb351ecdca67a15fa16f26519d6",
+        "BOLD_Microstate_Behavior_ON_OFF/round3/scripts/coverage_figures.py": "eef60ffacf74ed1142533b503306750e34cae6e5dd2f71ff6da8a4a9592b0db1",
+        "BOLD_Microstate_Behavior_ON_OFF/round3/scripts/coverage_inputs.py": "b41e62780aa6d5ca8ae1358226712e3ea04da74e695ca68d762f6965a201f548",
+        "BOLD_Microstate_Behavior_ON_OFF/round3/scripts/coverage_report.py": "a6e5194fee573faab02ab350352a0a7e3320fab005619369edcf309d8606a1c7",
+        "BOLD_Microstate_Behavior_ON_OFF/round3/scripts/coverage_stats.py": "e66cca058cf602d52b0853019089b94c018cf8227769e1343728a295a3c8402e",
+        "BOLD_Microstate_Behavior_ON_OFF/round3/scripts/round3_io.py": "790cbec9bbb1f8dee8927701cce459a48f4366016102389cbb7a5c5dd94d9369",
+        "BOLD_Microstate_Behavior_ON_OFF/round3/scripts/run_round3.py": "d82b1286fca7b7863f65b49e5226a61033265f2c66e1a2e7af17633765e8acf1",
+        "BOLD_Microstate_Behavior_ON_OFF/round3/scripts/verify_round3.py": "96158cf84fe4e860c5d5c5563889436e03a5e68a9e2794ab2aaef067552cf446",
+        "BOLD_Microstate_Behavior_ON_OFF/round3/tests/test_verify_round3.py": "c63b210245eaaccfb6605424dcea01a739cd0153401159aabfa4d7d92364d57e",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/audit/ANALYSIS_PLAN.md": "608c4bfd7e28ca8b55c40d419e2b1d9c03b73ec36da1dc505aa43aac7312e470",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/audit/Clinical_Scan_Visit_Matching.csv": "2f9e7117e940febed83317e9ccbfb2d3002aaa350878ce7ad0f2ca91e717c592",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/audit/Clinical_Timing_Audit_Manifest.json": "6887b052294868040dee8a8f1f9b4fabbaac9937c06f99349771b7ae9cbfd6d9",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/audit/Clinical_Timing_Audit_Report.md": "b3f2481e27f17ce754d15b623587fc6d764d89c7d226cbaa2983ce497236effb",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/audit/HC_Clinical_Score_Audit.csv": "225be12a1b0379c2ec3d64682801150d879842f68b8aa37da6e3fdc475aa32d8",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/audit/Medication_Stimulation_Audit.csv": "c3638824cd208b2e6898a26aeeca3786c9994b554ba247352a0fad623000082f",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/audit/Scan_Order_Audit.csv": "fc0236bbbbc6522ec2fe0913f4c693b6917984f49a79b4ee8c983df807324fc6",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/audit/Timing_Difference_Summary.csv": "93a6d6a8f8a1ac8d3b98792e2cac73d83b5736acb17cea071c831cee696f7488",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/audit/Timing_Evidence_Inventory.csv": "3fc47e51da554271223d4f91d81ff19bb363354604f8236051567d0f34b85ae3",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/audit/configs/protocol.json": "b1044abaa4b517730e12dd53aa8a7fd3cbcb9bc75bb0162a9954a0a4008ac2c4",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/audit/scripts/hc_sources_audit.py": "f8be1d73878ed4be4cfe04cc1944f8937acf29dbf7c4e13a4960edf54a134831",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/audit/scripts/run_timing_audit.py": "07d90af9e4736036bc9e7ab72bf41c81625d1b7aea19fd9a9a442b10ac67ad11",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/audit/scripts/scan_sources_audit.py": "5bf6d853db61d4f809a8a02fd735b0299b5488cc03c85f3a58f9b3600c597281",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/audit/scripts/score_sources_audit.py": "b71288aeae3a3b67cb3f6d187d3b6110fcff2d019a66945f5f1bf8fb5a056ffe",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/audit/scripts/timing_outputs.py": "d9d54650e2046b65e52690e9367ccf31e7a878999375a915bc40bd876fcef3ca",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/audit/scripts/timing_report.py": "8562bdcd5b705e5bf161b0d0b1137e6c989d2c507cbc44693e380aa5ee2e6789",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/audit/scripts/timing_rules.py": "a005c1a7a909f0ae6c95e36391216fd219ba0e84077158f50b7a7f7ec4a9fa39",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/audit/scripts/verify_timing_audit.py": "d0d617d343da4aeaff5ab9b1f97d41015c5cda6b4cc0732fa0eef9fd018b8e08",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/audit/tests/test_timing_rules.py": "2728dd952b478440a6d22a2faa98bf3be84bf7f9dd3000dc812ab56e7c20c7fa",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/transition/ANALYSIS_PLAN.md": "d1e4d0515c4726e73ef6386ac350f19c891ea2d5a034630c68a8e3e820215837",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/transition/configs/protocol.json": "bb002fd7365473527869acddc0568ecfbc8efc0b04a034b2d3393087b38f2f59",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/transition/configs/test_registry.csv": "e1e5c47c0f1f5f99429d237cd7c212b92e66960755109b29ce548b9e3045e5da",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/transition/figures/M4_Exit_Directions.png": "4b9a8979464ead149f7d865dac17f7e0e4de271fef8dfd4d1ffe79813207c7db",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/transition/figures/M4_SelfLoop_Paired_Summary.png": "ddd4af9eb8de9001c486b8d51083c08c2004b803d0e550a71e51218b9edc28c3",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/transition/figures/Transition_WEiDA_Forest.png": "3cc003a299cbe207a14f0724f26f9bef23222edf16eb89a04666c5044c7794ab",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/transition/figures/Transition_WEiDA_HC.png": "8535d5650df4c230f5c2cf22ed7c81d545a5439e5ba2351637296d01e4bb0916",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/transition/figures/Transition_WEiDA_OFF.png": "4130dedd03148bf7f8122625edb374bc06ae649892783f93d825415bc8ed094d",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/transition/figures/Transition_WEiDA_OFF_minus_HC.png": "27e07d5bfc279b28ff95604c322f5ba25c2d7d4b4ecd4562b268eae4c8dbd223",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/transition/figures/Transition_WEiDA_ON.png": "15b05a46ea2ba6cfe46fd76aec78a05716c18ecb0f232eb70c33e44a8be5d5fa",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/transition/figures/Transition_WEiDA_ON_minus_HC.png": "3ab806e7f366ae69649673c124b08212d5921924b18ebf3642201034be5a5783",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/transition/figures/Transition_WEiDA_ON_minus_OFF.png": "90f391ddaac0c82e734890abd3522b53f03e46cf670522b64bd76973b3aeeede",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/transition/reports/A3_Transition_Dynamics_Report.md": "c67ae131205e90495ab3dd26db5747940b15daa45d39bce74d136b678c03b25f",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/transition/results/M4_Transition_Summary.csv": "c529645ad7f8f0bafdb0946320f4ebb433b3eadf7273e50db495800300352c58",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/transition/results/Transition_Clinical_Associations.csv": "3fc45ee19db5d0600b85db744e11ba3e5a37d20e4d8ca3bf156c7553d366b5b1",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/transition/results/Transition_Group_Comparisons.csv": "3800e68b3639275a41b4ba911d512bbc18134173f0b8d468862b4d73f5d83e80",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/transition/results/Transition_HC_Reference.csv": "d100760c25b14746023247243d0bc35e1b80c02189f4403ecb7979bbfa576d3f",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/transition/results/Transition_Probability_ExitConditional.csv": "d34b99f26d8021697ec7d99b3d9f2919d42d8e362880c9666674420d475a0391",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/transition/results/Transition_Probability_WEiDA.csv": "b393e3b7b0c90086ad24b1ba2cc603d6ffb2cb133a6e3f9127b568ffb1a21d3f",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/transition/results/Transition_QC_Summary.csv": "80fd7654708107fe2fdb48fe0e8209a4c7d17a47027ae6023e2de72d1b582aa8",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/transition/results/Transition_Run_Manifest.json": "8f4bfad4cb02743685d24634034bbc3320f2d2c202de40e07473c0661e1e67f1",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/transition/results/Transition_Statistical_Corrections.csv": "c5393493dccb71c37b89fbb15781ff04ce95c328d420fb8af28339a6578b9747",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/transition/scripts/run_transition.py": "c4a00802336443cf72ec931bfd8d2ec153cdaec8dfbc93ef31073379c6a551f7",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/transition/scripts/transition_figures.py": "3e6b19baf153f6c4f344d9c3407402eb2ec53a84077eaa83cb46a675215c1ae3",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/transition/scripts/transition_io.py": "3f0b55cec38cbcb43b46e1506ffa2696f1f3cdcb7f6d339db3495024cac1325b",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/transition/scripts/transition_report.py": "9bbb4348190718ceebe6555989bcbdfa9df3674a82417927ffb68ab40ba233fc",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/transition/scripts/transition_sources.py": "2f8530c9910222fc2c7b3ae0fe2579b922e2f1ca978c39d26f4316b42048a60d",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/transition/scripts/transition_stats.py": "3cdbf45e2026fe99817c7fa5cf13a516dd7307366ffaf0a8be9a1cb2587c196c",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/transition/scripts/transition_summaries.py": "01cb26c71e3f40e59c226228c8fb3321c407f5c406872fb9b1aee524c957fb61",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/transition/scripts/verify_transition.py": "fc83bfb810ec71e24694ef707c44e0a8dcbce87f0b10d314c0c2f47a5641bd4f",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/transition/tests/test_transition_sources.py": "fd498513b17a2e225f1dd52ff9b00baad9938c14eb7503009b95df4c6884c948",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/.gitignore": "671274e27921cead67faf3e376192bb1672ffe77b0f05354e8a9369e6a815c2d",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/ANALYSIS_PLAN.md": "e76b56d95153c4c876bc628f4ac5f17d8dbf7eac34c8d9da437534931c28c571",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/configs/protocol.json": "6b7664666dcde857fab7c68a9d97715f8e9481e6317a0211539b2f4a2d4c4d71",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/figures/M4_Dynamics_Decomposition.png": "5125dab3899c6089c72675d5edfa018937218400658c40246e1f8e453b1fb3cf",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/figures/M4_Entry_Exit_Comparison.png": "f2781122d502d01440977ce6cb247a38247e9d1900838fffc8d5f114a4733b3c",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/reports/M4_Clinical_Interpretation.md": "c6c25569a9d22058c3b2d63c87d908c033c19df2b99e10686f6c9bd3d98cb17e",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/reports/Round1_Round5_BOLD_Microstate_Summary.md": "f2aa105206eb0fe9f47d2c29c4950b9e9a519ee3ee1aec6411fb90f11401b19e",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/reports/Round5_Final_Interpretation.md": "52bba5d958f7b880a41b7e1e569be0e438fe973aa31cc7df9a410ea97bfd9ad5",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/reports/Round5_M4_Mechanistic_Report.md": "8f1c7bb92f01dc3ebd0f503beca06ecdd11be5273ef1d9784f9f122bdc3af3e3",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/reports/Round5_Robustness_Report.md": "d33786c19d8fc058a74feb0dc66de4a2529d3090a3a95bcdb5ca0a7fb67f568f",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/reports/Round5_Transition_Optimization_Report.md": "c6407168c2f21faaa774eaa70fde4771fe7d072bde91ff0dce2028cf732116c1",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/reports/Transition_Robustness_Report.md": "cc2c0e17f36c9eef064824b94b0dedc8117d51b33ad9ab4ce635cbd1e5bf3fb3",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/reports/summary_figures/01_off_hc_duration.png": "040ed534987569e961a06e5dc97702a25a601f1c63bb77b9f751173a08f9a4ab",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/reports/summary_figures/02_on_off_duration.png": "27bfab53e5000f83ae4781b705a9702491d318b27da2032f4062ac37978f1197",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/reports/summary_figures/03_m4_hc_distance.png": "070d54ea64e8840e84d48521b794f1caf3cbfdbbf93f770cc6aa33bc5b67ef6a",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/reports/summary_figures/04_transition_matrices.png": "32f517d2c856a86ec0e0576560b37a5344fe55e7c776fc9d7bf4b3fd41657aef",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/reports/summary_figures/05_m4_entry_exit.png": "1c609d7ad89c6dc9049d59174c1f6313e0931b6373d5a4c93ce53ae2c0b347e2",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/reports/summary_figures/06_m4_coverage.png": "f87a354f071c7685662172592556c5be8978994aa6ae3ccd8038b5b3e19e2ef4",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/reports/summary_figures/plot_summary_figures.py": "d291e3cf54409e4b466383857bd2b1a228ade66efb52632a5f8fe502ea9330b3",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/results/M4_Baseline_Adjusted_Models.csv": "9febcf79bfecc7a8917e4aa87ededf87d7de5c9b621ca2c6bf442ea7b1540948",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/results/M4_Clinical_Associations.csv": "35e128e5e412ed6e71e6929e93690ead424afcadf631ee718544d0ad798acadc",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/results/M4_Clinical_Reference_Summary.csv": "93075e33c4d2863b11c25760cabe066ab44ca72fd5bd3b5b2ed15eb60ce2f18a",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/results/M4_Dynamics_Decomposition.csv": "c6c3f10f57fd4df6f12025fb2c2ec0039b2949d2070899313004012ccddbf2c8",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/results/M4_Dynamics_Paired_Effects.csv": "b5c5325d742dc03e602be7f019c9f6c4731056b5b96d0947218e01e92c2bed3a",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/results/M4_Entry_Exit_Analysis.csv": "69ce76bd602bfc3d52beba96c8c0caafe1c8961a43d478a2c9b470f51dfe088c",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/results/M4_Joint_Response_Analysis.csv": "2c087bff8bbfe65225fc1b9b5de06ed119894bbb4aa701e341a779808d3a9689",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/results/M4_Joint_Response_Predictor_Diagnostics.csv": "265ad7e9bb9d622cb46502108c3d749546cf3e17d41dbcb3c09abf85a60f8d34",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/results/Omnibus_Transition_Covariance.csv": "5d07218bd4231c0e2c97e5b4df7225c870f9a3cbf475276155b2d1949ea2b908",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/results/Omnibus_Transition_Results.csv": "fd816cea76b8fb9b57265619a06e044246d0f3fe7af7bbc909f8525bbbe75f4d",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/results/Omnibus_Transition_Sensitivity.csv": "8f8a0a5dc79321e034aa24f9ee2228b4ffee43dbaaa35a0220e41a71b5a66435",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/results/Omnibus_Transition_Vector.csv": "dcc10318a4f18581e2e3b469aa69b52a23e10c863bf44447363a9368491a5bfa",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/results/Round5_Run_Manifest.json": "584b46b96313e58ceab0e9f1fbc77d5d5e9b8d7838a1e50278081d7a42ac3d32",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/results/Transition_ILR_Omnibus.csv": "65ef6b1b15c35b3ad8ba8b8d61476724d0a2b0d33a1e74882c096040b29f4cdf",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/results/Transition_ILR_Results.csv": "b031c8b5d13e2933e57b309b2a68d4ee7e7ef07f741ad8a6d6de48db955cac74",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/results/Transition_ILR_Sensitivity.csv": "fc8273c5b2f79163500302f58cb99bea78983dabe4ca83992edd7684e1e9628e",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/results/Transition_Motion_Sensitivity.csv": "3aa1a76a49fb006ba3733dd861493908fb0bee061142d35a1cb4aaae5db2b4d6",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/results/Transition_Order_Sensitivity.csv": "8664d516b65da8aa76bf2d6e111b3fe2fd89d94a4ead1ddc826d260597a8a62e",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/scripts/m4_clinical.py": "67b4e1d3af8075dfcf1ab442bfca796d58b9b887c6c35a053a6ac64351de069b",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/scripts/m4_dynamics.py": "954910b26524933fc845726a69ce464c7b11df32aa07d0c782899b237b245d36",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/scripts/motion_sensitivity.py": "ca5d3d34c5bb40a3147fe8dab9691341cefdf6cfdee6ff5fa5f665bb6fa8f8cf",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/scripts/omnibus.py": "edf49fd6e594eac13d529db72b5f81baded36b3e9cf991775dc6415b752d03d0",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/scripts/round5_io.py": "de24908e476e69c1cf951ddf3489ab25a89644595fa249cc27737b27ac08f780",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/scripts/round5_reports.py": "0e0c8c4f5469b822f22cf6b5002670e15922b0a203c912f65cfce0ecd1d06546",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/scripts/row_ilr.py": "a777b07537f84d03d28b8f0c297a2073834408386c046719ef7ad96c4f59ab25",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/scripts/run_round5.py": "158a61d3653c783e078a9bdde1ecab6d096c5cee174d0926e5a211d5aa2654d2",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/scripts/verify_round5.py": "4a5eaa0d350d0402f8eaf1c1378c0443da0fa8850890fd78543ee06c1978348c",
+        "BOLD_Microstate_Behavior_ON_OFF/scripts/behavior_protocol.py": "0274e3749ba24057fde32e3b63a1bd3eb735b7b064f707b16cd790be075b163f",
+        "BOLD_Microstate_Behavior_ON_OFF/scripts/behavior_report.py": "61f59c8f9ae9e7719e69a1982a5b83e53e577899cd36436bc6dd74e178ff6441",
+        "BOLD_Microstate_Behavior_ON_OFF/scripts/behavior_stats.py": "f5989e34e5821c178f764912744fd2d729d3da7adc5437e799637e9a2f51f5a6",
+        "BOLD_Microstate_Behavior_ON_OFF/scripts/clinical.py": "a0b966eba171dd9941141d768cd0be232a4e15a197021c1e75990139cdb94be4",
+        "BOLD_Microstate_Behavior_ON_OFF/scripts/imaging_inputs.py": "6757b60a0da3e41798778c2d1533b48cedd4171005135306c9e6afb49a75f048",
+        "BOLD_Microstate_Behavior_ON_OFF/scripts/run_behavior_onoff.py": "d9093ef78e79e9b5b000c04d6c28b3308933d09e3410ab1c5f375696c164a479",
+        "BOLD_Microstate_Behavior_ON_OFF/scripts/verify_behavior_onoff.py": "bf1f55647c5b7ded9f8c2cc5e6a222b73c9d652d27b23c53a0769924dcdf6d35",
+        "BOLD_Microstate_Behavior_ON_OFF/tests/test_behavior_onoff.py": "8f19c0b05f1a8a055ac3d0876366b53889c492ea2fde8036b061f7aadd63cba3",
+        "BOLD_Microstate_M1_Robustness/.gitignore": "c0844c7670c89257f8f01e2f81a011a8cf7cfd6582860b465b05682b895bb0a3",
+        "BOLD_Microstate_M1_Robustness/ANALYSIS_PLAN.md": "8f523bae284a549ef26f9fa63eca91b1a46961b23b8bd867f1fb7fba3cc628f1",
+        "BOLD_Microstate_M1_Robustness/configs/protocol.json": "eea1e7255e48fcc87d374ce8a8911994cbdd227b131cbaf9e57b92a8d668ac1e",
+        "BOLD_Microstate_M1_Robustness/reports/Template_Refit_Audit.md": "282d231b2006bf85295a0c209d0b244e5761ba532c54454fd57cce87c7146c0b",
+        "BOLD_Microstate_M1_Robustness/reports/V10_M1_Motion_Robustness.md": "52c9d211270d6659cc247555768db837549bb23c2076d798200d402aa212e7ff",
+        "BOLD_Microstate_M1_Robustness/results/Censored_Contribution_Tests.csv": "e02d4a2d20ec6420ba1e411a58249d43405fdb3fce4420b64969a34b1018a547",
+        "BOLD_Microstate_M1_Robustness/results/Input_Fingerprints.json": "55f91ff978121688ee48d43fff353d73762b8ca32449848193419e644f7eaeb7",
+        "BOLD_Microstate_M1_Robustness/results/Leave_One_Out_Summary.csv": "1ddeda0a73b42be2f78ffaddc42f9fe2e01afdaa2926f7989850aff0a3cdbc48",
+        "BOLD_Microstate_M1_Robustness/results/Pair_Availability.csv": "9a39df58bc515246129262578dc7f9b9d6d8be19c09223b78b23828e2b991b1f",
+        "BOLD_Microstate_M1_Robustness/results/Patient_Diagnostic_Associations.csv": "a36cb5ddeae757ef3c72ac9ed909faa3fb12acc8a0b5313368214952912402c4",
+        "BOLD_Microstate_M1_Robustness/results/Patient_Diagnostic_Distributions.csv": "d38917cc07b98f8ba3cc75c033a21dcc43691c7b4038414d2873443ce9e8a2f4",
+        "BOLD_Microstate_M1_Robustness/results/Refit_Archive_Audit.json": "d39fe0edeed410929836fa6e417a2f7d1472866c214f07a361e908ae5a9dc157",
+        "BOLD_Microstate_M1_Robustness/results/Refit_M1_Matched_Only.csv": "13e2b40b9aa7905dae58005de1f7bf0fadb5362015be97cb78c0b85b3a9d416c",
+        "BOLD_Microstate_M1_Robustness/results/Run_Manifest.json": "1517c8bd96f96bceadb481923fe2deda3e0e5f6b6aa23969b5f3e62f5576e507",
+        "BOLD_Microstate_M1_Robustness/results/Scan_Measurement_Status.csv": "80bd999f85c86680c9e1b402fe0c36050535c3c71ab3303eb7497847aa077db7",
+        "BOLD_Microstate_M1_Robustness/results/Scan_Window_Summary.csv": "0ed00f2ae24b4c133423ac626d0df81430dae30e53c79f442cd692b1f301d844",
+        "BOLD_Microstate_M1_Robustness/results/V7_V9_V10_Holm10.csv": "bc19134715e2f9e98825e6bc00b62cd87e3b8b0704649f49157b168dcdac4aa5",
+        "BOLD_Microstate_M1_Robustness/results/V9_Occupancy_Motion_Replay.csv": "ea88a9e8c87e3b17fa515a2999bc589b6ecb5607d1d20cb5f1ee9623114c21e7",
+        "BOLD_Microstate_M1_Robustness/results/Window_Comparison.csv": "306241f8fbf64d31905891e1652e3d4a608f7b2228d2f84ccf084592f5f070df",
+        "BOLD_Microstate_M1_Robustness/scripts/audit_refits.py": "131782fbd3dbb7975aaaca9ff9e59d68a8ec577a15085f7cb43f454cbf57da42",
+        "BOLD_Microstate_M1_Robustness/scripts/run_v10.py": "e77cf7a15e5451be552c4ca17e4b11bd6482adfdca87d0c260d20da6e436c87c",
+        "BOLD_Microstate_M1_Robustness/scripts/v10_frames.py": "f2b6eed93cff8eefd4cf257c1d68681699ed25739785e6f9ae7207d8cf10c7a3",
+        "BOLD_Microstate_M1_Robustness/scripts/v10_inputs.py": "cc2e5a9ddf33b8c0d486e05849870f337dbfb7d057df8e593be5e720631a5a68",
+        "BOLD_Microstate_M1_Robustness/scripts/v10_statistics.py": "9db7036107bcd81b13f5c8ef981cfbe820eb9c9014ee99d4fcf8c9d90b356ef1",
+        "BOLD_Microstate_M1_Robustness/tests/test_v10.py": "f13ae4bc8df323afa64c44666cdba11fead0b0139a02b5adbb85291a0249a291",
+        "BOLD_Microstate_Mechanistic_Decomposition/.gitignore": "c0844c7670c89257f8f01e2f81a011a8cf7cfd6582860b465b05682b895bb0a3",
+        "BOLD_Microstate_Mechanistic_Decomposition/ANALYSIS_PLAN.md": "9c7cf495db7772eeda11d8e74b84bcd21de7eaba43dccad81808c72693bd51eb",
+        "BOLD_Microstate_Mechanistic_Decomposition/README.md": "dc90a8157b10aacedf06d0591b742b7b723f0065a5b75858e069bb739d78bc68",
+        "BOLD_Microstate_Mechanistic_Decomposition/configs/protocol.json": "844ae040a3326cc82df1ead4075772f8315b5b186044812aeb2317a62cf41e18",
+        "BOLD_Microstate_Mechanistic_Decomposition/figures/Figure_01_M1_GEV_Decomposition.pdf": "f13e8da6fd7bcc85ce93e5229c1e25afe6cbc76cb13f8b62407d3d0a1583051e",
+        "BOLD_Microstate_Mechanistic_Decomposition/figures/Figure_01_M1_GEV_Decomposition.png": "fe1f9eb773e6a5b10ffc2dcec4d5363785f9a922b3558eaeada6e15e12b78285",
+        "BOLD_Microstate_Mechanistic_Decomposition/figures/Figure_02_M1_Weight_and_Fit.pdf": "bf108d433a26d030b11548284850b5b207c1bb987ac695ce8afede698d2ca146",
+        "BOLD_Microstate_Mechanistic_Decomposition/figures/Figure_02_M1_Weight_and_Fit.png": "cbf71c0e045d5f5457c1c738cc64b631c351be93e5f6cb8b2e744996c808e255",
+        "BOLD_Microstate_Mechanistic_Decomposition/figures/Figure_03_M4_Duration_Decomposition.pdf": "a76f988e02e6375b6f4b76e60b5701a3f9e2409772504f2721df484ccb780a99",
+        "BOLD_Microstate_Mechanistic_Decomposition/figures/Figure_03_M4_Duration_Decomposition.png": "0decbc93b9b18fcacf0d0d3d00a84ed3977929cff9aabb3fd94712f8b070b353",
+        "BOLD_Microstate_Mechanistic_Decomposition/figures/Figure_04_M4_Exit_Dynamics.pdf": "62f7c2bed3d55937a5b6bf119bf9ad2331918cd4851d98a138c51429beb8b99b",
+        "BOLD_Microstate_Mechanistic_Decomposition/figures/Figure_04_M4_Exit_Dynamics.png": "9af35cc61ffcb1475c4c6d73d3f2bd0440f0f22387888447118544ba5722ad05",
+        "BOLD_Microstate_Mechanistic_Decomposition/figures/Figure_05_Microstate_Network_Maps.pdf": "73242a4f1185736eca317b6eceddd0e416ba8f285a4bb5afb80cfc761e1be3c0",
+        "BOLD_Microstate_Mechanistic_Decomposition/figures/Figure_05_Microstate_Network_Maps.png": "99d0ed74e6aeabef6a5e6d9965277d05e80098b52218cfa5842976e44ff28fc0",
+        "BOLD_Microstate_Mechanistic_Decomposition/figures/Figure_06_Five_Fold_Template_Stability.pdf": "76903fb37a4507b9ab262049cc182ef66bd456c2f06240a0ffc2584b817f4f4d",
+        "BOLD_Microstate_Mechanistic_Decomposition/figures/Figure_06_Five_Fold_Template_Stability.png": "6e0844fb2f4ed1b85c9c79582c93c11a595554b4af36928cbc0663501a2c729d",
+        "BOLD_Microstate_Mechanistic_Decomposition/figures/Figure_07_Within_Scan_Sensitivity.pdf": "a76a1a1afb687a645e814e8786180abd6d93466076e6d0f13f08bc90949e6b4f",
+        "BOLD_Microstate_Mechanistic_Decomposition/figures/Figure_07_Within_Scan_Sensitivity.png": "9890e2e5d889031d535a51597c62e381cc5d218d5caa8a5f6fd32951f0a24a93",
+        "BOLD_Microstate_Mechanistic_Decomposition/logs/Network_Atlas_Verification.json": "26c6657789889dedf9b60a7285c48afeeb8a12f987519107dc4df0a41195e089",
+        "BOLD_Microstate_Mechanistic_Decomposition/logs/Run_Verification.json": "8c0203063e084a91aa28ec80d6531c37101ba20d8aa7c58bbedf7466f5edc726",
+        "BOLD_Microstate_Mechanistic_Decomposition/logs/Test_and_Replay_Verification.json": "ad5a274ee2df55cc29eb61e98dcffcb25645ffb1916a954e7142e8d8304e6dce",
+        "BOLD_Microstate_Mechanistic_Decomposition/logs/V7_Frozen_Reference.json": "0c40af3dcdec445b07299b5eb56846ff94d50a273e540fc97d227f3f99668d1d",
+        "BOLD_Microstate_Mechanistic_Decomposition/logs/V7_Input_Audit.json": "be0c10bb36a5ed69fad28d6c74724259c4767090c8dd61e6ee48c55566f5022b",
+        "BOLD_Microstate_Mechanistic_Decomposition/logs/V7_Method_Manifest.json": "0015ef5241d0a17dd0294e169baf2541b813b58af0ed07af4990f89e8ba343bf",
+        "BOLD_Microstate_Mechanistic_Decomposition/reports/V7_Final_Mechanistic_Interpretation.md": "7b54837c7e672bd79edd3a3ef27d904f095a36c82b7948120fe4e1cf5de4c9dc",
+        "BOLD_Microstate_Mechanistic_Decomposition/reports/V7_Functional_Network_Annotation.md": "47a294707fbf58bf2a4c30562600b2211a3cb8c4ba72e99853909dee9e965866",
+        "BOLD_Microstate_Mechanistic_Decomposition/reports/V7_M1_GEV_Decomposition.md": "91ef585f7001cf554c2e2572eae149ad8aaba43b9baaec0a195f5bc68578a527",
+        "BOLD_Microstate_Mechanistic_Decomposition/reports/V7_M4_Duration_Decomposition.md": "e968950bd1684f6f3547004dbbad89f6816c7796c9081abf0c5f9a545e32f18a",
+        "BOLD_Microstate_Mechanistic_Decomposition/reports/V7_M4_Exit_Dynamics.md": "bed8574dc4032f89713b6144df414ec26a526163a9acee174b5a7689121f47f7",
+        "BOLD_Microstate_Mechanistic_Decomposition/reports/V7_Within_Scan_Stability.md": "93f4827294aceee2324bf785834c056b9da1f9e1deb5931374e8fdf2cbfe684f",
+        "BOLD_Microstate_Mechanistic_Decomposition/results/AAL78_Yeo7_Overlap.csv": "d7b22f5e2856ef0ea7834d5eb7eb07973dec5383c921820627c679394aaea80d",
+        "BOLD_Microstate_Mechanistic_Decomposition/results/M1_GEV_Decomposition.csv": "ca6cdd5cbb3d1065ecaa4d8c0d95188a171a188bf1b420ccd971272431003545",
+        "BOLD_Microstate_Mechanistic_Decomposition/results/M4_Boundary_Sensitivity.csv": "b9d2a4b387a33eac2d61d1f5659f994b5ab2f109417ff388e5d1f139316dcc3c",
+        "BOLD_Microstate_Mechanistic_Decomposition/results/M4_Duration_Decomposition.csv": "e324114ad3b74fb7650d0d9344d01f959767aa46f8f73ca41a97b4320240ef9c",
+        "BOLD_Microstate_Mechanistic_Decomposition/results/M4_Exit_Dynamics.csv": "54df15d7dc953529e93aab4014848589d2d832bcb3d847f4efa9ac69cc83d426",
+        "BOLD_Microstate_Mechanistic_Decomposition/results/M4_Exit_Eligibility_and_Reciprocal.csv": "dd0e2ae7f8c32f3a1d7d64ab93583d58c337a60624cf4645ce2b8665f2654c4c",
+        "BOLD_Microstate_Mechanistic_Decomposition/results/Mechanistic_Motion_Sensitivity.csv": "dcb69a389361b36ba1f668239cce01a4d0002cf44d013bc06a94804d7d2cc499",
+        "BOLD_Microstate_Mechanistic_Decomposition/results/Mechanistic_Primary_Statistics.csv": "ec98afeff471073767e594c5946cc53fadc622ea8fd28e4c02d4b689d1e49779",
+        "BOLD_Microstate_Mechanistic_Decomposition/results/Microstate_Network_Annotation.csv": "abf1e9c0b83408ac52d4f7e5b5ef91ba6c48853cf561bad9e4250126ce6936a8",
+        "BOLD_Microstate_Mechanistic_Decomposition/results/Microstate_Network_Stability.csv": "b30289cca6b5772f1bb9e16e1b19712c6be38efb7fa96177a7969b19faf9dd5e",
+        "BOLD_Microstate_Mechanistic_Decomposition/results/ROI_Temporal_Autocorrelation.csv": "d9bb476833bc4f11cf3e36bd7c26b324010ea8299dc362c24031e4e7cb75ff3c",
+        "BOLD_Microstate_Mechanistic_Decomposition/results/ROI_Temporal_Overview.csv": "e35baa8781a2891a4d90faee6444422b514ab832a6bf43d0c50769048aac4bf7",
+        "BOLD_Microstate_Mechanistic_Decomposition/results/Window_Support.csv": "f99177203abe2f115d0dc4165422cdec6aac84b1a9f295422a17bbc5e998cb5d",
+        "BOLD_Microstate_Mechanistic_Decomposition/results/Within_Scan_Sensitivity.csv": "0d2ec344933f285d22d83332b3585b3fa6858202e19e2774493809b5478b3fbd",
+        "BOLD_Microstate_Mechanistic_Decomposition/scripts/frozen_inputs.py": "5a8a04814b836a354353e34556652078267ddd7802d62d5f612dd3c391b5152f",
+        "BOLD_Microstate_Mechanistic_Decomposition/scripts/inference.py": "ce64fa62dd91690e65e5606033ea26ccbfbc94cf9dd369472538f5109f8af7ce",
+        "BOLD_Microstate_Mechanistic_Decomposition/scripts/measurements.py": "d883fe2ac4a2875f799b96591b7ef1730b53feb301bd71b2ceea4488758d1153",
+        "BOLD_Microstate_Mechanistic_Decomposition/scripts/network.py": "4f660321fe7f88fc9987ac7c8baca9aed6aae66fa59047b66d9372145b561a13",
+        "BOLD_Microstate_Mechanistic_Decomposition/scripts/render_v7.py": "71062ebbfb1290586ba218e695292ddfb4a704f8a0c75a00e641ddbbf63e1d3b",
+        "BOLD_Microstate_Mechanistic_Decomposition/scripts/run_v7.py": "bf0f676ac9e9b241121440e9b3fd19d50d05c33bd5325daac48637f8bcf87b5c",
+        "BOLD_Microstate_Mechanistic_Decomposition/scripts/summaries.py": "1b61e4ac75d6981c3628fd6f5c371e96e58ab2404e2157e0b56f6b8a1f14796e",
+        "BOLD_Microstate_Mechanistic_Decomposition/tests/test_decomposition.py": "e4c4f853acbab8fef39711a76f7dd6e41be20b8d66f97ed3c3733d3df0a08dfd",
+        "BOLD_Microstate_Mechanistic_Decomposition/tests/test_network.py": "469265b42cbaae3e707b0e74d98e4c0e97fc720b7726dc8c61f48ad00aa50d95",
+        "V3_BOLD_Microstate_Method_Optimization/reports/Method_Bias_Report.md": "87d24a53df6e88347762144d53ba6a9a20d2e1e0784b1744fbb25b789144c2f3",
+        "V3_BOLD_Microstate_Method_Optimization/reports/V3_BOLD微状态方法优化完整报告.md": "ddd2afbde9866d780eec6e542f7d287ddad6a0d6c190129cee8c6f78836201bc",
+        "V3_BOLD_Microstate_Method_Optimization/reports/existing_method_audit.md": "421f0a7a0f9a82727137dd2aa9e3c80c053f69f79b599d0071219045271e2b8f",
+        "V3_BOLD_Microstate_Method_Optimization/reports/input_and_filter_audit.md": "7021d2f56bd39acbab289440384f3dcae34d66bead691e2bbd5831658f3741a2",
+        "V3_BOLD_Microstate_Method_Optimization/reports/statistics_methods.md": "6253edda7eae808ce2db18211512a784ac32a0ea059063120e68234cb771951e",
+        "V3_BOLD_Microstate_Method_Optimization/reports/statistics_results.md": "277917991e355fddb170621df1f4a9a42416faa945df0eca9c14a7287cded6bc",
+        "V3_BOLD_Microstate_Method_Optimization/reports/temporal_and_topographic_methods.md": "000e43f83ab5a7586c8e32c3339727136bef83b2aaadc383fae242a06ab57a84",
+        "V3_BOLD_Microstate_Method_Optimization/results/All_Methods_Comparison.csv": "94cd059dd866a84eccdd8c2d8cff6eb2ca2bc21ad3caba2dd5d7dd41aa960721",
+        "V3_BOLD_Microstate_Method_Optimization/results/Common_PD_Effect.csv": "ba1ade156e44f2f7c7d2c7b57fb6975a521d8698c6b4a2ef9f02fb230f62c3b7",
+        "V3_BOLD_Microstate_Method_Optimization/results/Composition_Correspondence.csv": "7e200b498d71b491977cffbd54147d2e2341732ce1f8e2af2252ffec6fdc859d",
+        "V3_BOLD_Microstate_Method_Optimization/results/E00_Replication.csv": "c6ace5b22b0e35be557a590a60d5dcee4b7e679cf4e9f649d21eb27530b93f9e",
+        "V3_BOLD_Microstate_Method_Optimization/results/Effect_Recovery.csv": "2a7db7fe161228ba566fe3e2ad4d59c9e244136ef667d50ba8162a2542851263",
+        "V3_BOLD_Microstate_Method_Optimization/results/Effective_Duration.csv": "71761206d661d9a4b3e2ab96ce67f809d99035e3705075da4b4462cbf781b58c",
+        "V3_BOLD_Microstate_Method_Optimization/results/Empirical_Type_I_Error.csv": "777e83601b8f1d58ade3e99af35b43dfadb4300db886396be64910c945a99fb4",
+        "V3_BOLD_Microstate_Method_Optimization/results/Filter_Edge_Sensitivity.csv": "22d530c9cc923283d26fa57ba733e44d43842bdcfedfd83f4706d72af80dfbb7",
+        "V3_BOLD_Microstate_Method_Optimization/results/Group_Level_Summary.csv": "6b959835c1e47239797454209a9c145f71114761e903b604b41a45af689fb614",
+        "V3_BOLD_Microstate_Method_Optimization/results/Grouped_Merge_Audit.csv": "f0c439f3b583638bbc04cb23e61dc85ed38cd5641e8fe6446213f4877012fc8d",
+        "V3_BOLD_Microstate_Method_Optimization/results/HC_Both_Conditions_Significant.csv": "a5f3e164c08b3f0fd706263de3e2b8071a11ad24ce30103ea8172268e1eb0a9e",
+        "V3_BOLD_Microstate_Method_Optimization/results/HC_vs_OFF_All_Results.csv": "7bfb1c66fb2844013c4de8499bfe370817a2bae6e5452fae2511c4871162d88d",
+        "V3_BOLD_Microstate_Method_Optimization/results/HC_vs_ON_All_Results.csv": "f0680b6360665a86a5cf1a87005ffbdd57dbc2a1410f4afd7d53b48adbd25ad5",
+        "V3_BOLD_Microstate_Method_Optimization/results/Heldout_Method_Quality.csv": "98b1b91f645d0b9c0a0693b950b96f333a5caaba4711a4724748f2750ea427b1",
+        "V3_BOLD_Microstate_Method_Optimization/results/K_Evaluation.csv": "017086984cf1219c76e5153ef0417af18bcdcd0ff6fd66b34e448125c0de15d9",
+        "V3_BOLD_Microstate_Method_Optimization/results/Method_Dynamics_Differences.csv": "39383070501e791a811e2678d72c7b510033a34c5f0efe2790afd007f8773175",
+        "V3_BOLD_Microstate_Method_Optimization/results/Minimum_Detectable_Effect.csv": "b276930d8ff91c11965b7b6e4388ed691a6a8e4e66f1f0ba64e649963d470ea7",
+        "V3_BOLD_Microstate_Method_Optimization/results/ON_vs_OFF_All_Results.csv": "ecd61d95576cb6b1de986710b5d00ebf9a587468bbbbecf5a06ab7dddb9f3708",
+        "V3_BOLD_Microstate_Method_Optimization/results/PD_only/All_Methods_Comparison.csv": "118315c357678f42170cb0356acd318844d5e1d396bf4f1b0e43909cb05b5099",
+        "V3_BOLD_Microstate_Method_Optimization/results/Peak_Count_Comparison.csv": "32671380943828345a2ca156832ee23511cc1f96e3adc8e4afed143370ef0aa4",
+        "V3_BOLD_Microstate_Method_Optimization/results/Phase_Surrogate.csv": "963ec36fa4136c40f254f26705d43fb3c576c69d459e68c14a0d1d404addd197",
+        "V3_BOLD_Microstate_Method_Optimization/results/Power_Spectral_Density.csv": "379dacc8696f549d80de8d62d1a916386c12ccad0481393deceb21fc8485047e",
+        "V3_BOLD_Microstate_Method_Optimization/results/Simulation_Power.csv": "92d7ab3176234bc4b73aa3e140f2c6e42c7467465b66a4111f17ada3b0f8ed7c",
+        "V3_BOLD_Microstate_Method_Optimization/results/Simulation_Primary_Null.csv": "88123257046f59054c7708751b76fb729a7cd4856742a3290a1d789737c88923",
+        "V3_BOLD_Microstate_Method_Optimization/results/Simulation_Topology_Recovery.csv": "f67fd91c5ba4b992f9186b6b1f7af9d68aef420f0b021789d47928fe93f27682",
+        "V3_BOLD_Microstate_Method_Optimization/results/State_Lineage.csv": "116c775fa363cd9ff682d07c846e7f1b9221beaa8bb01200e24d22de96142a8d",
+        "V3_BOLD_Microstate_Method_Optimization/results/Supplement_Bootstrap_formal.csv": "7b69265a6e3df6e181ade745373c39e06686104b644f37f5db0d459b6cf2b392",
+        "V3_BOLD_Microstate_Method_Optimization/results/Template_Matching.csv": "270ed490ffb028535113ef4192aea8b83c996b699129cb1ed7efda1e7f6bfa7d",
+        "V3_BOLD_Microstate_Method_Optimization/results/Temporal_Autocorrelation.csv": "0912086d21506db950066f1ed91e294dce52cd504e1d3fc2284e2596a255bf22",
+        "V3_BOLD_Microstate_Method_Optimization/results/Topographic_Group_Effects.csv": "4a37810c7c3373ed38e0e0ad2b9391e0e51b0b53edc8caed78eb4405eb77e7d3",
+        "V3_BOLD_Microstate_Method_Optimization/results/Topographic_Match_Quality.csv": "7f4ca316ddb6d04b715b94837298625cd068b540ada179f6492ea4102a8c4f02",
+        "V3_BOLD_Microstate_Method_Optimization/results/all_Bootstrap_formal.csv": "cb9fd6274b123bba8cad90fc5dd8ff53d687c3de7ef4e8a12a61dab8dcdf1815",
+        "V3_BOLD_Microstate_Method_Optimization/results/all_R_Bootstrap_formal.csv": "954638ff77178db8305973198442c7e6ee77390be32c25230efe7b71c56d54eb",
+        "V4_Microstate_Statistical_Significance/.gitattributes": "23302dd90b8bb74b44d365fafef8df20f809b61cb347023951ecf60a88a29651",
+        "V4_Microstate_Statistical_Significance/.gitignore": "dc8c5a24d778f1fdda8b0f42fdcff713ef13cc529fa28cee3a9ef81c6561fb11",
+        "V4_Microstate_Statistical_Significance/README.md": "ffe18213b5007118b93444fb736a8080df750582810ef6ddd90b948d0f715ec7",
+        "V4_Microstate_Statistical_Significance/configs/protocol.json": "e69f6cf6b59ac99a3c041c475b69b730068660e8dffa0bcd763c9982e4b0060f",
+        "V4_Microstate_Statistical_Significance/figures/Coverage_Comparison.png": "01323d164c5ce2e3dc92e9dd18c5aadef43d581d12ccdfe6e94fdf13acb8f74f",
+        "V4_Microstate_Statistical_Significance/figures/Duration_Comparison.png": "69ee2dbec3bdd380af6a973306e46f3c989797a69286974da860a7ce110dcc3c",
+        "V4_Microstate_Statistical_Significance/figures/Effect_Size_Forest.png": "1f9370ea30879a538763fc1959fc729d2c04aa21c2de57023ff40486eed154cd",
+        "V4_Microstate_Statistical_Significance/figures/GEV_Comparison.png": "0f06845fd95c88506f54482018b17afc8505f932d406638ff53ab0e7b5ec112f",
+        "V4_Microstate_Statistical_Significance/figures/Occurrence_Comparison.png": "ff27aa5ed4b5535bd6554425f088d5d415bde233fde3f78eaac6abd6f88a9f35",
+        "V4_Microstate_Statistical_Significance/figures/Significance_Summary.png": "75138d777fe645dd55f7253b2937263bb042dd82cf7bc58d3ea28f516bf0be13",
+        "V4_Microstate_Statistical_Significance/figures/State_Templates.png": "c5f3f47364486f8e3779d88941582d4f9a24d338090edaa90686e39dbc528743",
+        "V4_Microstate_Statistical_Significance/figures/Transition_Matrix.png": "464632f1449ed9b971eb1d81b55b637156330e00b398aed848a17f6d83309553",
+        "V4_Microstate_Statistical_Significance/reports/Microstate_Stability_Report.md": "7167906fafdacd299227f71db8cc8eebdd875d23054659907d9a0b9e1853a90f",
+        "V4_Microstate_Statistical_Significance/reports/Scientific_Interpretation.md": "1237412ff1135d00279a18f34c238531a846b9aa5fdcc5768b2bc4fd1f13786c",
+        "V4_Microstate_Statistical_Significance/reports/Statistical_Methods.md": "01b93960ee1222fa25e54331f58ac6dd396319e238d99bd2ea71cf5b9d758288",
+        "V4_Microstate_Statistical_Significance/reports/V4_Microstate_Statistical_Results.md": "7d29789d09b1e5a3b89ae3cdd119d7c2624de3a4d046e17272335bb55c7969bb",
+        "V4_Microstate_Statistical_Significance/results/All_Scalar_Results.csv": "1dee3d7b6c8b0de6f95636691886ebfe6a4ae00307d367421f27a96f0d746c04",
+        "V4_Microstate_Statistical_Significance/results/Analysis_Verification.json": "5ef33cbd0d161be55cb91659bca1fabda09309243038b9c804ea59f501d1f307",
+        "V4_Microstate_Statistical_Significance/results/Bootstrap_Results.csv": "c5762ad640ef2e4ffe0cf174dd830c869409ea278274f3c7cb159e3cc792c0d5",
+        "V4_Microstate_Statistical_Significance/results/Bootstrap_Verification.json": "445ddc05abaab08c87ce90d1c29482914d77c331e9d1f55f0a58eaee2158c4fe",
+        "V4_Microstate_Statistical_Significance/results/Coverage_ILR_Results.csv": "8b342ee70a0e9a6551015534cacd30bb704806bfdc25b2f66d0abf9678257bfe",
+        "V4_Microstate_Statistical_Significance/results/Coverage_Results.csv": "905941c05734d9eeb1989e36d09eb9547738b272ae5d0a4a3e9dba1d2c03bd71",
+        "V4_Microstate_Statistical_Significance/results/Duration_Results.csv": "a3079997615053b1c36ca1eb2f0fcf5dd120cd4c2408767b6f9efbe6c73120d8",
+        "V4_Microstate_Statistical_Significance/results/Exploratory_Global_Corrections.csv": "6d69a1033c82e1a6774e6aac38f8fc1bc5fbfd697f9dc9934531e9d40fc84f08",
+        "V4_Microstate_Statistical_Significance/results/FDR_Results.csv": "8d39f9eca61629612fee1d1a27a7439c03dd6148be1fa27f7750f3281f40b23b",
+        "V4_Microstate_Statistical_Significance/results/Fallback_Method_Selection.csv": "924a7991f5c810ceeb4b08a710861d43ba640fda81e5ea636b4c5cfc353e3fb3",
+        "V4_Microstate_Statistical_Significance/results/Final_Verification.json": "38d20490333ffe398374eafa25272212fd09f0008322701ccc03612519d66335",
+        "V4_Microstate_Statistical_Significance/results/Fold_Templates.csv": "d9eb66e84946e53cd110beee58998f24e82db8f9b7f2996dcdd112651b145527",
+        "V4_Microstate_Statistical_Significance/results/GEV_Results.csv": "8bb4cef1c9eb4ed7dbdaed6ea715c6fcb1ee393c6b44414553fd9d0554b72316",
+        "V4_Microstate_Statistical_Significance/results/HC_vs_OFF.csv": "51600b414e248dd0625fffd838c2d34446225dfd70a86078ec7e9f0672afbd55",
+        "V4_Microstate_Statistical_Significance/results/HC_vs_ON.csv": "82771e3a85ab4286295c8cbae6637199c16c52a7de3af3f70c871b9dac2ca8b5",
+        "V4_Microstate_Statistical_Significance/results/Historical_Audit_Verification.json": "efc02856f5c740452849294b71859f66f3ec415da3c80b6e38259b1a2e94e3b2",
+        "V4_Microstate_Statistical_Significance/results/Holm_Results.csv": "561d89933c951715d22c70cf558270c29b747fe19644c676ec18143c05fc3a16",
+        "V4_Microstate_Statistical_Significance/results/ON_vs_OFF.csv": "b8d294b86fee19e02f05600f31d8617feb34b665ef28a5d99f2e6aacf6da444e",
+        "V4_Microstate_Statistical_Significance/results/Occurrence_Results.csv": "e8b049837170c6cb3ae70b2684c4311a6a6deb7633dd386a722b35d4bbae08d6",
+        "V4_Microstate_Statistical_Significance/results/Permutation_Results.csv": "bdaede79c162c4265c421280b1723cc81e1c8fbf1ec288a4f8e7194ac255698e",
+        "V4_Microstate_Statistical_Significance/results/Reference_Templates.csv": "81fcca0a7454893069fef2b977b7e89b7a8d856b9d5f7a20de9f6ba3b92de5ff",
+        "V4_Microstate_Statistical_Significance/results/Reliability_Core_Calibration_Recount.csv": "835f72dcd57ab4f5090d2cee84071b9550b0adfe265aa9f4be2b9eda849959ff",
+        "V4_Microstate_Statistical_Significance/results/Reliability_Traditional_Family_Recount.csv": "aa8b348f4a71e93f45005e67519b5491120ce85d80778f5c163a13f92df66397",
+        "V4_Microstate_Statistical_Significance/results/Shared_PD_Direction_Results.csv": "74518f298de3f6e1c4c8cad0a13621bca926045786a9051d347d635c084ca631",
+        "V4_Microstate_Statistical_Significance/results/Spatial_Dispersion_Results.csv": "ba422863747e60bc5dd7edb24cb9b86c9884cb1e18221ca5390332fa73c61f66",
+        "V4_Microstate_Statistical_Significance/results/State_Matching.csv": "34de84ea6d12eba09c01462fdb3b5956ac58645ff3dac6d55b52704c89ce32ae",
+        "V4_Microstate_Statistical_Significance/results/Transition_Matrix_Descriptive.csv": "44904ea390c5a9c19f63b16400b7778fdf3e82478b4810f553e5cde5bbc4e28d",
+        "V4_Microstate_Statistical_Significance/results/Transition_Results.csv": "88d834be3aebab1669eda64d099cb250ff5ddf946526ae4bcdeabc5dc30b4703",
+        "V4_Microstate_Statistical_Significance/results/V3_Archive_Threshold_Counts.csv": "4b03eb9fa6c366a490cf4515f6d16645e7b6af1b8be1b6f7ab99ff15a55a5591",
+        "V4_Microstate_Statistical_Significance/results/V3_Bootstrap_Archive.csv": "00903d8f23a6c66da82e45aae1a9247610b805b280547b630d2e31e7b342d0ed",
+        "V4_Microstate_Statistical_Significance/results/V3_Peak_Null_Recount.csv": "078fbcb0b5ec1cf88c330cfb93c3ee4ed9aa831eccbca04c4e0a428f601df502",
+        "V4_Microstate_Statistical_Significance/results/V3_Primary_Reproduction.csv": "e8ec2350b11c53436fad259c33c169ca6dfd849573190a4a5da2428900140097",
+        "V4_Microstate_Statistical_Significance/results/V3_Reference_Comparisons.csv": "0be1afbe5a367db252e7cc3d7b873ae88075e50bba5019cdf74d8844609a344c",
+        "V4_Microstate_Statistical_Significance/scripts/audit_history.py": "fa7bc489918c02eb3056d9da4faf4e2c1de1b1cd7ea1c348e4867128c7151a45",
+        "V4_Microstate_Statistical_Significance/scripts/full_bootstrap.py": "8b5f11c245f14c1eee22bfa6d5fdc8112d1998f73ec69e0b125106dcc75fb863",
+        "V4_Microstate_Statistical_Significance/scripts/micro_figures.py": "85697094a744019c182bd8592245e1d880cce2f1924cc75d6c82c5272d781a36",
+        "V4_Microstate_Statistical_Significance/scripts/micro_inference.py": "132962b9de7c203b9bf129ede5a6007a011df6bdc1db1a7a8cf1dbeadc9d3562",
+        "V4_Microstate_Statistical_Significance/scripts/micro_inputs.py": "17847abac3dc4901b4f76791402bb9f7830826d98081bd7f85757ec683b92096",
+        "V4_Microstate_Statistical_Significance/scripts/verify.py": "4e269164d636d6201030a658bcf2071a0d83817247cb63a47d40fc38fc20a07a",
+        "V4_Microstate_Statistical_Significance/scripts/verify_freeze.py": "83ca037d026a255ba7c8563ce09f5372a1032f160fb0e0e6b894cb4744216e64",
+        "V4_Microstate_Statistical_Significance/scripts/write_reports.py": "ee23e43979135b2a49e3b171ff7b92c051d25b8fbdf9b6291fc1a4aefe30ff44",
+        "V4_Microstate_Statistical_Significance/workflow/FROZEN_WORKFLOW.md": "0e1682d57e1bb2fb912d1e9c389391ab4c5d103e54ccf4fd3908d13aee1e5248",
+        "V4_Microstate_Statistical_Significance/workflow/Freeze_Manifest.json": "dc83eb9c0bc88f676ed9750540238fa156b959aa1d1b2c0208be6c3614719058",
+        "V4_Microstate_Statistical_Significance/workflow/environment.yml": "b9f074e148544ce10bd4c2f988c4f1f917bb0deb136aec1b24c56f5c47e232cd",
+        "V4_Microstate_Statistical_Significance/workflow/source/V3_BOLD_Microstate_Method_Optimization/scripts/features_v3.py": "b700d608b3c58e3c3549f6a783dbd0640f6aa22ff605c77ef1765b1dc5b89589",
+        "V4_Microstate_Statistical_Significance/workflow/source/V3_BOLD_Microstate_Method_Optimization/scripts/fit_v3.py": "daa0dc830c87e03f80c01f43cf014e5335284214315a1d67140dda3794db0f3d",
+        "V4_Microstate_Statistical_Significance/workflow/source/V3_BOLD_Microstate_Method_Optimization/scripts/inference_core.py": "70d1f2c679b38186b979d46db5b2675d152ed1d7d2a6c7b592ba9bd03df60d40",
+        "V4_Microstate_Statistical_Significance/workflow/source/V3_BOLD_Microstate_Method_Optimization/scripts/inference_correspondence.py": "ad619671153b320414091460e3b1f77c66902d331a1437a301b8b73bf8ef25e0",
+        "V4_Microstate_Statistical_Significance/workflow/source/V3_BOLD_Microstate_Method_Optimization/scripts/models_v3.py": "8961549ce26d9d8734f3bce8de295d4623a2a988b2e205deff4895abcc4bd6d7",
+        "V4_Microstate_Statistical_Significance/workflow/source/V3_BOLD_Microstate_Method_Optimization/scripts/resample_fit.py": "daf619a2466688a126632a4f70fe3a143b1ccac68c649937cccbb6a6ebb8a4f0",
+        "V4_Microstate_Statistical_Significance/workflow/source/V4_BOLD_Microstate_Reliability/configs/inference.json": "e98a14036ea03ddfe23fedc0a62dbf2ec1d360d2a7e5cf482c82430442d5c8be",
+        "V4_Microstate_Statistical_Significance/workflow/source/V4_BOLD_Microstate_Reliability/configs/protocol.json": "4a1c828e35fc106c6431ddedb099950544552d572f28bb5da7904ff454d2900a",
+        "V4_Microstate_Statistical_Significance/workflow/source/V4_BOLD_Microstate_Reliability/configs/simulation_protocol.json": "b077137aac9c94fd7ed527b89e05da366d660e3ba50f24c29aeefcbb2b2793cc",
+        "V4_Microstate_Statistical_Significance/workflow/source/V4_BOLD_Microstate_Reliability/scripts/v4_bootstrap.py": "93248146679dddb4b77f6df3eaf18a504fae66c59afbc95409acc2aacaca33c2",
+        "V4_Microstate_Statistical_Significance/workflow/source/V4_BOLD_Microstate_Reliability/scripts/v4_inference.py": "57c884886625fe1365a89741dad45688b60248e7e05c0c9ec0f280b6a1fc6528",
+        "V4_Microstate_Statistical_Significance/workflow/source/V4_BOLD_Microstate_Reliability/scripts/v4_models.py": "1c949fa18c5a4fd30ffd7c862f2d0cabb2823639805e21bc552a5809d38bd3fe",
+        "V4_WEiDA_Statistical_Framework_Microstate/.gitattributes": "23302dd90b8bb74b44d365fafef8df20f809b61cb347023951ecf60a88a29651",
+        "V4_WEiDA_Statistical_Framework_Microstate/.gitignore": "3087de9b4353bf0b155d1ff96d9d1d9378f498cf465f386942b846a26184c117",
+        "V4_WEiDA_Statistical_Framework_Microstate/README.md": "cdfc5b394a4414fda34291eafd54be0ffe0db0b039ed763e5c749b9325da6ea9",
+        "V4_WEiDA_Statistical_Framework_Microstate/configs/protocol.json": "55b9d8a33de360a65ffbf8d518f9f882672b84347a9d7c8cec14fc00352a5b8d",
+        "V4_WEiDA_Statistical_Framework_Microstate/figures/Cross_Method_Concordance.png": "c4ca2656f694ea800498926ff16e324b4025ce37e6a9010077fa5c36c76d8fc3",
+        "V4_WEiDA_Statistical_Framework_Microstate/figures/Effect_Size_Forest.png": "cbd9991f52c6f9b275a1efcd30799354385e906791f5a265cee70a09ffd9ae31",
+        "V4_WEiDA_Statistical_Framework_Microstate/figures/Group_Comparison.png": "88b72307b19a9b40e789e6bfe91498f7bf2e57c6f2b9b844b2fd92ed958cda7e",
+        "V4_WEiDA_Statistical_Framework_Microstate/figures/Transition_Matrix.png": "87a20180d8726ebdcd85c82cce3526f405779b6c3feeb56f6be9040a4cd2e31f",
+        "V4_WEiDA_Statistical_Framework_Microstate/reports/CROSS_METHOD_COMPARISON.md": "8dcdd9b0e3d361889cd6c4ac98bcdf7cb29c7a090cafc2ac1276581128162d80",
+        "V4_WEiDA_Statistical_Framework_Microstate/reports/PD_DISEASE_ASSOCIATION.md": "0cc4a605b983947755dff1c69cc69e91c2c0d69d72a87b60f9b76b12c9157d3c",
+        "V4_WEiDA_Statistical_Framework_Microstate/reports/V4_STATISTICAL_RESULTS.md": "55bc9097f6668f89e6da896255b34b249c829b1b697cee02facd087dfff91835",
+        "V4_WEiDA_Statistical_Framework_Microstate/reports/WEIDA_STATISTICAL_PROTOCOL.md": "dd35a1968ab33c8daf496c0d36f60b725be05f5d1d45e5151eb5aad70b48f846",
+        "V4_WEiDA_Statistical_Framework_Microstate/results/Cross_Method_Comparison.csv": "9a016121e59b67053b3153fa9ed37357cfb2d066cdf10b67fcb5b255cda84ca1",
+        "V4_WEiDA_Statistical_Framework_Microstate/results/FDR_Results.csv": "18a8666366fb6aec2aabd7381957a5ccfc148f5de148e2c19e195a077522d3eb",
+        "V4_WEiDA_Statistical_Framework_Microstate/results/Group_Level_Summary.csv": "e6d8a3ee7dcf7cf509ded905a0071c460ad9b15a306995aa215b4134eb6a0f53",
+        "V4_WEiDA_Statistical_Framework_Microstate/results/HC_vs_OFF.csv": "81eba715f679e53944b8bf3035519d4082c8264b265c5779e008b97bc953a63d",
+        "V4_WEiDA_Statistical_Framework_Microstate/results/HC_vs_ON.csv": "73ce04df480680be9aa88d7d18c52b6be78777e8d6604bbd30e4daea69e8102f",
+        "V4_WEiDA_Statistical_Framework_Microstate/results/Holm_Results.csv": "9befe4c216507231f4295bb64b1226ac16d47eeb72312ea9fd96294aab13fc7c",
+        "V4_WEiDA_Statistical_Framework_Microstate/results/Input_Verification.json": "8d2fb8ceb489a79aa464a02566e5f8c95eb7cb0267c44f3ff249e302f75ba3d3",
+        "V4_WEiDA_Statistical_Framework_Microstate/results/Microstate_Results.csv": "946984e5c70bce1d9e4ad789c3ea882436f3797129b2c3410f4550c2cb1ab919",
+        "V4_WEiDA_Statistical_Framework_Microstate/results/ON_vs_OFF.csv": "0b69f2a3daa7f52f27e4cf645ec1150d2764dfc665cd927997462c9361db5484",
+        "V4_WEiDA_Statistical_Framework_Microstate/results/PD_Disease_Associations.csv": "09305308ab5055227534dd7bc494ec635ce6f603a9b72d54b1d17e43a76d3141",
+        "V4_WEiDA_Statistical_Framework_Microstate/results/Permutation_Results.csv": "355a4f320830e11c0630cd59e0f8b8f4a72f47433fa10165aaeec1eb652b1570",
+        "V4_WEiDA_Statistical_Framework_Microstate/results/State_Matching.csv": "6e4363d5f8b1b8e44a7498f2390622735987de9f2b33516dd1e2583dd84d7ef6",
+        "V4_WEiDA_Statistical_Framework_Microstate/results/Towards_HC.csv": "508a51d38a3e6659cbcacad8ccb408c64d71b358643972979b11be642b42592e",
+        "V4_WEiDA_Statistical_Framework_Microstate/results/Transition_Results.csv": "4cbd3b10ac47266a4f3378616750c882a0c61e4a8eae32eda3721d93666e29bf",
+        "V4_WEiDA_Statistical_Framework_Microstate/results/V3_FD_Adjusted_Archive.csv": "82002bf6b91ec748fb0e3ae0dcfc773e223517db9970599ba5ea4eb6e67358e2",
+        "V4_WEiDA_Statistical_Framework_Microstate/results/V3_Fold_Matching.csv": "5b734008aaf46cc9cc0071ac8744d779310e58c74822440135ee269383949425",
+        "V4_WEiDA_Statistical_Framework_Microstate/results/WEiDA_Results.csv": "b93d8fa643103ba822e4f360aeff7c0ec6eb2090d9d32332ac4e815234139238",
+        "V4_WEiDA_Statistical_Framework_Microstate/scripts/features.py": "1497b706b7ef0ca2d92a838fb46bdba44cb2f1fcbe15e05b774b26182b734398",
+        "V4_WEiDA_Statistical_Framework_Microstate/scripts/figures.py": "f092cdc3d3b1c7bc6bdafbb4de936fc481634798e446899aef4ec7727668b544",
+        "V4_WEiDA_Statistical_Framework_Microstate/scripts/outputs.py": "093f269a7b31cec4fad5d169a1fda5ff7d57aa98a1a7e36491019749f9530906",
+        "V4_WEiDA_Statistical_Framework_Microstate/scripts/pd_disease.py": "fda32cc17694061a1afc369b49facaafc2c910770b8d79d1cc6ce0ecd4334d25",
+        "V4_WEiDA_Statistical_Framework_Microstate/scripts/run_v4.py": "6a6a9571ce29585033b52dd86ee0e0e754207a474c46389eb44e5243e89e1a22",
+        "V4_WEiDA_Statistical_Framework_Microstate/scripts/statistics_v4.py": "f941c53eb6d178e42b305b82f9fdfa351c02da733e07ff1179940e6a872894ee",
+        "V4_WEiDA_Statistical_Framework_Microstate/scripts/verify_v4.py": "6a44cfcf6fa1ae5c9bdfdfd12f4775132bc066cbee5e766bb37562b68c633776",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/.gitattributes": "23302dd90b8bb74b44d365fafef8df20f809b61cb347023951ecf60a88a29651",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/.gitignore": "f11d11cc71841cf3d1bd832dfb2ae5e0d85e434558d03c2542b046852efc39d6",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/ANALYSIS_PLAN.md": "7b0b62468c7da57551611c61925f2000e0507911cad3c5a6a21f4ccb3635fe3b",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/README.md": "da177c7c89a4de08a7a700798201685d21105d4b6a3569701df197b932b331db",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/V4_FROZEN_REFERENCE.json": "9b9fd784a359289ecd4f8f42a926b893389a117fc7129d74bdca5216a786bd92",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/V4_FROZEN_SIGNIFICANCE_REGISTRY.csv": "3e56db4dedb6f2a6dd017873de1eb26bbeb730d2495e4097f6de93012c3a4af3",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/configs/protocol.json": "e65dbc70139d38ba2e4a5b4f2813a178fb11656c85709ea0c27cdcf043de2c6c",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/figures/Bootstrap_Forest.png": "b5a3b86dca0ee1da88edd01b4bc155b056f285f543f9e146832655a4f20ceb27",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/figures/Coverage_Composition.png": "60b236d0a5da969629093feeead8a62b034d6f4f39b0ac6630799208b638ff14",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/figures/Duration_Distributions.png": "7533513b584f662bc0f85eeadd83da29450b32f92bd17145d629666382eb60c4",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/figures/HC_Reference_Distance.png": "3afeda51b3cb96c6025455811d144a78f064ab2b1605c628a8d0d74638257a52",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/figures/Noise_Calibration.png": "7909b2a3594b6f63559fe4e4c3f08079dfda9fa102cbb48bd5503fe0968b0298",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/figures/Occurrence_Group_Comparison.png": "6767d9053f37dd3e89b311af73033d28a5c734d9c43235573de5528e00e2c088",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/figures/Transition_Differences.png": "26ec475f0445601c36c1d828f106949e67317d5bdb28af9cbe26e332ef5efff4",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/figures/Transition_Matrix_Omnibus.png": "1deadf81c0a9f93587cc7eaa3dc9aacd82fc38a336e37398241bd041b8825429",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/figures/V4_V5_Comparison.png": "effcd0622699b3c7b2da51442b0784d1cc925639010af8984e5395943e1dcb30",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/logs/Run_Verification.json": "97819cb096160123356dc3aaf84f065f5d9f02dde729dcef5e932b19334c3156",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/manifests/Analysis_Input_Audit.json": "86e9d16f63401dba002233fa53ca69db0e0cba4255a11008f206c38b6e508ef3",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/manifests/V4_SHA256.csv": "ceb45c6e8dacf373030aac9b0105d8b9ed966820db59e80b329da9c58d0ca99f",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/reports/V5_Coverage_Analysis_Report.md": "ecd6ec5e11601f5934551f0c5c4dfc45b939c4ec17e537b7e8355a12629105ae",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/reports/V5_Final_Scientific_Interpretation.md": "b955ab542368e424a5466077e54f2b3af88be927284ccfead306cec0958a2170",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/reports/V5_Microstate_Optimization_Report.md": "52520c38b2ce5ab48f4a10983ed5fce0cd2305732d366811f20367d51873da4e",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/reports/V5_Noise_Calibration_Report.md": "fe2599400a2c348b1738915ea7f508abf21f0d9b759b1a38b7eb85e56eff5281",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/reports/V5_Restoration_Analysis_Report.md": "303295d74233573f8e2abb0e26e39638ebb65c9ca0e4a9238968274f74ad7848",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/reports/V5_Transition_Matrix_Report.md": "4b00df2a33ad469021a5d7680b495894ca84d351a4a28cc0fb91edd3f365efeb",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/results/All_V5_Statistical_Results.csv": "f77490a20c0a94fe9c3daafbc8c6a35dc9d193d466e267786f0b123f8cd3afd0",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/results/Primary_Six_Results.csv": "6f02d7e7a17388961eb5ac3e8c911ac4f28025cef16b8c0773fc9abbabaf9f59",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/results/Shared_PD_Direction_Results.csv": "077d3645628707e4f3faff2bcd1ff3ecf8a11341592e6bd933b40caac36b6743",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/results/bootstrap/All_Methods_Bootstrap_Audit.csv": "9bfef11f17a18afd845a378c1a5693142604cab87bc025bd1f47bbe2972dd6a5",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/results/bootstrap/Fixed_Template_Bootstrap_Audit.csv": "9bfef11f17a18afd845a378c1a5693142604cab87bc025bd1f47bbe2972dd6a5",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/results/bootstrap/ILR_Coordinate_Intervals.csv": "e614e9b0a04300b32d10481b4a4c7b469f2a82ce9bae2bd83d4d23b4b31d2b36",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/results/covariates/Covariate_Availability.csv": "ef03e51309b569085716fca519e10447dc6e9e466d35aa8bb13314e5e9eeec47",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/results/covariates/Exposure_Audit.csv": "4a05b963c1f01cdd2411a68359880c995753742465eb8ce76d95dd22877cbc72",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/results/covariates/Model_Eligibility.json": "f21f568bd8de5dd547305d0a330a3c73df1bba27b634f5cdfe404bcb7693a096",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/results/covariates/Motion_Quality_Group_Summary.csv": "a766421fccf020a7350ff1e2d04deba888ebf4d8d67acd7ed99a0cd75be25828",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/results/covariates/Scan_Order_and_Intervals.json": "541d70ab064f4f6b750819426899a4bec5822d4d949825e27940bc78b0f29394",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/results/covariates/Sixteenth_HC_Audit.json": "4176ef88ee454844d3961e6b35ff9a2f26e8747846e6f094eab888df021ec9d6",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/results/coverage/Coverage_Center_and_Dispersion.csv": "3a665a946914284601aeb23b0139f6e7f51f1b077a5fdc36b7265cb69b54b801",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/results/coverage/Coverage_Composition.csv": "f1c2d733983385bdd1df330b060e00ccc46359b543c23ac21b19b645cb152053",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/results/coverage/Coverage_Energy.csv": "398d931c394c0a90d55afe20c96866691865b5ef82cd536ccca7e2d30a5f2730",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/results/coverage/Coverage_Localization.csv": "cd74168915f04d970cbf238f84826cfefe7893a501ea794053af8dddb175d746",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/results/duration/Duration_Results.csv": "31e465b35efa26d8d65e248671e0df867a9260f0e65956d147e89e2ec8084e33",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/results/duration/Duration_Summaries.csv": "673d52e4e7424a8468077160cc52759fba04893a2b0c135fa0cac3d7cce293e2",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/results/occurrence/Occurrence_Count_Models.csv": "e0f77c397cce196735f5bd5a6d4005ec6cec525c0fa42a8a181743992ad08d17",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/results/occurrence/Occurrence_Diagnostics.csv": "261c0c230551dd1928c39d604fc661b6541b181b3d76e1c89ec8ee1c58bcb11f",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/results/occurrence/Occurrence_Rate_Sensitivity.csv": "60623cf7f8ba8a8f105ef5bda3feb2595d112a13c196c161b9283ff2388c0342",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/results/occurrence/Occurrence_Summaries.csv": "ad7918a8fed61878d1319d11e005d16983f89203634de2ed57eda148df19b0b5",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/results/power/Fixed_PD25_HC_Increase.csv": "0c444b3a97b8f18fdce0402dddc60d5c405c709e232a7e75d8142a4940ee167d",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/results/power/Sample_Size_Planning.csv": "b97221974ae755fe247833176a7ab22740d8ff69ed1381392eb6eb395937635e",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/results/restoration/Restoration_Results.csv": "35706e422525b138f6fd236554598e1e2b9b71f120eaa6dd5b6ec01c2821ad1e",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/results/simulation/Calibration_by_Scenario.csv": "13cfeeda2a9bb9ea9a8d0f61ad3f8d4799a2500b8cb2f6d9f57f516426d76aee",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/results/simulation/Formal_Synthetic_Cohorts.csv": "afe63331562f896593bc9d433645269e472cca179ada2593a5eca124f22b39fd",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/results/simulation/Penalty_Selection.json": "12c1ddeafc4ff70190b6e923fd86e02f744062b4685776c268fbba7678e843a4",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/results/simulation/Penalty_Selection_Table.csv": "7133019444fcd131679ed45459f8769d11754b3a75b3d26887c5cd2f55e0889f",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/results/simulation/Planted_Effect_Recovery.csv": "3b7ff2c776cadce5a11c8899063908a28756a2997df248b2470fba8288b69db7",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/results/simulation/Simulation_Matching.json": "fc55628e461d14adb2a3ce2a313dd8326f6adae56fa7994f5ef0b4c43c4eb898",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/results/transition/Transition_Localization.csv": "aea5a7d18882248653a967aa28408929a45fc84a4240685d7e052672070b9c21",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/results/transition/Transition_Matrices.csv": "cc904cfa080b27147de2d26ab73a44056e8f2518e0fcefd29d2064b41c512fe3",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/results/transition/Transition_Omnibus.csv": "45166d72d172c7fa92b9b9a2f697e6f1613f4ef2f194a3821be748a287c3a4e0",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/scripts/audit_and_power.py": "af61ba594b3b67ef26e146a9e47928c177f29c4df2641843032a08aef9def34d",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/scripts/make_figures.py": "3d6b563b9cc224ad9c466f1e4ac3efb70b9a007b040e2ccc4a14f3deabcc8dac",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/scripts/noise_calibration.py": "4e507aa8c6897b42203e7be7f562c5cf05594c67611c2fe797e1ee619d3fcac3",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/scripts/occurrence_models.py": "f61bb8ded2a4208c5e0febb1a7c9854c9c1268cb95f92508a448d29e796bbb5c",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/scripts/run_analysis.py": "ff894a2888b4461e42c265d1e599380404b6a00c1a7a4df990f3069bf276c97b",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/scripts/v5_data.py": "f4e143b2b9a989ef285214cfe553a72c76098092b91c74349aa0a9e9c60f9f99",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/scripts/v5_stats.py": "25d64c02c931a660b1d0548ecefb4bd40945ff3230cf2b56970b67d92d1f622d",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/scripts/verify.py": "57f989359a066e4a0975c7dc19b22b15bc048988dd56140dfe80698c2c35f86f",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/.gitattributes": "ced447a891638bf2cc804146c15fd5b0d6f511be94c9d2369e4be0e6d8abf09e",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/.gitignore": "f11d11cc71841cf3d1bd832dfb2ae5e0d85e434558d03c2542b046852efc39d6",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/ANALYSIS_PLAN.md": "5597cd28863b005066c1e3a1672098131b3df4f8050270c3b15386f27682981a",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/README.md": "7774320c37a10231ef648b9300d6621862f57996fd4708fd0a813470e2b0339e",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/V4_V5_FROZEN_REFERENCE.json": "d5227c3f2d180da5521ffbce266a2d00b01c3bf19dcab440e897c23bf258f798",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/configs/protocol.json": "2d34f042882a82933f5e07aa0545a8b6991ea2fdf5b278c2b79c73ecde93da1e",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/figures/Figure_01_Paired_Microstate_Overview.pdf": "5e8ff06f7294bf3559e6b7c8475808d7fab92cbb964a940fdaf22e6bd8bc46e6",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/figures/Figure_01_Paired_Microstate_Overview.png": "e163484b3534fc26845de2c0d6f070fedbe79ec67665661943956ce37b036414",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/figures/Figure_01_Paired_Microstate_Overview.svg": "bd878c879394e4570423e65eba7e415419422229dc8619be1cf9c1f18fcde97e",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/figures/Figure_02_M1_GEV.pdf": "84f1de9af3158c4011b2404b3dc8bc8a73d3c701b37a7c45f4294110a39c5bbe",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/figures/Figure_02_M1_GEV.png": "3c3892e1672bb0b892513c11a9bbfc1bc2ad975c1c3e59869e76c721c8a6c559",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/figures/Figure_02_M1_GEV.svg": "dde65e70927f80463e1b6e356292d42e661aced1b6e331dd2d1732cb6826f17c",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/figures/Figure_03_M4_Duration.pdf": "794505f040479a5cc921fc5489e20d1bbe030aca33d03819160817fd93345988",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/figures/Figure_03_M4_Duration.png": "a41346c684974a11d8ff7fcf38147e609783a8ee3cdcae9f24d5942d2d786fed",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/figures/Figure_03_M4_Duration.svg": "01b1ed9ca5875dd191045320325cd5c2890630661833d969edfb080c2114e158",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/figures/Figure_04_Occurrence_and_Switching.pdf": "7f38f57a489d9b134ce066395e52686f763cfc44e5eec60521b0bf2d612b6f60",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/figures/Figure_04_Occurrence_and_Switching.png": "35e10e6ac04668c52179feb82994eee366b88a9c8a21523463b3e92216b83199",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/figures/Figure_04_Occurrence_and_Switching.svg": "76b424c224943a0a010177f619d9daf014e646e630602d7a3ebd1616475199ed",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/figures/Figure_05_Transition_Dynamics.pdf": "36cdfbf96cba994923e9f1099b5a6df5f9df89f44f012502f6466ff48ea84bef",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/figures/Figure_05_Transition_Dynamics.png": "ee0479bdffa31af56fd1c10ee2d2e760ef9e18e84c28a89cc22f43711689d3dd",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/figures/Figure_05_Transition_Dynamics.svg": "691a5ae5c391eed8dddb773b9d4d319fada1ac5c6ff5aa031027989328e3991b",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/figures/Figure_06_Paired_Response_Heterogeneity.pdf": "46db6a51dc10e24ee57cad2e11aee1b764c6cafb7a23982f37039c45b277f82c",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/figures/Figure_06_Paired_Response_Heterogeneity.png": "a3cb7911f1a5db4bfbe1747c28de288326de9ccaf36944f39234899f0d707bf5",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/figures/Figure_06_Paired_Response_Heterogeneity.svg": "175676f1882f25fa2a53d9794471b3b98b9bb3e08c45b7625c6b44642b99f8a6",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/figures/Figure_07_UPDRS_Association.pdf": "1d57f59c7573bfe77b147e8e477f261d0e5d57b42167a70385e51d3ac6191940",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/figures/Figure_07_UPDRS_Association.png": "0913a6cf440ba14ae12bc9e51fed55c66cbfe66dbd7e7f0e73b0e71e8712f932",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/figures/Figure_07_UPDRS_Association.svg": "4fa6423d1914359df0658ec8cb178f9258b3b9af44284bb7f0f00829585d5183",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/figures/Figure_08_HC_Reference_Distance.pdf": "48b14bc156d85b362eef7d8c3a7f514a157b8efa3ac0d4d516c12ba71050ca96",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/figures/Figure_08_HC_Reference_Distance.png": "0c4c59255dae26411aa0eae5b499265290f64b2bc754a8e95e1d4f3374ac3a68",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/figures/Figure_08_HC_Reference_Distance.svg": "df2a364df970eb1f7e0c2993e02927831809746d94e3afd342e528117b72a672",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/logs/Run_Verification.json": "4c5591090cd862bd8d872c0fa8faca5ea5b053ae8deb6fad98c24e85458a5662",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/manifests/Input_Audit.json": "8aa7e92d6adf32cf710d625ecfc2e7bd9a6581522420210957e1c8d7e75c9b9e",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/manifests/V4_V5_SHA256.csv": "2e3f1b0b046ab5beb27f1c40435eb281efe5f3450c4eefc88de37fbbf207e9dd",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/reports/ON_OFF_Data_Quality_Report.md": "f7c54769d0d4146346c8becbf17df62a44ed80e3f621995c962f7aafe26c1a27",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/reports/V6_Final_Scientific_Interpretation.md": "e4123f772dea33fdb85d67e1a6a0883e8a013377b25817fb5055534cf9d5b294",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/reports/V6_Normalization_Analysis.md": "2b9273f45713ea4a9be412d4035021ac77abc740f9470cda52db9dd6d81c6e8f",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/reports/V6_ON_OFF_Microstate_Results.md": "da2b156e23d0bd81d4d0049ee3005178a92d7a64e0c95b6b8c698f6a8663c527",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/reports/V6_Paired_Response_Heterogeneity.md": "5492e0ebf26519ba67ce18146891cad597e92ee9d5dc0933e89c8fc4621f1ec4",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/reports/V6_Transition_Dynamics.md": "df3c5977830f3b1409640ddba83dbe9d4b02e84f4acdd22b67f6a78dcbb4a15a",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/reports/V6_UPDRS_Association.md": "2a77d33a124743d5f6e1ef581a3757f86c2fc25962b454b11423f6c8f95408b7",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/results/Coverage_Paired_Distance_Summary.csv": "b559265b1fb1b35b85ef2e98290c0e282dbb63ded7453c7ef8e4306c600a2f47",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/results/Health_Reference_Results.csv": "9c9ebd0f8e67d7c7aec4ae0cc84ac6953fc70d7346cbba101fc06e142c0d7e0c",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/results/Leave_One_Out_Influence_Summary.csv": "5ff9156fe089b7e5fbb39594de2331b49d3d9f977492934314c8a51a81071733",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/results/M1_GEV_Dispersion_Association.csv": "7e40cd9172553bd6a725831d84fbf6e2f290272641698fdc34ed2b0da67f10dc",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/results/ON_OFF_Feature_Summary.csv": "d1368f3559df6a63ba9fa150e5c0ab2783ba8dd7caa74d0955c642c4fcca9686",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/results/ON_OFF_Omnibus_Results.csv": "5a5b392ddd32bd236f97497caea6d2840bd257176e7b2a1b58bcc44cdbbf2e2d",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/results/Omnibus_Coordinate_Effects.csv": "dd7a708dde2161f421ba27f5e0280f4a3a70b3205d086892402ab24571c42cf9",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/results/Paired_Bootstrap_Audit.csv": "bab340a914d7d459cbedc13e0fc9104ffbfceb34ab68dc35cb58cae29ce5a74f",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/results/Paired_Change_Directions.csv": "ad21438f9760cbd9e1ee19a7c9b206b7db6fd2b85f6d27d2aae32438dd298fc1",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/results/Paired_Data_Quality_Summary.csv": "aa5e4bc57d9c1f0d69875689d436b0fe98a7ed6e58ae6c93cbeeb407cccede60",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/results/Paired_Response_Patterns.json": "cc7176ee2e52b6c3d20a7808f1b74e840ee3f1b0972ac8fcce7ac3c58030bd25",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/results/Paired_Sample_Size_Planning.csv": "8d7314ea91aa2477f7413ea6d8a2f9bdf6e8ddaf55461b4b602ebb1b3de73588",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/results/Paired_Scan_Quality_Sensitivity.csv": "74a6edd8d524459511ee79fd3c4eabcf2aaf0ff871e50cd27eda77b640ff9fd2",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/results/Restoration_Results.csv": "e3d0abd52de7aa0f97c20c8d5f473ef8b6eb125aafb6582848ceae6f367125ee",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/results/Scan_Interval_Associations.csv": "6cd305607f7231d74988cd3ee3ede91ef02bd6abb04be853197114765ef2d0d5",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/results/Scan_Order_Audit.json": "dbdc1ce5941736c20a1c889553f6ec9a8e45cd7cade7ba07a98922369b4dbab7",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/results/Transition_Matrices.csv": "a210d21312f8b6e404a8ec2c1d19567d108af90032fe6b6724ad6250fe73ac98",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/results/Transition_Path_Results.csv": "01948d9855b4db42d87c78243c9d9ed7d4cd7c012555153e85eda55a4e7e63e1",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/results/UPDRS_Association_Results.csv": "b05ef289e049d5238fb716178fb87b45e30bdbea8e1e1a0b4bcacf861d0387b6",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/results/UPDRS_Input_Audit.json": "185eff3e26a74536cbe92ee6e04a4cef7b4bead122440d218dd2f8419c0081c2",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/results/V4_Frozen_ON_OFF_Results.csv": "ca0974e9d0f51a1ecfde3c2569fbf47894ff0e5264258268ee9612f87561b28e",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/results/V5_Frozen_Paired_Results.csv": "a27c6ceecb1941fa4cbfb6057f3a3dc18430538d95e616f6bd7da9891aaabfad",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/scripts/analyze.py": "67987159a0e26dceff9dee0a7e78b315b549b5b3a84c75f6fecc31206eeabd7f",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/scripts/make_figures.py": "d150e887b934ec4a32eb0955d708aa99ecf9082b223332e125337531426d545b",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/scripts/paired.py": "dbf0cbd2f7eb056ebcbfb44600eea9f8b4da29a230b2b722582f4fc1f6f1bc5f",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/scripts/prepare.py": "205c2e3a45ff3201544810ac63d6a449995f2fec521734108f510ddd46f09daf",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/scripts/v6_common.py": "0638d7aa133b73b698479515e1f3e8bd79804366ba5b4dd331d6ef73819efeb9",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/scripts/verify.py": "540166f1ac8b15092c08bd0c8b0e35325a0b83ac42f9714768c8d72651189471",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/tests/test_v6_paired.py": "d420e61b13af5926e5fcfb0201cfe99b9fea75ff587c311993d6a6c735250ac3",
+        "experiments/bold_microstates_v1/CODEX_TASK.md": "83a6bcf7e7a5473859ae3525955c4a69b22c9a02a89238b10e2c85791f4658de",
+        "experiments/bold_microstates_v1/PROTOCOL.md": "65ded4266c45447f9854c8b3630a5734c76da06d89ddf638813d8307c81cd334",
+        "experiments/bold_microstates_v1/VALIDATION.md": "dcbbcfd3fce48bb73276e21c0832ee607869f70e7ca2473cd2274001cffbff3d",
+        "experiments/bold_microstates_v1/adapt_syn9.py": "a2d19ec848b28b07dd5b7a0f8b820e1e15fc1d64049f3f0120d75ef3d5e6a76c",
+        "experiments/bold_microstates_v1/check_cells_quality.py": "85e9590e626ba19d9162946cbf26fdb0b3477ced5af6cf7bde870e4edadf6ae3",
+        "experiments/bold_microstates_v1/clinical_archive_rerun.py": "6dcdd208bffde10b804d337cfc036ddc8b39e41834eac772e65da18d287a3672",
+        "experiments/bold_microstates_v1/compare_legacy_105.py": "9ecc481d802e5ba9077aca2e7c410c5b0095b0cd4c3c1d7889c13c6ef22f83d9",
+        "experiments/bold_microstates_v1/core.py": "78a3ba48fccae10c56c539c2c7f44b2cf0b827cc28949fe5a43e6ce485b28e19",
+        "experiments/bold_microstates_v1/eeg_peak_analysis.py": "e8c111891de3f116052d555fb935e8a365fd4429cffbaa74421e3e570573d3de",
+        "experiments/bold_microstates_v1/eeg_replacement_105.py": "a35b2059d27910d873c1a95e26573288020c3ff4bd49e021881188eb39fc0d4f",
+        "experiments/bold_microstates_v1/export_li_clinical.py": "3455e6988bd66cc28a19b020ace718a3c48e0090927750617b0a4a4bcb0dc2a6",
+        "experiments/bold_microstates_v1/fd_sensitivity.py": "c4bab8c88e3a68fd3a95cc777b07442dc664cfc8a9e1f20a9350781c9aee55e3",
+        "experiments/bold_microstates_v1/legacy_clinical25.py": "7ef1e845bb2ea2580331b338b4ee6fc649d67c73d1271297a3b2e7f7325a6361",
+        "experiments/bold_microstates_v1/li_clinical_backfit.py": "c71fbba3fe9c6643c6ffce16c6e928e536223f1fdc18a449b182525ff879ba6c",
+        "experiments/bold_microstates_v1/li_clinical_stats.py": "c42b9fb807fc596066d3a52f1f81b85a30e6d31f2d8d196b3f3b222b77b8b840",
+        "experiments/bold_microstates_v1/matched24_analysis.py": "4704ad62bef1896e1362eeaa07dd4c616c48cf09ff77658018caa1f02f8175d3",
+        "experiments/bold_microstates_v1/matched24_bridge.py": "283d3dae04a831c7d905fabfc59e23c087b5e78b5d27848d3027a1eb9ba62f5a",
+        "experiments/bold_microstates_v1/matched24_cells.py": "5ee4984b831011f60c929e9c7ce8f5b7456dda19c1ba401b50b431d0660e72f3",
+        "experiments/bold_microstates_v1/matched24_data.py": "a05c4e7e64a6fdf8488526e7d0a2ee1ae211e8f1e718ccf9441ae970ed64469c",
+        "experiments/bold_microstates_v1/matched24_legacy_features.m": "2203c1d714a080ea745406ff29b8439677a4882c4933d7615174f02ca8d8e3ff",
+        "experiments/bold_microstates_v1/matched24_phase.m": "fa50352393a6f9b5ed9a3fca0e80143286995368793dd924f8c7f8f3cd862725",
+        "experiments/bold_microstates_v1/matched24_report.py": "74d34fc815d185eb4b127a3ca642982be734422f4f0cb823f18cf53b5f237ca4",
+        "experiments/bold_microstates_v1/matched24_switch_rate.py": "140ff7bb8019c82b369fd8a8f9ae0098b0d45b06dd22a6dc89e3872bee5afba3",
+        "experiments/bold_microstates_v1/peak_midpoints.py": "ff6bb0c4a69bc0e441679b4a2f1e4c7ff25744d0e53dd43b6869f1eb1b4c0a6f",
+        "experiments/bold_microstates_v1/peak_states.py": "ee66bfe9cdb46953120546796e8bc2160968d2ca1fb5ab19cb0799dde3dda394",
+        "experiments/bold_microstates_v1/plot_clinical_archive.py": "61d859cb6dd28c9ca6bfb9bc231bfc1f6b56c10cfd96f7922ad08f6ef0d47e95",
+        "experiments/bold_microstates_v1/plot_eeg_replacement.py": "8aefd8defae3c6a710488a508df925b61eb4a2cccf825768f547a4ef99f80f94",
+        "experiments/bold_microstates_v1/plot_fd_sensitivity.py": "0d42591868e171c4b0ef9fa54c1d3102e05286061092d8e09ace2077edf42b26",
+        "experiments/bold_microstates_v1/plot_legacy_105.py": "92c57386fd794a871287a99ca80615586da95e6798a45ab5cbc71f9a84545b60",
+        "experiments/bold_microstates_v1/plot_li_clinical.py": "86f8b98f442f3d000871fba9cab0dee161f91e894d1f294a5764bd4921831893",
+        "experiments/bold_microstates_v1/plot_peak_analysis.py": "d898c651709e2065e295802670ddbdb5c1ae9811ee5b11574985b7812fa06a75",
+        "experiments/bold_microstates_v1/plot_same_band.py": "efb31cc20431485bc317fdd5f9731bb5df0a47a2f4a3feccb178d907535506f6",
+        "experiments/bold_microstates_v1/plot_scored_cohort.py": "9a240cd2c449825164afd290b58bad46144795ca69b2bc61e16c8db11e3bf785",
+        "experiments/bold_microstates_v1/report_legacy_clinical25.py": "82d9b69b50a90e1e1e9707889c058f2f4131378e16a575c175e22e2999aa9960",
+        "experiments/bold_microstates_v1/report_slow5_phase.py": "27115073395f1922296bd3c664182c27e0d6d1f84aeeff1181571bccca4bc1ac",
+        "experiments/bold_microstates_v1/requirements.txt": "4d0219b3ad450be0a4216755de8c8f6e3003d294d57c32b13de089b1e0897474",
+        "experiments/bold_microstates_v1/run.py": "7cc18ac2c5dcef2ed76101edb784b802f70936309cf5562baafbf8770009ed38",
+        "experiments/bold_microstates_v1/same_band_analysis.py": "98f187a814f80eabd29b7ae7269d5f5080b20ce8f5a507417c266a2bee12841f",
+        "experiments/bold_microstates_v1/same_band_stats.py": "398bbb77b727eb88a08cfef5aab01b0763d08654f69d9d11496764cfbd6cfecc",
+        "experiments/bold_microstates_v1/same_band_weida.m": "734c44f5209f93ff12564d92142f62f5ddd9aa40071e974559a26512793f2565",
+        "experiments/bold_microstates_v1/scored_cohort_fit.py": "ffd718bcc1856257cd69dd0f6be6f1d5e45dd9a01e68ecaf412b482e4f1c4b73",
+        "experiments/bold_microstates_v1/scored_cohort_stats.py": "9cf5cb74203fcb82db00be2709e0074c97ea29cbde00778629cfcc448bab1478",
+        "experiments/bold_microstates_v1/slow5_phase_clinical.py": "59dd577ec651438f548c7f0f3e5a1aef1f00c2cdd6af645201a292a2a717d8c8",
+        "experiments/bold_microstates_v1/stats.py": "464867796997ca25c1e62f0e05132cc57e2cde5a879fcc40f1cec2712a5f5467",
+        "experiments/bold_microstates_v1/summarize_v100.py": "705e957132f43d47cea4d680bf17f0943062c2cd9146b4212c90b591015c9038",
+        "experiments/bold_microstates_v1/tests/test_clinical_archive.py": "dc510c4a91720d0fa582fd1dde7304d3690a3f6e2666df5e018d04d2beedd2d8",
+        "experiments/bold_microstates_v1/tests/test_core.py": "20827a192f10004ede28f4fcb6abab78b9037995e239a14c3b1b946db47c14c0",
+        "experiments/bold_microstates_v1/tests/test_eeg_replacement_105.py": "578b013e6935b530a28497249c0ac374d0d9e5232ac6a70401afae1a9dd2a9c8",
+        "experiments/bold_microstates_v1/tests/test_fd_sensitivity.py": "dc50b74ae474e8f2c278b3884af2be6348bec4fbbf25bf601d243173fd99293a",
+        "experiments/bold_microstates_v1/tests/test_li_clinical.py": "9f5b52dd8f1c15773977cec6a48d3b0dbf8c33af03b6fa10df3761a3883fabce",
+        "experiments/bold_microstates_v1/tests/test_matched24.py": "b541c008bdf4978549da2a98cf399447a6d5f0322bdd8db2fa17ccacbb89d3d5",
+        "experiments/bold_microstates_v1/tests/test_matched24_cells.py": "b8247132a071c78e71b5538f72ab383f8092c6bbdb76dba4467a0c3b4fd3ee1e",
+        "experiments/bold_microstates_v1/tests/test_peak_states.py": "be86636b51b67e7e8efdbc94788c8a6355e79e93ac18c4feaf891d0a0622fbb0",
+        "experiments/bold_microstates_v1/tests/test_pipeline.py": "189d3efbd5a314285d4d7f8cdc945c30c47d9058d257c974ab45217ddf944f2d",
+        "experiments/bold_microstates_v1/tests/test_same_band.py": "a10ee5377f97ffe01ba0058052c0538e9afb8ec30beecfe7a0275fd5d57bdb5c",
+        "experiments/bold_microstates_v1/tests/test_slow5_phase.py": "0befc170295b699cc08d3b3a09a5ef198650e0fe0f2158920fb776818c0948b1",
+        "experiments/bold_microstates_v1/tests/test_stats.py": "6bbc5017b289a14708909b47c14c2a10da72517d274aa1e1a7ccfda3e9b200b3",
+        "experiments/bold_microstates_v1/v100_python.sh": "5902f977edb79ab35ca4ce0a7e81a810caccc4ab69938a0c7d2db9d582bd5cf3",
+        "experiments/bold_microstates_v1/verify_matched24.py": "306c6d298b331ee140b4c8ff65a25f50ad06f199ee651ed79f84136c00540ff9",
+        "experiments/bold_microstates_v1/verify_peak_analysis.py": "49e57ff3becd75a16174c031d9623c92f4a79ee80324fb5f55d1e9499c3ba81e",
+        "experiments/bold_microstates_v1/verify_same_band.py": "9fd2e4ec92af76dfbf6064100ab14445de3aa474eedcabeceee08dff12f9cdce",
+        "experiments/bold_microstates_v1/verify_scored_cohort.py": "dc3a4ea48f300be6fc32e6b2815f1cbdef3c060492d8d662df09cd4f97ec70e7"
+      }
+    },
+    "OFF_HC_Duration_BH4_and_FD": {
+      "commit": "97e471a3fea058d469c60a023d8f028d3ad82b6d",
+      "tree": "936eb1f04b468d4c8982b02f9ac5f1d2789e09ed",
+      "git_blob_byte_sha256": {
+        "BOLD_Microstate_Behavior_OFF_HC/.gitignore": "c0844c7670c89257f8f01e2f81a011a8cf7cfd6582860b465b05682b895bb0a3",
+        "BOLD_Microstate_Behavior_OFF_HC/ANALYSIS_PLAN.md": "042c24ee8a3906a3f8ee0bfc755ee9ab92b7dc993e57a8a01a0cd205c1c267b0",
+        "BOLD_Microstate_Behavior_OFF_HC/configs/protocol.json": "66fb735bfd1fdaee35a3dacd3aa2b8c982fda9731c5302c18dea24d1d05d0068",
+        "BOLD_Microstate_Behavior_OFF_HC/configs/test_registry.csv": "9168a03fd8f5c2f31fd58ecc51a7fd0caed56a1371c3602afc84df69cbb850fd",
+        "BOLD_Microstate_Behavior_OFF_HC/figures/OFF_HC_Duration_Distributions.png": "960c1e41cc15a0ebc7115b65d933f61b8d57d742f7836d473783f56db241a503",
+        "BOLD_Microstate_Behavior_OFF_HC/reports/Behavior_OFF_HC_Report.md": "5a18e3ca077f282bc64927cba9cb94131609b801f1bf32c598392018d6db1a45",
+        "BOLD_Microstate_Behavior_OFF_HC/results/Clinical_Cohort_Audit.json": "66238646a3e0f0def97b3bc1054ef4686b6b5fb7050cc10409eff9ca505a44d8",
+        "BOLD_Microstate_Behavior_OFF_HC/results/Clinical_Item_Dictionary.csv": "a4c73d9d97e2c4ccae7a9f71dd525a16975c235a26bb23a34313871b0d0bb5d2",
+        "BOLD_Microstate_Behavior_OFF_HC/results/Imaging_Input_Audit.json": "db656abe9c6ce362df9fad3755625de3752a4dcc927b8464b107fe008f559e82",
+        "BOLD_Microstate_Behavior_OFF_HC/results/Literature_Source_Audit.json": "aec65043f64741e395219819fa27aff5a239076143dcb6a118ffc4ae33d331c9",
+        "BOLD_Microstate_Behavior_OFF_HC/results/OFF_Behavior_Associations.csv": "e82efe0f8b06f59c446caf1de2e0d04ce8edd9898e864cc66c58615fd317bcec",
+        "BOLD_Microstate_Behavior_OFF_HC/results/OFF_Behavior_Date_Verified.csv": "b8f34171d75653f0d817d40d24855def7a4d5b9740884fa4c74eb9f472c497ef",
+        "BOLD_Microstate_Behavior_OFF_HC/results/OFF_Behavior_Quality.csv": "376153f7e540c32b7bceae26994caea0a05ab394d8e32be2ff5e129720d5962e",
+        "BOLD_Microstate_Behavior_OFF_HC/results/OFF_HC_Duration_Comparisons.csv": "99b8704faa250cabd656cd4d5943008e9cff1c25298f4989ed3eebe4623b686e",
+        "BOLD_Microstate_Behavior_OFF_HC/results/OFF_HC_Duration_Quality.csv": "f36c2bd7a40f1fc55f1a19cfa4ca71e352b1d019ab64e0be325a7624d76b0bcb",
+        "BOLD_Microstate_Behavior_OFF_HC/results/Prior_OFF_Severity_Evidence.csv": "bd1fd8a9301686b55aa26455775a53368a267828cd4c5c409b9da681bbd6f6cf",
+        "BOLD_Microstate_Behavior_OFF_HC/results/Run_Manifest.json": "f34351a3564f29302aa9aaccc2dabec122930ac936eebba39dc3b5a545999e90",
+        "BOLD_Microstate_Behavior_OFF_HC/results/State_Evidence_Summary.csv": "32f09ec25684e6120769b9f83152c3a14517f3ada03d1738000eb278794a4477",
+        "BOLD_Microstate_Behavior_OFF_HC/scripts/behavior_figures.py": "5b12a9dfb481d95dde1426ac20f2990875fbde06bcbfffe9be6fcef916af88cb",
+        "BOLD_Microstate_Behavior_OFF_HC/scripts/clinical_off.py": "79c7332d8c1b6f1dd3f08928ec4ce8110908e276dc2dbc8dde07c0de1228f62d",
+        "BOLD_Microstate_Behavior_OFF_HC/scripts/duration_inputs.py": "8b0bd59adc891c4958b8c4d16a0fe6dcef37ed2e9d8d5d421ec8b74ff484ccab",
+        "BOLD_Microstate_Behavior_OFF_HC/scripts/run_behavior_offhc.py": "83b6aa7f71022c4f835130e44df2ab43a15c5aad4deebc12501ca66bac5f2c54",
+        "BOLD_Microstate_Behavior_OFF_HC/tests/test_analysis.py": "ac0b125e2a5d85e11623990ff2f46d665de00a05af7ba3f2d3db742f630a8bf5",
+        "BOLD_Microstate_Behavior_OFF_HC/tests/test_clinical_off.py": "84c1ea2dcdccfe1ea6777bd9a47cb86e80b54c6191625c60f9a1b7bc56194bba",
+        "BOLD_Microstate_Behavior_OFF_HC/tests/test_duration_inputs.py": "c29b10c9afeba282bae418b56102bcfb0574d8c788260b1662e769433edf4d22"
+      },
+      "published_report_commit": "ddfb95da200fabcb5b84b0663ad5bf074e52a080"
+    },
+    "V4_runtime_source": {
+      "commit": "0771606a7a6687fb9cd2816130c9924f79f47c0e",
+      "tree": "598af7c2f3c83f4ae1a6f2631a3dfb7e7387ce81",
+      "git_blob_byte_sha256": {
+        "V3_BOLD_Microstate_Method_Optimization/manifests/ROI_Axis.csv": "ee168015e6471d302ead5e2fb777137195008a7370023c10b6814d112b1ad8f9",
+        "V3_BOLD_Microstate_Method_Optimization/manifests/analysis_revision.json": "c600380101c8610b9467a572afbacf95941aa70cbba1b5342dab7dfc3ebca7a3",
+        "V3_BOLD_Microstate_Method_Optimization/manifests/implementation_sha256.csv": "c8d0e24587bfedc2c0f08aac8ce4234ea69792cd65023724c728daab97dd27e7",
+        "V3_BOLD_Microstate_Method_Optimization/manifests/provenance_gate.json": "90ca09b13ca8b4349c2498db2b3e1efe48548d1ad111ac9ef4bd0a4543d310a5",
+        "V3_BOLD_Microstate_Method_Optimization/manifests/runtime.json": "078193f852d8d91ff263fb5d0ce72b3f64b26f21826f602dd31fcf8c01788978",
+        "V3_BOLD_Microstate_Method_Optimization/manifests/stage_a_input_hashes.json": "3e1eb03b85037eac18e25a505ee951656cd064253fcf87366286a01b1268a8b6",
+        "V3_BOLD_Microstate_Method_Optimization/scripts/audit_gate.py": "9b870532fd14d6fea7730d56c49c914c443cbb51c794e59e2d052fada09fedd8",
+        "V3_BOLD_Microstate_Method_Optimization/scripts/bootstrap_pipeline.py": "58e26c4850c17ee0c7f7fb43e4c8db86f9f28a7245a962511bc56934c9d8723d",
+        "V3_BOLD_Microstate_Method_Optimization/scripts/complete_report.py": "da9d11d3ee18389084aaa2affdef1373d90573ce4b8066e5676284e27c1d57cf",
+        "V3_BOLD_Microstate_Method_Optimization/scripts/features_v3.py": "b700d608b3c58e3c3549f6a783dbd0640f6aa22ff605c77ef1765b1dc5b89589",
+        "V3_BOLD_Microstate_Method_Optimization/scripts/fit_bootstrap_supplement.py": "41d235328aec25752aa724ea398451e76127616e180fe3def06f658fa43703a0",
+        "V3_BOLD_Microstate_Method_Optimization/scripts/fit_diagnostics.py": "80a367b3d17b6e5583cb6bbab0932fcb881ca9a98401ed4d38254622d805f4b2",
+        "V3_BOLD_Microstate_Method_Optimization/scripts/fit_topography.py": "b7b0753d684cb8981976291298c9f443835368ef148b3f23a0817c93d57df7cc",
+        "V3_BOLD_Microstate_Method_Optimization/scripts/fit_v3.py": "daa0dc830c87e03f80c01f43cf014e5335284214315a1d67140dda3794db0f3d",
+        "V3_BOLD_Microstate_Method_Optimization/scripts/inference.py": "a0e0a986ed654c13964ff875f7390a8d969bf6ebec8c3be8c244776248ea89fa",
+        "V3_BOLD_Microstate_Method_Optimization/scripts/inference_core.py": "70d1f2c679b38186b979d46db5b2675d152ed1d7d2a6c7b592ba9bd03df60d40",
+        "V3_BOLD_Microstate_Method_Optimization/scripts/inference_correspondence.py": "ad619671153b320414091460e3b1f77c66902d331a1437a301b8b73bf8ef25e0",
+        "V3_BOLD_Microstate_Method_Optimization/scripts/inference_figures.py": "fb4d987051649ef92a766edd6ee7873ae6aae28ee761d1519bda93b3826448ff",
+        "V3_BOLD_Microstate_Method_Optimization/scripts/inference_finalize.py": "fc54eed115b757d576f36334ddd6effc95f9564d68e5a422450bc63338429f0d",
+        "V3_BOLD_Microstate_Method_Optimization/scripts/inference_report.py": "54176f7b82d1fbc0c2efd88e2bf39cdf7d7b52d85dc21823f7eb6cbb8cf30b8a",
+        "V3_BOLD_Microstate_Method_Optimization/scripts/input_data.py": "14d533667f29ed4b459155c15e4b9b0807c9a4e2c514a938a2b1df1f737f091d",
+        "V3_BOLD_Microstate_Method_Optimization/scripts/models_v3.py": "8961549ce26d9d8734f3bce8de295d4623a2a988b2e205deff4895abcc4bd6d7",
+        "V3_BOLD_Microstate_Method_Optimization/scripts/probe_105.py": "369c30c6c7df57ebef58526ad437a1b6e234a4915677184a701f4ca49c91cdf5",
+        "V3_BOLD_Microstate_Method_Optimization/scripts/resample_fit.py": "daf619a2466688a126632a4f70fe3a143b1ccac68c649937cccbb6a6ebb8a4f0",
+        "V3_BOLD_Microstate_Method_Optimization/scripts/resampling_figures.py": "66d2f060bacb354f7fb281f5a803f980dc0793d41b9769c80f6c7d1e0140d9ae",
+        "V3_BOLD_Microstate_Method_Optimization/scripts/simulation.py": "af023f4292873eb4c265d6222a7d24de2f89fdff9e4f4d6b7ea6db9505869996",
+        "V3_BOLD_Microstate_Method_Optimization/scripts/simulation_primary.py": "f8c0e68200f224eec6ff5eee7266cc0e2af0a795537e3d97c34e903aff421348",
+        "V3_BOLD_Microstate_Method_Optimization/scripts/simulation_topology.py": "279aa243d9344f592b38d1e81db01aa147ac48adc22f9ddd8cfbb6f79184af60",
+        "V3_BOLD_Microstate_Method_Optimization/scripts/stage_a.py": "b09c473d6311456989095461317bef52b92494564f85d1736ba609ccb7055cde",
+        "V3_BOLD_Microstate_Method_Optimization/scripts/surrogate.py": "085f4af3f215038d0d52eece7b5a4cdb070b75bca5a6185deec2050c32a8616f",
+        "V3_BOLD_Microstate_Method_Optimization/scripts/verify_run.py": "314ad10a8ffe7420c5dd1bce972807dac93888c2555a7664d8abd661d309c438",
+        "V3_BOLD_Microstate_Method_Optimization/scripts/verify_source_105.py": "e34c510da1826e0588601f9b0b89ea219692a6ba6dc5325c33084dbbe5d944cb",
+        "V4_BOLD_Microstate_Reliability/configs/inference.json": "e98a14036ea03ddfe23fedc0a62dbf2ec1d360d2a7e5cf482c82430442d5c8be",
+        "V4_BOLD_Microstate_Reliability/configs/protocol.json": "4a1c828e35fc106c6431ddedb099950544552d572f28bb5da7904ff454d2900a",
+        "V4_BOLD_Microstate_Reliability/configs/simulation_protocol.json": "b077137aac9c94fd7ed527b89e05da366d660e3ba50f24c29aeefcbb2b2793cc",
+        "V4_BOLD_Microstate_Reliability/scripts/audit_dvars.py": "21a2fa28dc2d2660cb0045568d8c7d870a455ff5ce8d2a60b836507e19ba125a",
+        "V4_BOLD_Microstate_Reliability/scripts/audit_frames.py": "8847b08eabc44ddd24d0124327f5586a2c9616a12e4cb10cc644677ced3afe64",
+        "V4_BOLD_Microstate_Reliability/scripts/audit_matches.py": "cdc57e18a77c431de85df304c16a36f4c9357a676f9f6ea6ef318a7b1cd277d1",
+        "V4_BOLD_Microstate_Reliability/scripts/audit_v3.py": "82ea89a5c9efd8b4ebbdabab16395205e9ee5eebe7f79540720bf91e1f83bc1d",
+        "V4_BOLD_Microstate_Reliability/scripts/sim_v4.py": "b6241cfd2f90f807d9f916cdb3856d2f25c2f008c8bd9d20d7040f0f9901f706",
+        "V4_BOLD_Microstate_Reliability/scripts/sim_v4_generator.py": "3bdd32f85063ffa65458a9ccb86460f76de4a0d6aa371c81621bad443a1bb8be",
+        "V4_BOLD_Microstate_Reliability/scripts/sim_v4_report.py": "697db37c434b1b44f133fd2283fd43a6b446679da1330b07b5def17a5c994b5a",
+        "V4_BOLD_Microstate_Reliability/scripts/v4_bootstrap.py": "93248146679dddb4b77f6df3eaf18a504fae66c59afbc95409acc2aacaca33c2",
+        "V4_BOLD_Microstate_Reliability/scripts/v4_figures.py": "7363f01ee789c40ddb0099247c093c5ae31461d327744bd020171371d61e03d7",
+        "V4_BOLD_Microstate_Reliability/scripts/v4_fit.py": "f72b50200bf38d42fefad403a3a14ac7d1d2f344d324c4bb8b26666872c17c91",
+        "V4_BOLD_Microstate_Reliability/scripts/v4_inference.py": "57c884886625fe1365a89741dad45688b60248e7e05c0c9ec0f280b6a1fc6528",
+        "V4_BOLD_Microstate_Reliability/scripts/v4_models.py": "1c949fa18c5a4fd30ffd7c862f2d0cabb2823639805e21bc552a5809d38bd3fe",
+        "V4_BOLD_Microstate_Reliability/scripts/v4_report.py": "aed65edb99ec24051678abb9c6aaee636f6f31c69a3355df3f5f05e535ed6e6d",
+        "V4_BOLD_Microstate_Reliability/scripts/v4_topography.py": "729048bd5bbce19bc2e1e5a22cec893d81740ff47471806c0874ee4b93519311",
+        "V4_BOLD_Microstate_Reliability/scripts/verify_v4.py": "f73395a9dff0447cabc9c6bbc70c2b0da7dd3fef0476effd5b675e45d3ea87db",
+        "experiments/bold_microstates_v1/CODEX_TASK.md": "83a6bcf7e7a5473859ae3525955c4a69b22c9a02a89238b10e2c85791f4658de",
+        "experiments/bold_microstates_v1/PROTOCOL.md": "65ded4266c45447f9854c8b3630a5734c76da06d89ddf638813d8307c81cd334",
+        "experiments/bold_microstates_v1/VALIDATION.md": "dcbbcfd3fce48bb73276e21c0832ee607869f70e7ca2473cd2274001cffbff3d",
+        "experiments/bold_microstates_v1/adapt_syn9.py": "a2d19ec848b28b07dd5b7a0f8b820e1e15fc1d64049f3f0120d75ef3d5e6a76c",
+        "experiments/bold_microstates_v1/check_cells_quality.py": "85e9590e626ba19d9162946cbf26fdb0b3477ced5af6cf7bde870e4edadf6ae3",
+        "experiments/bold_microstates_v1/clinical_archive_rerun.py": "6dcdd208bffde10b804d337cfc036ddc8b39e41834eac772e65da18d287a3672",
+        "experiments/bold_microstates_v1/compare_legacy_105.py": "9ecc481d802e5ba9077aca2e7c410c5b0095b0cd4c3c1d7889c13c6ef22f83d9",
+        "experiments/bold_microstates_v1/core.py": "78a3ba48fccae10c56c539c2c7f44b2cf0b827cc28949fe5a43e6ce485b28e19",
+        "experiments/bold_microstates_v1/eeg_peak_analysis.py": "e8c111891de3f116052d555fb935e8a365fd4429cffbaa74421e3e570573d3de",
+        "experiments/bold_microstates_v1/eeg_replacement_105.py": "9780fe80dc444584455f4813fe0d0acf45bf5c43c02aeab9796e7aad16294e29",
+        "experiments/bold_microstates_v1/export_li_clinical.py": "3455e6988bd66cc28a19b020ace718a3c48e0090927750617b0a4a4bcb0dc2a6",
+        "experiments/bold_microstates_v1/fd_sensitivity.py": "c4bab8c88e3a68fd3a95cc777b07442dc664cfc8a9e1f20a9350781c9aee55e3",
+        "experiments/bold_microstates_v1/hc_stn_microstates.py": "9707c5b81ce13b5c0ef7d155762e00d7fbf3a4540116f22fb7527abfa97b7dd6",
+        "experiments/bold_microstates_v1/legacy_clinical25.py": "7ef1e845bb2ea2580331b338b4ee6fc649d67c73d1271297a3b2e7f7325a6361",
+        "experiments/bold_microstates_v1/li_clinical_backfit.py": "c71fbba3fe9c6643c6ffce16c6e928e536223f1fdc18a449b182525ff879ba6c",
+        "experiments/bold_microstates_v1/li_clinical_stats.py": "c42b9fb807fc596066d3a52f1f81b85a30e6d31f2d8d196b3f3b222b77b8b840",
+        "experiments/bold_microstates_v1/matched24_analysis.py": "4704ad62bef1896e1362eeaa07dd4c616c48cf09ff77658018caa1f02f8175d3",
+        "experiments/bold_microstates_v1/matched24_bridge.py": "283d3dae04a831c7d905fabfc59e23c087b5e78b5d27848d3027a1eb9ba62f5a",
+        "experiments/bold_microstates_v1/matched24_cells.py": "5ee4984b831011f60c929e9c7ce8f5b7456dda19c1ba401b50b431d0660e72f3",
+        "experiments/bold_microstates_v1/matched24_data.py": "a05c4e7e64a6fdf8488526e7d0a2ee1ae211e8f1e718ccf9441ae970ed64469c",
+        "experiments/bold_microstates_v1/matched24_legacy_features.m": "2203c1d714a080ea745406ff29b8439677a4882c4933d7615174f02ca8d8e3ff",
+        "experiments/bold_microstates_v1/matched24_phase.m": "fa50352393a6f9b5ed9a3fca0e80143286995368793dd924f8c7f8f3cd862725",
+        "experiments/bold_microstates_v1/matched24_report.py": "74d34fc815d185eb4b127a3ca642982be734422f4f0cb823f18cf53b5f237ca4",
+        "experiments/bold_microstates_v1/matched24_switch_rate.py": "140ff7bb8019c82b369fd8a8f9ae0098b0d45b06dd22a6dc89e3872bee5afba3",
+        "experiments/bold_microstates_v1/peak_midpoints.py": "ff6bb0c4a69bc0e441679b4a2f1e4c7ff25744d0e53dd43b6869f1eb1b4c0a6f",
+        "experiments/bold_microstates_v1/peak_states.py": "ee66bfe9cdb46953120546796e8bc2160968d2ca1fb5ab19cb0799dde3dda394",
+        "experiments/bold_microstates_v1/plot_clinical_archive.py": "61d859cb6dd28c9ca6bfb9bc231bfc1f6b56c10cfd96f7922ad08f6ef0d47e95",
+        "experiments/bold_microstates_v1/plot_eeg_replacement.py": "c57562c62d2a01ce438cfadb5e0ef35c2cb955484bc1454fdfa056952d13e6e7",
+        "experiments/bold_microstates_v1/plot_fd_sensitivity.py": "0d42591868e171c4b0ef9fa54c1d3102e05286061092d8e09ace2077edf42b26",
+        "experiments/bold_microstates_v1/plot_legacy_105.py": "92c57386fd794a871287a99ca80615586da95e6798a45ab5cbc71f9a84545b60",
+        "experiments/bold_microstates_v1/plot_li_clinical.py": "86f8b98f442f3d000871fba9cab0dee161f91e894d1f294a5764bd4921831893",
+        "experiments/bold_microstates_v1/plot_peak_analysis.py": "d898c651709e2065e295802670ddbdb5c1ae9811ee5b11574985b7812fa06a75",
+        "experiments/bold_microstates_v1/plot_same_band.py": "efb31cc20431485bc317fdd5f9731bb5df0a47a2f4a3feccb178d907535506f6",
+        "experiments/bold_microstates_v1/plot_scored_cohort.py": "9a240cd2c449825164afd290b58bad46144795ca69b2bc61e16c8db11e3bf785",
+        "experiments/bold_microstates_v1/report_hc_stn.py": "072d4e35ea0307afed2076c091c6a556fd6e8a80d00953d7bf35dba2273c2fcc",
+        "experiments/bold_microstates_v1/report_legacy_clinical25.py": "82d9b69b50a90e1e1e9707889c058f2f4131378e16a575c175e22e2999aa9960",
+        "experiments/bold_microstates_v1/report_slow5_phase.py": "27115073395f1922296bd3c664182c27e0d6d1f84aeeff1181571bccca4bc1ac",
+        "experiments/bold_microstates_v1/requirements.txt": "4d0219b3ad450be0a4216755de8c8f6e3003d294d57c32b13de089b1e0897474",
+        "experiments/bold_microstates_v1/run.py": "7cc18ac2c5dcef2ed76101edb784b802f70936309cf5562baafbf8770009ed38",
+        "experiments/bold_microstates_v1/same_band_analysis.py": "98f187a814f80eabd29b7ae7269d5f5080b20ce8f5a507417c266a2bee12841f",
+        "experiments/bold_microstates_v1/same_band_stats.py": "398bbb77b727eb88a08cfef5aab01b0763d08654f69d9d11496764cfbd6cfecc",
+        "experiments/bold_microstates_v1/same_band_weida.m": "734c44f5209f93ff12564d92142f62f5ddd9aa40071e974559a26512793f2565",
+        "experiments/bold_microstates_v1/scored_cohort_fit.py": "ffd718bcc1856257cd69dd0f6be6f1d5e45dd9a01e68ecaf412b482e4f1c4b73",
+        "experiments/bold_microstates_v1/scored_cohort_stats.py": "9cf5cb74203fcb82db00be2709e0074c97ea29cbde00778629cfcc448bab1478",
+        "experiments/bold_microstates_v1/slow5_phase_clinical.py": "59dd577ec651438f548c7f0f3e5a1aef1f00c2cdd6af645201a292a2a717d8c8",
+        "experiments/bold_microstates_v1/stats.py": "464867796997ca25c1e62f0e05132cc57e2cde5a879fcc40f1cec2712a5f5467",
+        "experiments/bold_microstates_v1/summarize_v100.py": "705e957132f43d47cea4d680bf17f0943062c2cd9146b4212c90b591015c9038",
+        "experiments/bold_microstates_v1/tests/test_clinical_archive.py": "dc510c4a91720d0fa582fd1dde7304d3690a3f6e2666df5e018d04d2beedd2d8",
+        "experiments/bold_microstates_v1/tests/test_core.py": "20827a192f10004ede28f4fcb6abab78b9037995e239a14c3b1b946db47c14c0",
+        "experiments/bold_microstates_v1/tests/test_eeg_replacement_105.py": "578b013e6935b530a28497249c0ac374d0d9e5232ac6a70401afae1a9dd2a9c8",
+        "experiments/bold_microstates_v1/tests/test_fd_sensitivity.py": "dc50b74ae474e8f2c278b3884af2be6348bec4fbbf25bf601d243173fd99293a",
+        "experiments/bold_microstates_v1/tests/test_li_clinical.py": "9f5b52dd8f1c15773977cec6a48d3b0dbf8c33af03b6fa10df3761a3883fabce",
+        "experiments/bold_microstates_v1/tests/test_matched24.py": "b541c008bdf4978549da2a98cf399447a6d5f0322bdd8db2fa17ccacbb89d3d5",
+        "experiments/bold_microstates_v1/tests/test_matched24_cells.py": "b8247132a071c78e71b5538f72ab383f8092c6bbdb76dba4467a0c3b4fd3ee1e",
+        "experiments/bold_microstates_v1/tests/test_peak_states.py": "be86636b51b67e7e8efdbc94788c8a6355e79e93ac18c4feaf891d0a0622fbb0",
+        "experiments/bold_microstates_v1/tests/test_pipeline.py": "189d3efbd5a314285d4d7f8cdc945c30c47d9058d257c974ab45217ddf944f2d",
+        "experiments/bold_microstates_v1/tests/test_same_band.py": "a10ee5377f97ffe01ba0058052c0538e9afb8ec30beecfe7a0275fd5d57bdb5c",
+        "experiments/bold_microstates_v1/tests/test_slow5_phase.py": "0befc170295b699cc08d3b3a09a5ef198650e0fe0f2158920fb776818c0948b1",
+        "experiments/bold_microstates_v1/tests/test_stats.py": "6bbc5017b289a14708909b47c14c2a10da72517d274aa1e1a7ccfda3e9b200b3",
+        "experiments/bold_microstates_v1/v100_python.sh": "5902f977edb79ab35ca4ce0a7e81a810caccc4ab69938a0c7d2db9d582bd5cf3",
+        "experiments/bold_microstates_v1/verify_matched24.py": "306c6d298b331ee140b4c8ff65a25f50ad06f199ee651ed79f84136c00540ff9",
+        "experiments/bold_microstates_v1/verify_peak_analysis.py": "49e57ff3becd75a16174c031d9623c92f4a79ee80324fb5f55d1e9499c3ba81e",
+        "experiments/bold_microstates_v1/verify_same_band.py": "9fd2e4ec92af76dfbf6064100ab14445de3aa474eedcabeceee08dff12f9cdce",
+        "experiments/bold_microstates_v1/verify_scored_cohort.py": "dc3a4ea48f300be6fc32e6b2815f1cbdef3c060492d8d662df09cd4f97ec70e7"
+      }
+    }
+  },
+  "frozen_configuration_snapshots": {
+    "A3_Rounds_1_to_5_and_V4_to_V7_public": {
+      "BOLD_Microstate_Behavior_ON_OFF/configs/protocol.json": {
+        "source_commit": "f54f4205048a61149385958bd05c47e1911353ff",
+        "contrast": "ON-OFF",
+        "imaging": {
+          "method": "A3",
+          "atlas": "AAL78",
+          "k": 4,
+          "tr_s": 2.1,
+          "band_hz": [
+            0.01,
+            0.08
+          ],
+          "band_profile": "F1",
+          "normalization": "N0",
+          "template": "G1",
+          "decoder": "S1",
+          "lambda": 0.04,
+          "folds": 5,
+          "window": "frozen common valid window",
+          "duration_unit": "s",
+          "fd_quality": {
+            "threshold_mm": 0.5,
+            "strictly_greater": true,
+            "exclude_before_tr": 1,
+            "exclude_after_tr": 2,
+            "decoder": "V10 separate contiguous blocks with original normalization"
+          }
+        },
+        "comparison": {
+          "main": "date-unrestricted with established patient and DBS condition linkage",
+          "date_sensitivity": "existing project date-verified subset",
+          "quality_sensitivity": "main paired cohort with fixed FD quality duration",
+          "expected_main": 25,
+          "expected_date_verified": 22,
+          "expected_clinical_reference": 27
+        },
+        "items": {
+          "total": [
+            "H:P",
+            "S:Z",
+            "AC:AD",
+            "AF:AS"
+          ],
+          "rigidity": [
+            "J:N"
+          ],
+          "bradykinesia": [
+            "O:P",
+            "S:Z",
+            "AI"
+          ],
+          "tremor": [
+            "AJ:AS"
+          ],
+          "gait_balance": [
+            "AD",
+            "AF",
+            "AG"
+          ],
+          "excluded_predictions": [
+            "Q:R",
+            "AA:AB",
+            "AE"
+          ]
+        },
+        "behaviors": [
+          "total",
+          "rigidity",
+          "bradykinesia",
+          "tremor",
+          "gait_balance"
+        ],
+        "states": [
+          "M1",
+          "M2",
+          "M3",
+          "M4"
+        ],
+        "signs": {
+          "clinical_improvement": "OFF minus ON",
+          "duration_change": "ON minus OFF",
+          "clinical_rate": "(OFF minus ON) / OFF if OFF > 0, otherwise NA"
+        },
+        "statistics": {
+          "alpha": 0.05,
+          "normality_alpha": 0.05,
+          "alternative": "two-sided",
+          "wilcoxon_round_digits": 12,
+          "wilcoxon_method": "approx with zero differences removed",
+          "minimum_n": 3,
+          "bootstraps": 9999,
+          "seed": 20261127,
+          "bh_slots": {
+            "clinical": 5,
+            "duration": 4,
+            "association": 20
+          },
+          "missing_slot_p": 1
+        },
+        "reference_doi": "10.1016/j.jneumeth.2024.110115"
+      },
+      "BOLD_Microstate_Behavior_ON_OFF/round2/configs/protocol.json": {
+        "reference_commit": "fd5fcc5b0dae27f0c38ce69b92ccb142dd818e05",
+        "branch": "analysis/behavior-onoff",
+        "clinical": {
+          "n_pairs": 25,
+          "unit": "score points",
+          "improvement": "OFF minus ON",
+          "response_levels": [
+            "improved",
+            "unchanged",
+            "worse"
+          ],
+          "response_threshold": "exact integer score change",
+          "individual_fraction": "(OFF - ON) / OFF; OFF=0 yields NA only for the fraction",
+          "domains": [
+            "total",
+            "rigidity",
+            "bradykinesia",
+            "tremor",
+            "gait_balance"
+          ],
+          "composition": [
+            "rigidity",
+            "bradykinesia",
+            "tremor",
+            "gait_balance",
+            "other_four"
+          ],
+          "composition_fraction": "mean component improvement / mean total improvement"
+        },
+        "duration": {
+          "A3": {
+            "atlas": "AAL78",
+            "k": 4,
+            "tr_s": 2.1,
+            "band_hz": [
+              0.01,
+              0.08
+            ],
+            "configuration": "N0/G1/S1",
+            "lambda": 0.04,
+            "folds": 5,
+            "window": "original common window",
+            "unit": "s"
+          },
+          "n_pairs": 25,
+          "states": [
+            "M2",
+            "M4"
+          ],
+          "change": "ON minus OFF",
+          "zero_tolerance_s": 1e-12
+        },
+        "m4_reference": {
+          "n_hc": 15,
+          "center": "arithmetic mean",
+          "distances": "absolute difference from common HC M4 center",
+          "change": "distance_OFF minus distance_ON",
+          "zero_tolerance_s": 1e-12,
+          "estimand": "arithmetic mean of paired distance change",
+          "draws": 9999,
+          "seed": 20261127,
+          "ci_percentiles": [
+            2.5,
+            97.5
+          ],
+          "resampling": "Independent resampling of 15 HC and 25 complete patient pairs, with one re-estimated shared center per draw"
+        },
+        "inference": "No new P-value tests. Compare the M4 distance estimate and percentile interval; cite old BH5/BH4 unchanged."
+      },
+      "BOLD_Microstate_Behavior_ON_OFF/round3/configs/protocol.json": {
+        "reference_commit": "eb4a9ab9222ce883787a9183c925ec4e0fe00682",
+        "reference_tree": "eb926317e1589e80ff1e83a80ab370ac1ba5b7ef",
+        "branch": "analysis/behavior-onoff",
+        "cohort": {
+          "n_pairs": 25,
+          "condition_unit": "one patient with exact original ON and OFF scans",
+          "include_hc": false
+        },
+        "imaging": {
+          "method": "A3",
+          "atlas": "AAL78",
+          "k": 4,
+          "tr_s": 2.1,
+          "band_hz": [
+            0.01,
+            0.08
+          ],
+          "configuration": "N0/G1/S1",
+          "lambda": 0.04,
+          "folds": 5,
+          "window": "original common valid window",
+          "coverage_unit": "proportion 0..1",
+          "coverage_delta": "ON minus OFF",
+          "closure_tolerance": 1e-12,
+          "direction_tolerance": 1e-12
+        },
+        "states": [
+          "M1",
+          "M2",
+          "M3",
+          "M4"
+        ],
+        "clinical_endpoints": [
+          "total",
+          "rigidity",
+          "bradykinesia",
+          "tremor",
+          "gait_balance"
+        ],
+        "clinical_definitions": {
+          "total": "原表运动总分，33 项人工条目重算",
+          "rigidity": "强直五项合计",
+          "bradykinesia": "运动徐缓十一项合计",
+          "tremor": "震颤十项合计",
+          "gait_balance": "三项步态与平衡探索性合计"
+        },
+        "scores": {
+          "absolute_improvement": "OFF minus ON",
+          "improvement_rate": "(OFF minus ON) / OFF",
+          "off_zero": "NA rate; keep score and absolute change"
+        },
+        "statistics": {
+          "test": "Spearman",
+          "alternative": "two-sided",
+          "minimum_n": 3,
+          "correction": "BH-FDR",
+          "bh_family_size": 20,
+          "alpha": 0.05,
+          "unestimable_placeholder": 1,
+          "main": "rate",
+          "secondary": "absolute_on_identical_main_cases",
+          "seed": null
+        },
+        "private_scope": "private/round3; full linked patient data and scatter only local"
+      },
+      "BOLD_Microstate_Behavior_ON_OFF/round4/audit/configs/protocol.json": {
+        "audit_id": "round4_clinical_scan_timing",
+        "source_commit": "d96dc60cb7384fec576b321440160eb3ebfeebde",
+        "cohort": {
+          "STN_pairs": 25,
+          "HC_scans": 15
+        },
+        "frozen_imaging": {
+          "atlas": "AAL78",
+          "K": 4,
+          "TR_seconds": 2.1,
+          "passband_hz": [
+            0.01,
+            0.08
+          ],
+          "pipeline": "N0/G1/S1",
+          "lambda": 0.04
+        },
+        "visit_statuses": [
+          "Confirmed same visit",
+          "Confirmed same day",
+          "Near-time assessment",
+          "Different visit",
+          "Date unavailable",
+          "Identity uncertain"
+        ],
+        "score_date_source_precedence": "An explicit acquisition-date annotation overrides a generic assessment-date heading; preserve the original cell and mark the assessment date unavailable",
+        "time_difference": "score_time minus acquisition_time, hours only for comparable recorded times; calendar days for date-only evidence",
+        "near_time_threshold_hours": null,
+        "group_A_rule": "both visits directly documented",
+        "group_B_rule": "both identities, DBS conditions and score sources verified, but at least one visit unconfirmed",
+        "group_C_rule": "identity, condition or score source unverified for at least one assessment",
+        "same_visit_association": {
+          "protocol": "round3 primary Coverage change vs relative improvement",
+          "minimum_valid_pairs": 3,
+          "states": 4,
+          "scores": 5,
+          "test": "two-sided Spearman",
+          "correction": "BH20",
+          "alpha": 0.05
+        },
+        "random_seed": null
+      },
+      "BOLD_Microstate_Behavior_ON_OFF/round4/transition/configs/protocol.json": {
+        "source_commit": "5fd010dbf108e88c6e4cd3060b51eaf09b612a71",
+        "branch": "analysis/behavior-onoff",
+        "cohort": {
+          "HC": 15,
+          "OFF": 25,
+          "ON": 25,
+          "pairs": 25
+        },
+        "imaging": {
+          "atlas": "AAL78",
+          "K": 4,
+          "TR_seconds": 2.1,
+          "band_hz": [
+            0.01,
+            0.08
+          ],
+          "pipeline": "N0/G1/S1",
+          "lambda": 0.04,
+          "folds": 5,
+          "window": "V6 original common-valid window"
+        },
+        "states": [
+          "M1",
+          "M2",
+          "M3",
+          "M4"
+        ],
+        "contrasts": [
+          "OFF-HC",
+          "ON-OFF",
+          "ON-HC"
+        ],
+        "clinical_endpoints": [
+          "total",
+          "rigidity",
+          "bradykinesia",
+          "tremor",
+          "gait_balance"
+        ],
+        "alpha": 0.05,
+        "normality_alpha": 0.05,
+        "bootstrap_draws": 9999,
+        "seed": 20261125,
+        "minimum_n": 3,
+        "rank_decimals": 12,
+        "families": {
+          "WEiDA": 36,
+          "ExitConditional": 36,
+          "Clinical_WEiDA": 80
+        },
+        "clinical_direction": "score_OFF_minus_score_ON",
+        "transition_direction": "probability_first_group_minus_second_group",
+        "hc_conventional_motor_score": 0,
+        "scope": "Participant-resampled raw V4 tests; descriptive diagonals; exploratory historical clinical association"
+      },
+      "BOLD_Microstate_Behavior_ON_OFF/round5/configs/protocol.json": {
+        "source_commit": "cbfc6c6c2d4f4b1e9b751919135fdddefeae9560",
+        "branch": "analysis/behavior-onoff",
+        "seed": 20261127,
+        "permutations": 10000,
+        "bootstrap_draws": 9999,
+        "alpha": 0.05,
+        "cohort": {
+          "HC": 15,
+          "OFF": 25,
+          "ON": 25,
+          "pairs": 25
+        },
+        "imaging": {
+          "method": "A3",
+          "atlas": "AAL78",
+          "K": 4,
+          "TR_seconds": 2.1,
+          "band_hz": [
+            0.01,
+            0.08
+          ],
+          "pipeline": "N0/G1/S1",
+          "lambda": 0.04,
+          "folds": 5,
+          "window": "V6 original common-valid window"
+        },
+        "states": [
+          "M1",
+          "M2",
+          "M3",
+          "M4"
+        ],
+        "ridge": 0.1,
+        "ridge_sensitivity": [
+          0.0,
+          0.05,
+          0.1,
+          0.2
+        ],
+        "covariance_relative_cutoff": 1e-12,
+        "jeffreys_count": 0.5,
+        "ilr_basis": "positive successive Helmert contrasts in M1,M2,M3,M4 order",
+        "families": {
+          "P0_primary": 1,
+          "P2_ILR": 5,
+          "P3_motion": 8,
+          "P4_historical_spearman": 80,
+          "P4_joint": 1,
+          "P4_baseline": 7
+        },
+        "hc_conventional_motor_score": 0,
+        "quality_window": {
+          "strict_fd_above_mm": 0.5,
+          "exclude_previous_TR": 1,
+          "exclude_next_TR": 2
+        },
+        "clinically_confirmed_same_visit_pairs": 0
+      },
+      "BOLD_Microstate_M1_Robustness/configs/protocol.json": {
+        "report_base": "0a8dbedf64761daab773ab52d315c670f529be64",
+        "v9_results_source": "4f85b39fae6f67637a0599ea3fb03189050fe73a",
+        "archive_restore": "3f5d179a048729726672302766a9c332b6628ac0",
+        "imaging": {
+          "method": "A3",
+          "atlas": "AAL78",
+          "k": 4,
+          "folds": 5,
+          "tr_s": 2.1,
+          "original_clock_frames": 210,
+          "band": "F1",
+          "normalization": "N0",
+          "learner": "G1",
+          "decoder": "S1",
+          "lambda": 0.04
+        },
+        "cohort": {
+          "HC": 15,
+          "OFF": 25,
+          "ON": 25
+        },
+        "fd": {
+          "column": "framewise_displacement",
+          "definition": "fMRIPrep 21.0.2 Power FD",
+          "units": "mm",
+          "strictly_greater_than": 0.5,
+          "preceding_frames": 1,
+          "following_frames": 2,
+          "normalization_for_decoder": "original native F1/N0 valid-frame mean GFP squared, before common-window masking or FD censoring"
+        },
+        "comparison": "ON minus OFF",
+        "formal_quality_mode": "fd_censor_s1",
+        "descriptive_quality_mode": "fd_censor_frozen_labels",
+        "endpoints": {
+          "K_C": "coverage contribution",
+          "K_R": "relative amplitude contribution"
+        },
+        "family": {
+          "formal_quality_holm": 2,
+          "v7_v9_v10_holm": 10,
+          "prior_model": "Unadjusted"
+        },
+        "seed": 7261126,
+        "permutations": 10000,
+        "bootstrap": 2000,
+        "alpha": 0.05,
+        "identity_tolerance": 1e-12,
+        "retrain_draws": 2000
+      },
+      "BOLD_Microstate_Mechanistic_Decomposition/configs/protocol.json": {
+        "report_base": "0ad06338469b272ca591f65fe66588dc2d50dacf",
+        "frozen_v6": "17d3d1261b223da37280238e615c3176adaef684",
+        "motor_severity_reference": "b16855fc0afa27ad7e85b0543abb4a60292d9479",
+        "baseline": {
+          "method": "A3",
+          "atlas": "AAL78",
+          "k": 4,
+          "tr": 2.1,
+          "band_hz": [
+            0.01,
+            0.08
+          ],
+          "band": "F1",
+          "normalization": "N0",
+          "learner": "G1",
+          "decoder": "S1",
+          "lambda": 0.04
+        },
+        "cohort": {
+          "hc": 15,
+          "pd_pairs": 25,
+          "scans": 65,
+          "acquired_frames": 210
+        },
+        "difference": "ON minus OFF",
+        "seed": 7261126,
+        "permutations": 10000,
+        "bootstrap": 2000,
+        "alpha": 0.05,
+        "identity_tolerance": 1e-12,
+        "composition_pseudocount": 0.5,
+        "wald_shrinkage": 0.1,
+        "primary": [
+          {
+            "id": "M1_W",
+            "outcome": "m1_shapley_w_pp",
+            "unit": "GEV percentage points"
+          },
+          {
+            "id": "M1_F",
+            "outcome": "m1_shapley_f_pp",
+            "unit": "GEV percentage points"
+          },
+          {
+            "id": "M4_COVERAGE",
+            "outcome": "m4_log_coverage",
+            "unit": "natural log ratio"
+          },
+          {
+            "id": "M4_OCCURRENCE",
+            "outcome": "m4_negative_log_occurrence",
+            "unit": "natural log ratio"
+          },
+          {
+            "id": "M4_EXIT_RATE",
+            "outcome": "m4_exit_rate_min",
+            "unit": "exits per minute"
+          },
+          {
+            "id": "M4_EXIT_DESTINATION",
+            "outcome": [
+              "m4_ilr_1",
+              "m4_ilr_2"
+            ],
+            "unit": "Helmert ILR displacement norm",
+            "reuses_previous_H6": true
+          }
+        ],
+        "primary_model": "Unadjusted paired sign flip",
+        "motion_sensitivity_covariates": [
+          "fd",
+          "mean_std_dvars"
+        ],
+        "correction": "Holm over all six endpoints independently within each model; a missing P is padded as one during correction and is NA in the table",
+        "share_min_abs_gev_pp": 0.1,
+        "share_min_abs_log_duration": 0.01,
+        "report_share_only_if_group_total_bootstrap_interval_excludes_zero": true,
+        "windows": [
+          {
+            "window": "Full",
+            "start": 0,
+            "stop": 210
+          },
+          {
+            "window": "First half",
+            "start": 0,
+            "stop": 105
+          },
+          {
+            "window": "Last half",
+            "start": 105,
+            "stop": 210
+          },
+          {
+            "window": "Middle half",
+            "start": 52,
+            "stop": 157
+          }
+        ],
+        "window_min_valid_seconds": 200.0,
+        "window_min_m1_frames": 10,
+        "window_min_complete_m4_episodes": 3,
+        "window_min_estimation_pairs": 3,
+        "acf_max_lag_frames": 48,
+        "acf_efold": 0.36787944117144233,
+        "network_annotation": "Descriptive atlas voxel overlap with official Yeo-7 tight template; retain uncovered and subcortical categories when applicable; compare every frozen fold and report match quality"
+      },
+      "V4_Microstate_Statistical_Significance/configs/protocol.json": {
+        "cohort": "105 V3 freeze, 15 HC and 25 ON/OFF patient pairs",
+        "k": 4,
+        "tr_seconds": 2.1,
+        "atlas": "AAL78",
+        "main_method": "A3",
+        "learner": "G1",
+        "segmentation": "S1",
+        "common_window": true,
+        "lambda": 0.04,
+        "reference_fold": 0,
+        "min_spatial_r": 0.6,
+        "min_bidirectional_margin": 0.05,
+        "fallback_rule": "Read the archived prospective calibration gate. If none passes, favor the lower worst S5 Wilson upper limit, then higher blinded disjoint-training label ARI. Use the archived method, with the original penalty and windows. Do not use real group P values.",
+        "contrasts": [
+          "OFF-HC",
+          "ON-HC",
+          "ON-OFF"
+        ],
+        "alpha": 0.05,
+        "normality_alpha": 0.05,
+        "seed": 20261125,
+        "permutations": 10000,
+        "fixed_feature_ci_draws": 10000,
+        "full_refit_draws": 2000,
+        "full_refit_seed_base": 10910000,
+        "full_refit_reference": "V4 Reliability A3 point-estimate fold 0 G1 template; original within-fold participant strata and paired multiplicities",
+        "transition": "Probability conditional on source state at an adjacent valid TR, including self transitions. Only 12 directed off-diagonal entries enter hypothesis tests.",
+        "coverage_gate": "Two participant-level multivariate ILR permutation tests, Holm across OFF-HC and ON-HC. A corrected whole-composition result is required for corresponding HC contrast Coverage localization.",
+        "exploratory_family": "GEV, Spatial Dispersion, switching rate, label-invariant ILR sensitivity, and all same-direction conjunctions; also report a full joint correction across all scalar contrast rows. Pool eligible exploratory tests across statistics for an additional model-union correction.",
+        "scope": "Exploratory reanalysis of an already inspected cohort. The archived high-noise gate was not met. No WEiDA features are read or generated."
+      },
+      "V4_Microstate_Statistical_Significance/workflow/source/V4_BOLD_Microstate_Reliability/configs/inference.json": {
+        "model": "V3 OLS with scan mean FD, subject-cluster CR1, t(G-1)",
+        "main_window": "common",
+        "primary_endpoints": [
+          "coverage_ilr",
+          "global_gev",
+          "mean_margin"
+        ],
+        "primary_contrasts": [
+          "C1",
+          "C2"
+        ],
+        "paired_secondary_contrast": "C3",
+        "companion_endpoints": [
+          "low_margin_fraction",
+          "switching_rate"
+        ],
+        "state_metrics": [
+          "coverage",
+          "duration",
+          "occurrence",
+          "gev"
+        ],
+        "state_correspondence": {
+          "min_abs_r": 0.6,
+          "min_bidirectional_margin": 0.05
+        },
+        "composition": {
+          "pseudocount_frames": 0.5,
+          "wild_bootstrap_draws": 9999,
+          "wild_bootstrap_seed": 752261
+        },
+        "inference_windows": {
+          "common": [
+            "A0",
+            "A1",
+            "A2",
+            "A3"
+          ],
+          "native": [
+            "A0",
+            "A1",
+            "A2",
+            "A3"
+          ],
+          "fd_censor": [
+            "A0",
+            "A1",
+            "A2",
+            "A3"
+          ],
+          "weight_uniform": [
+            "A2",
+            "A3"
+          ]
+        },
+        "bootstrap": {
+          "pilot_repetitions": 200,
+          "formal_repetitions": 2000,
+          "pilot_seed_base": 10833000,
+          "formal_seed_base": 10910000,
+          "if_no_calibrated_method": [
+            "A0",
+            "A3"
+          ]
+        },
+        "planning": {
+          "d": [
+            0.35,
+            0.4
+          ],
+          "coverage_mahalanobis_d": [
+            0.35,
+            0.4
+          ],
+          "power": [
+            0.8,
+            0.9
+          ],
+          "alpha_family": 0.05,
+          "tests": 6,
+          "attrition": 0.15
+        }
+      },
+      "V4_Microstate_Statistical_Significance/workflow/source/V4_BOLD_Microstate_Reliability/configs/protocol.json": {
+        "cohort": {
+          "name": "105",
+          "counts": {
+            "HC": 15,
+            "ON": 25,
+            "OFF": 25
+          },
+          "participants": 40,
+          "atlas": "AAL78",
+          "TR": 2.1,
+          "band": "F1",
+          "normalization": "N0",
+          "k": 4,
+          "polarity": "insensitive"
+        },
+        "reference": {
+          "archived_report": "5dc5534983bfd61981c17e9318fe1c9f7ee260a7",
+          "v3_source": "cbfa951bc4d6d966a8b09f5c3bf0e2f980a23bec",
+          "local_v3_run": "fced337f621e5b7bc521a0b989f7d84adad3eaf0"
+        },
+        "algorithms": {
+          "A0": [
+            "G0",
+            "S0"
+          ],
+          "A1": [
+            "G1",
+            "S0"
+          ],
+          "A2": [
+            "G0",
+            "S1"
+          ],
+          "A3": [
+            "G1",
+            "S1"
+          ]
+        },
+        "fivefold_seed": 20261125,
+        "participant_weight": {
+          "HC": 1,
+          "ON": 0.5,
+          "OFF": 0.5
+        },
+        "g0": "V3 AAHC per-scan maps and the exact optimized four-map group objective; original local GFP magnitude affects AAHC, each resulting axis is a unit vector",
+        "g1": {
+          "objective": "sum of weighted squared spatial projections, maximand",
+          "peak_weights": "within-scan uniform, sum to scan weight",
+          "seed": 961407,
+          "n_init": 50,
+          "max_iter": 240,
+          "axis_tolerance": 2e-05,
+          "relative_objective_tolerance": 1e-06
+        },
+        "s1": {
+          "loss": "sum(w[t]*(1-r[t,z[t]]**2))+penalty*switches",
+          "weights": "per-scan GFP^2 / mean GFP^2 over all originally valid TR; uniform sensitivity",
+          "penalties": [
+            0,
+            0.02,
+            0.04,
+            0.08,
+            0.16,
+            0.32,
+            0.64,
+            1.28
+          ],
+          "stress_penalty": 8,
+          "lambda_scope": "one shared value frozen from independent development simulations; no retuning on real cohorts or in bootstrap"
+        },
+        "time_windows": {
+          "main": "intersection of historical S0 windows for G0 and G1 in each scan; retain observed boundary pieces for both rules",
+          "native": "original cropped S0 and all valid TR for S1",
+          "fd_censor": "main less FD>0.50 mm and 1 preceding and 2 following frames, heldout-only mask used for both rules; templates unchanged",
+          "edge": "remove first/last observed runs for each retained block; descriptive"
+        },
+        "identification": {
+          "min_abs_cosine": 0.6,
+          "min_row_and_column_gap": 0.05,
+          "within_v4": "all pairwise matches and cycles for each state; fold 0 naming only",
+          "legacy_v3": "all heldout folds must have reliable and same V3 R or historical naming; do not equate IDs"
+        },
+        "quality_validation": {
+          "disjoint": "two whole training folds per bank within each outer split, common outer heldout scans; all three unordered training partitions",
+          "preferred_rule": "see simulation_protocol.json; rank passing methods on disjoint label ARI then matched-map mean absolute r, with recovery loss reported",
+          "bootstrap_fallback": [
+            "A0",
+            "A3"
+          ]
+        },
+        "statistics": {
+          "model": "OLS condition + average FD, person clustered CR1 with finite-sample covariance factors and G-1 df",
+          "composition": "ILR, half-TR pseudocount; restricted participant wild bootstrap, 9999 draws; no template retraining under null",
+          "contrasts": [
+            "C1_ON_minus_HC",
+            "C2_OFF_minus_HC",
+            "C3_ON_minus_OFF"
+          ],
+          "core": [
+            "coverage_ilr",
+            "global_gev",
+            "mean_margin"
+          ],
+          "extra": [
+            "low_margin_fraction",
+            "switching_rate"
+          ],
+          "adjustment": "Holm 6 core slots per method, complete BH and Holm secondary families and across-method Holm",
+          "duration_no_episodes": "NA"
+        },
+        "bootstrap": {
+          "pilot": 200,
+          "formal": 2000,
+          "same_indices": true,
+          "unit": "stratified within original fold by HC/PD participants, patient visits together",
+          "no_unconditional_partial_ci": true
+        }
+      },
+      "V4_Microstate_Statistical_Significance/workflow/source/V4_BOLD_Microstate_Reliability/configs/simulation_protocol.json": {
+        "seed_calibration": 420000,
+        "calibration_cohorts": 4,
+        "seed_development": 421000,
+        "seed_technical": 425000,
+        "seed_formal": 430000,
+        "seed_statistical_test": 118017,
+        "scenario_seed_stride": 500,
+        "development_cohorts_per_setting": 6,
+        "technical_cohorts_per_setting": 2,
+        "formal_cohorts_per_setting": 200,
+        "conditions": [
+          {
+            "name": "S0",
+            "legacy_scenario": 0,
+            "noise_level": "baseline"
+          },
+          {
+            "name": "S1",
+            "legacy_scenario": 1,
+            "noise_level": "baseline"
+          },
+          {
+            "name": "S2",
+            "legacy_scenario": 2,
+            "noise_level": "baseline"
+          },
+          {
+            "name": "S3",
+            "legacy_scenario": 3,
+            "noise_level": "baseline"
+          },
+          {
+            "name": "S5_moderate",
+            "legacy_scenario": 5,
+            "noise_level": "moderate"
+          },
+          {
+            "name": "S5_high",
+            "legacy_scenario": 5,
+            "noise_level": "high"
+          }
+        ],
+        "empirical_noise_quantiles": {
+          "baseline": 0.5,
+          "moderate": 0.75,
+          "high": 0.9
+        },
+        "fd_quantiles": [
+          0.0,
+          0.05,
+          0.1,
+          0.25,
+          0.5,
+          0.75,
+          0.9,
+          0.95,
+          1.0
+        ],
+        "penalty_candidates": [
+          0.0,
+          0.02,
+          0.04,
+          0.08,
+          0.16,
+          0.32,
+          0.64,
+          1.28
+        ],
+        "penalty_stress": 8.0,
+        "lambda_minimum_relative_gev": 0.95,
+        "lambda_maximum_short_recall_loss": 0.05,
+        "lambda_minimum_average_coverage": 0.015,
+        "lambda_noise_bias_weight": 0.25,
+        "min_abs_r": 0.6,
+        "min_bidirectional_margin": 0.05,
+        "wild_coverage_draws": 399,
+        "alpha": 0.05,
+        "max_s0_wilson_upper": 0.1,
+        "max_s5_wilson_upper": 0.15,
+        "min_core_estimability": 0.9,
+        "minimum_state_coverage": 0.015,
+        "maximum_cohort_rate_small_clusters": 0.05,
+        "lambda_selection": "Candidates fit the two learners separately on each training fold and decode the same held-out scans. Require mean common-window GEV in each learner at least .95 of lambda=0, S0 short-episode recall at least lambda=0 minus .05, and mean per-cohort minimum state coverage at least .015. Among eligible candidates maximize mean latent ARI over learners and conditions minus .25 times the mean absolute adjusted C1/C2 switch-rate error in the two S5 scenarios divided by the latent switch rate. Prefer the lower penalty on exact score ties; stress penalty is diagnosed only.",
+        "method_selection": "Prospectively gate each method on its whole six-test core Holm family. All core members must be estimable in at least 90% of cohorts per setting, and any setting allowing too many small clusters fails. The upper two-sided Wilson 95% bound for the proportion with any rejection must not exceed .10 under S0 and .15 under either S5 condition. Among passers rank by blinded real disjoint-training label ARI, then mean matched-map absolute r, then synthetic clean-process latent ARI for S0 through S3. Report temporal effect recovery separately. No eligible method yields null; A0/A3 may still serve as predefined descriptive interval references.",
+        "simulation_interpretation": "Under S5 the latent process is identically distributed across groups. Rejection in GEV or margin measures sensitivity to noise-driven measurement differences rather than a type I error for equal measured feature means. Coverage and time effects use the planted latent sequence, and the common-window estimate has a matched-window latent comparator."
+      },
+      "V4_WEiDA_Statistical_Framework_Microstate/configs/protocol.json": {
+        "date": "2026-11-25",
+        "K": 4,
+        "TR_seconds": 2.1,
+        "alpha": 0.05,
+        "normality_alpha": 0.05,
+        "seed": 20261125,
+        "permutations": 9999,
+        "bootstrap_draws": 9999,
+        "min_abs_spatial_r": 0.6,
+        "min_bidirectional_margin": 0.05,
+        "v3_method": "E04",
+        "v3_fit": "crossfit",
+        "v3_state_archive": "E04_R",
+        "weida_release": "R2025b",
+        "weida_seed": 0,
+        "contrasts": [
+          "OFF-HC",
+          "ON-HC",
+          "ON-OFF"
+        ]
+      },
+      "V5_Microstate_Nonsignificant_Endpoint_Optimization/configs/protocol.json": {
+        "v4_commit": "2d66fb12b5883aa3a81f30c5cf9bd749d6ffaaad",
+        "v4_tag": "v4-microstate-frozen-2026-11-25",
+        "branch": "experiment/v5-targeted-nonsignificant-endpoints",
+        "cohort": {
+          "hc": 15,
+          "paired_pd": 25,
+          "scans": 65,
+          "atlas": "AAL78",
+          "tr": 2.1
+        },
+        "baseline": {
+          "method": "A3",
+          "k": 4,
+          "band": "F1",
+          "normalization": "N0",
+          "learner": "G1",
+          "decoder": "S1",
+          "lambda": 0.04
+        },
+        "seed": 70261125,
+        "permutations": 10000,
+        "bootstrap": 2000,
+        "alpha": 0.05,
+        "normality_alpha": 0.05,
+        "transition_ridge": 0.1,
+        "jeffreys": 0.5,
+        "contrasts": [
+          "OFF-HC",
+          "ON-HC",
+          "ON-OFF"
+        ],
+        "primary": {
+          "coverage_energy": [
+            "OFF-HC",
+            "ON-HC"
+          ],
+          "transition_wald": [
+            "OFF-HC",
+            "ON-HC",
+            "ON-OFF"
+          ],
+          "restoration": [
+            "ON-OFF"
+          ]
+        },
+        "restoration_alternative": "greater",
+        "count_phi_nb2": 1.5,
+        "simulation": {
+          "calibration_seed": 75261125,
+          "formal_seed": 76261125,
+          "stride": 3001,
+          "draws_per_setting": 200,
+          "settings": [
+            "S0",
+            "S1",
+            "S2",
+            "S3",
+            "S5_moderate",
+            "S5_high"
+          ],
+          "candidates": [
+            0,
+            0.01,
+            0.02,
+            0.04,
+            0.08,
+            0.12
+          ],
+          "wild_draws": 399,
+          "s0_max_wilson": 0.1,
+          "s5_max_wilson": 0.15,
+          "min_core_estimability": 0.9,
+          "small_state_minimum": 0.015,
+          "max_small_state_rate": 0.05,
+          "min_gev_retention": 0.95,
+          "max_short_recall_loss": 0.05
+        }
+      },
+      "V6_DBS_ON_OFF_Microstate_Dynamics/configs/protocol.json": {
+        "v4_commit": "2d66fb12b5883aa3a81f30c5cf9bd749d6ffaaad",
+        "v5_commit": "a803285ee8da7859fdcfba9e4003412c65f84430",
+        "v4_tag": "v4-microstate-frozen-2026-11-25",
+        "branch": "experiment/v6-dbs-on-off-microstate",
+        "cohort": {
+          "hc": 15,
+          "pd_pairs": 25,
+          "scans": 65,
+          "acquired_frames": 210
+        },
+        "baseline": {
+          "method": "A3",
+          "atlas": "AAL78",
+          "k": 4,
+          "tr": 2.1,
+          "band_hz": [
+            0.01,
+            0.08
+          ],
+          "band": "F1",
+          "normalization": "N0",
+          "learner": "G1",
+          "decoder": "S1",
+          "lambda": 0.04
+        },
+        "seed": 7261126,
+        "restoration_seed": 70261125,
+        "permutations": 10000,
+        "bootstrap": 2000,
+        "alpha": 0.05,
+        "normality_alpha": 0.05,
+        "tie_tolerance": 1e-12,
+        "wald_ridge": 0.1,
+        "trim_fraction": 0.2,
+        "heterogeneity_subsamples": 500,
+        "planning": {
+          "effect_targets": [
+            0.35,
+            0.4
+          ],
+          "power_targets": [
+            0.8,
+            0.9
+          ],
+          "primary_tests": 2,
+          "pair_attrition": 0.15
+        },
+        "clinical": {
+          "minimum_confirmed_pairs": 3
+        },
+        "primary": [
+          "gev_1",
+          "duration_4"
+        ],
+        "secondary": [
+          "occurrence_1",
+          "switching_rate",
+          "coverage_1",
+          "coverage_2",
+          "coverage_3",
+          "coverage_4"
+        ]
+      }
+    },
+    "OFF_HC_Duration_BH4_and_FD": {
+      "BOLD_Microstate_Behavior_OFF_HC/configs/protocol.json": {
+        "source_commit": "d129eca64e926d3c825eb8bb06a22cb8e8364e44",
+        "freeze": {
+          "method": "A3",
+          "atlas": "AAL78",
+          "states": 4,
+          "folds": 5,
+          "tr_seconds": 2.1,
+          "band_hz": [
+            0.01,
+            0.08
+          ],
+          "preparation": "N0/G1/S1",
+          "lambda": 0.04
+        },
+        "cohort": {
+          "HC": 15,
+          "OFF": 25,
+          "verified_subset": 22
+        },
+        "outcome_columns": {
+          "motor_total": [
+            "H:P",
+            "S:Z",
+            "AC:AD",
+            "AF:AS"
+          ],
+          "rigidity": [
+            "J:N"
+          ],
+          "bradykinesia": [
+            "O:P",
+            "S:Z",
+            "AI"
+          ],
+          "tremor": [
+            "AJ:AS"
+          ],
+          "gait_balance": [
+            "AD",
+            "AF",
+            "AG"
+          ]
+        },
+        "ai_prediction_columns_excluded": [
+          "Q:R",
+          "AA:AB",
+          "AE"
+        ],
+        "quality_variant": {
+          "window": "fd_censor_s1",
+          "strictly_above_fd_mm": 0.5,
+          "tr_before": 1,
+          "tr_after": 2,
+          "decoder": "V10 fixed A3 blockwise re-decode"
+        },
+        "imaging_windows": [
+          "original_common",
+          "fd_censor_s1"
+        ],
+        "clinical_variants": {
+          "main_date_unrestricted": {
+            "window": "original_common",
+            "require_verified_date": false
+          },
+          "date_verified": {
+            "window": "original_common",
+            "require_verified_date": true
+          },
+          "fixed_fd_censor": {
+            "window": "fd_censor_s1",
+            "require_verified_date": false
+          }
+        },
+        "clinical_verified_flag": "verified_identity_condition_visit",
+        "normality_alpha": 0.05,
+        "alpha": 0.05,
+        "group_family": 4,
+        "clinical_family": 20,
+        "bootstrap_draws": 9999,
+        "seed": 7261127,
+        "minimum_observations_for_test": 3,
+        "group_test": "Two-sided Welch if both Shapiro-Wilk p >= 0.05, otherwise two-sided asymptotic Mann-Whitney U with continuity and tie correction after 12-decimal rounding",
+        "clinical_test": "Unadjusted two-sided Spearman with SciPy asymptotic p; one paired duration/score value per OFF participant"
+      }
+    },
+    "V4_runtime_source": {
+      "V4_BOLD_Microstate_Reliability/configs/inference.json": {
+        "model": "V3 OLS with scan mean FD, subject-cluster CR1, t(G-1)",
+        "main_window": "common",
+        "primary_endpoints": [
+          "coverage_ilr",
+          "global_gev",
+          "mean_margin"
+        ],
+        "primary_contrasts": [
+          "C1",
+          "C2"
+        ],
+        "paired_secondary_contrast": "C3",
+        "companion_endpoints": [
+          "low_margin_fraction",
+          "switching_rate"
+        ],
+        "state_metrics": [
+          "coverage",
+          "duration",
+          "occurrence",
+          "gev"
+        ],
+        "state_correspondence": {
+          "min_abs_r": 0.6,
+          "min_bidirectional_margin": 0.05
+        },
+        "composition": {
+          "pseudocount_frames": 0.5,
+          "wild_bootstrap_draws": 9999,
+          "wild_bootstrap_seed": 752261
+        },
+        "inference_windows": {
+          "common": [
+            "A0",
+            "A1",
+            "A2",
+            "A3"
+          ],
+          "native": [
+            "A0",
+            "A1",
+            "A2",
+            "A3"
+          ],
+          "fd_censor": [
+            "A0",
+            "A1",
+            "A2",
+            "A3"
+          ],
+          "weight_uniform": [
+            "A2",
+            "A3"
+          ]
+        },
+        "bootstrap": {
+          "pilot_repetitions": 200,
+          "formal_repetitions": 2000,
+          "pilot_seed_base": 10833000,
+          "formal_seed_base": 10910000,
+          "if_no_calibrated_method": [
+            "A0",
+            "A3"
+          ]
+        },
+        "planning": {
+          "d": [
+            0.35,
+            0.4
+          ],
+          "coverage_mahalanobis_d": [
+            0.35,
+            0.4
+          ],
+          "power": [
+            0.8,
+            0.9
+          ],
+          "alpha_family": 0.05,
+          "tests": 6,
+          "attrition": 0.15
+        }
+      },
+      "V4_BOLD_Microstate_Reliability/configs/protocol.json": {
+        "cohort": {
+          "name": "105",
+          "counts": {
+            "HC": 15,
+            "ON": 25,
+            "OFF": 25
+          },
+          "participants": 40,
+          "atlas": "AAL78",
+          "TR": 2.1,
+          "band": "F1",
+          "normalization": "N0",
+          "k": 4,
+          "polarity": "insensitive"
+        },
+        "reference": {
+          "archived_report": "5dc5534983bfd61981c17e9318fe1c9f7ee260a7",
+          "v3_source": "cbfa951bc4d6d966a8b09f5c3bf0e2f980a23bec",
+          "local_v3_run": "fced337f621e5b7bc521a0b989f7d84adad3eaf0"
+        },
+        "algorithms": {
+          "A0": [
+            "G0",
+            "S0"
+          ],
+          "A1": [
+            "G1",
+            "S0"
+          ],
+          "A2": [
+            "G0",
+            "S1"
+          ],
+          "A3": [
+            "G1",
+            "S1"
+          ]
+        },
+        "fivefold_seed": 20261125,
+        "participant_weight": {
+          "HC": 1,
+          "ON": 0.5,
+          "OFF": 0.5
+        },
+        "g0": "V3 AAHC per-scan maps and the exact optimized four-map group objective; original local GFP magnitude affects AAHC, each resulting axis is a unit vector",
+        "g1": {
+          "objective": "sum of weighted squared spatial projections, maximand",
+          "peak_weights": "within-scan uniform, sum to scan weight",
+          "seed": 961407,
+          "n_init": 50,
+          "max_iter": 240,
+          "axis_tolerance": 2e-05,
+          "relative_objective_tolerance": 1e-06
+        },
+        "s1": {
+          "loss": "sum(w[t]*(1-r[t,z[t]]**2))+penalty*switches",
+          "weights": "per-scan GFP^2 / mean GFP^2 over all originally valid TR; uniform sensitivity",
+          "penalties": [
+            0,
+            0.02,
+            0.04,
+            0.08,
+            0.16,
+            0.32,
+            0.64,
+            1.28
+          ],
+          "stress_penalty": 8,
+          "lambda_scope": "one shared value frozen from independent development simulations; no retuning on real cohorts or in bootstrap"
+        },
+        "time_windows": {
+          "main": "intersection of historical S0 windows for G0 and G1 in each scan; retain observed boundary pieces for both rules",
+          "native": "original cropped S0 and all valid TR for S1",
+          "fd_censor": "main less FD>0.50 mm and 1 preceding and 2 following frames, heldout-only mask used for both rules; templates unchanged",
+          "edge": "remove first/last observed runs for each retained block; descriptive"
+        },
+        "identification": {
+          "min_abs_cosine": 0.6,
+          "min_row_and_column_gap": 0.05,
+          "within_v4": "all pairwise matches and cycles for each state; fold 0 naming only",
+          "legacy_v3": "all heldout folds must have reliable and same V3 R or historical naming; do not equate IDs"
+        },
+        "quality_validation": {
+          "disjoint": "two whole training folds per bank within each outer split, common outer heldout scans; all three unordered training partitions",
+          "preferred_rule": "see simulation_protocol.json; rank passing methods on disjoint label ARI then matched-map mean absolute r, with recovery loss reported",
+          "bootstrap_fallback": [
+            "A0",
+            "A3"
+          ]
+        },
+        "statistics": {
+          "model": "OLS condition + average FD, person clustered CR1 with finite-sample covariance factors and G-1 df",
+          "composition": "ILR, half-TR pseudocount; restricted participant wild bootstrap, 9999 draws; no template retraining under null",
+          "contrasts": [
+            "C1_ON_minus_HC",
+            "C2_OFF_minus_HC",
+            "C3_ON_minus_OFF"
+          ],
+          "core": [
+            "coverage_ilr",
+            "global_gev",
+            "mean_margin"
+          ],
+          "extra": [
+            "low_margin_fraction",
+            "switching_rate"
+          ],
+          "adjustment": "Holm 6 core slots per method, complete BH and Holm secondary families and across-method Holm",
+          "duration_no_episodes": "NA"
+        },
+        "bootstrap": {
+          "pilot": 200,
+          "formal": 2000,
+          "same_indices": true,
+          "unit": "stratified within original fold by HC/PD participants, patient visits together",
+          "no_unconditional_partial_ci": true
+        }
+      },
+      "V4_BOLD_Microstate_Reliability/configs/simulation_protocol.json": {
+        "seed_calibration": 420000,
+        "calibration_cohorts": 4,
+        "seed_development": 421000,
+        "seed_technical": 425000,
+        "seed_formal": 430000,
+        "seed_statistical_test": 118017,
+        "scenario_seed_stride": 500,
+        "development_cohorts_per_setting": 6,
+        "technical_cohorts_per_setting": 2,
+        "formal_cohorts_per_setting": 200,
+        "conditions": [
+          {
+            "name": "S0",
+            "legacy_scenario": 0,
+            "noise_level": "baseline"
+          },
+          {
+            "name": "S1",
+            "legacy_scenario": 1,
+            "noise_level": "baseline"
+          },
+          {
+            "name": "S2",
+            "legacy_scenario": 2,
+            "noise_level": "baseline"
+          },
+          {
+            "name": "S3",
+            "legacy_scenario": 3,
+            "noise_level": "baseline"
+          },
+          {
+            "name": "S5_moderate",
+            "legacy_scenario": 5,
+            "noise_level": "moderate"
+          },
+          {
+            "name": "S5_high",
+            "legacy_scenario": 5,
+            "noise_level": "high"
+          }
+        ],
+        "empirical_noise_quantiles": {
+          "baseline": 0.5,
+          "moderate": 0.75,
+          "high": 0.9
+        },
+        "fd_quantiles": [
+          0.0,
+          0.05,
+          0.1,
+          0.25,
+          0.5,
+          0.75,
+          0.9,
+          0.95,
+          1.0
+        ],
+        "penalty_candidates": [
+          0.0,
+          0.02,
+          0.04,
+          0.08,
+          0.16,
+          0.32,
+          0.64,
+          1.28
+        ],
+        "penalty_stress": 8.0,
+        "lambda_minimum_relative_gev": 0.95,
+        "lambda_maximum_short_recall_loss": 0.05,
+        "lambda_minimum_average_coverage": 0.015,
+        "lambda_noise_bias_weight": 0.25,
+        "min_abs_r": 0.6,
+        "min_bidirectional_margin": 0.05,
+        "wild_coverage_draws": 399,
+        "alpha": 0.05,
+        "max_s0_wilson_upper": 0.1,
+        "max_s5_wilson_upper": 0.15,
+        "min_core_estimability": 0.9,
+        "minimum_state_coverage": 0.015,
+        "maximum_cohort_rate_small_clusters": 0.05,
+        "lambda_selection": "Candidates fit the two learners separately on each training fold and decode the same held-out scans. Require mean common-window GEV in each learner at least .95 of lambda=0, S0 short-episode recall at least lambda=0 minus .05, and mean per-cohort minimum state coverage at least .015. Among eligible candidates maximize mean latent ARI over learners and conditions minus .25 times the mean absolute adjusted C1/C2 switch-rate error in the two S5 scenarios divided by the latent switch rate. Prefer the lower penalty on exact score ties; stress penalty is diagnosed only.",
+        "method_selection": "Prospectively gate each method on its whole six-test core Holm family. All core members must be estimable in at least 90% of cohorts per setting, and any setting allowing too many small clusters fails. The upper two-sided Wilson 95% bound for the proportion with any rejection must not exceed .10 under S0 and .15 under either S5 condition. Among passers rank by blinded real disjoint-training label ARI, then mean matched-map absolute r, then synthetic clean-process latent ARI for S0 through S3. Report temporal effect recovery separately. No eligible method yields null; A0/A3 may still serve as predefined descriptive interval references.",
+        "simulation_interpretation": "Under S5 the latent process is identically distributed across groups. Rejection in GEV or margin measures sensitivity to noise-driven measurement differences rather than a type I error for equal measured feature means. Coverage and time effects use the planted latent sequence, and the common-window estimate has a matched-window latent comparator."
+      }
+    }
+  },
+  "historical_private_input_receipts": {
+    "Round1": {
+      "input_files_in_receipt": 206,
+      "original_receipt_collection_sha256": "175f91872c321b151d497fd3151192f4aa131534628c9c995c6fc7f660849761",
+      "original_receipt_file_sha256": "161b171d9c71a67ece1bf6899f3d74407e448b1edbe3fe6456b4c7c2b62311c2",
+      "authenticated_against_published_collection": true,
+      "historical_file_availability": {
+        "byte_sha256_match": 205,
+        "different_byte_sha256": 1
+      }
+    },
+    "Round2": {
+      "input_files_in_receipt": 23,
+      "original_receipt_collection_sha256": "7f4386b035ca86574056ca4e4e36d8c3dd2d0f9069d34d05e95c685478788369",
+      "original_receipt_file_sha256": "71f97bbe185226839dc3f60f97a1b2fd21277b0e268cddb3abcd869bf0eaa850",
+      "authenticated_against_published_collection": true,
+      "historical_file_availability": {
+        "byte_sha256_match": 23
+      }
+    },
+    "Round3": {
+      "input_files_in_receipt": 12,
+      "original_receipt_collection_sha256": "87b5b824e17cce797ec1fc9a8ce5ebd7387bea53f7933ed26d792e56d95fffff",
+      "original_receipt_file_sha256": "3c1360c8d69d45b6ffebf65ea6c8b1c0e262945d7ec082afaa6ccd9b709959dd",
+      "authenticated_against_published_collection": true,
+      "historical_file_availability": {
+        "byte_sha256_match": 12
+      }
+    },
+    "Round4": {
+      "input_files_in_receipt": 146,
+      "original_receipt_collection_sha256": "3f234bffc57c533d7ae7e2db83003b281902fd6da9cad76956ca9e69351f9f56",
+      "original_receipt_file_sha256": "ce67efea926b6d589fe7a4f9e7befaf9af9f3e40ef7d6d2da0274e5e9f823aeb",
+      "authenticated_against_published_collection": true,
+      "historical_file_availability": {
+        "byte_sha256_match": 146
+      }
+    },
+    "Round5": {
+      "input_files_in_receipt": 173,
+      "original_receipt_collection_sha256": "a5ee50e034d8a6201e04b9b5e798ff1e2ea2504f12a37af7fbc029a273237e26",
+      "original_receipt_file_sha256": "94ff30e3a66bd8c1a06d197ee30d4fb03e41ab01a05bdb016b47d0e4f43749d3",
+      "authenticated_against_published_collection": true,
+      "historical_file_availability": {
+        "byte_sha256_match": 173
+      }
+    },
+    "Round4_timing": {
+      "input_files_in_receipt": 26,
+      "original_receipt_collection_sha256": "4bb024c6e28e4e4db1d479c2f0758adc49698141f21c8950ca21234ec54ed628",
+      "original_receipt_file_sha256": "4e547ca80ec08287b59b67abce4fe8315c660b8c57f3175df7d0a9a8fceaf698",
+      "authenticated_against_published_collection": false,
+      "historical_file_availability": {
+        "byte_sha256_match": 26
+      }
+    },
+    "OFF_HC_duration": {
+      "input_files_in_receipt": 4,
+      "original_receipt_collection_sha256": "e5f05b2cd2902264244b22c3008a952bfc9043912b01010c67811f0591de8b29",
+      "original_receipt_file_sha256": "4957dedae9a114b0735c56a35bf82ae390780cbaa7c12e11695ee6f78a4a3a95",
+      "authenticated_against_published_collection": false,
+      "historical_file_availability": {
+        "byte_sha256_match": 4
+      }
+    },
+    "V10_quality": {
+      "input_files_in_receipt": 195,
+      "original_receipt_collection_sha256": "b295fd3238943ac6fe56df7ad9cfc13ed9ec160b98ac04e6b05181b5d396599f",
+      "original_receipt_file_sha256": "05b822a66492546948db16d53b75e00ce2b45c8040021af2968386927b8fd151",
+      "authenticated_against_published_collection": false,
+      "historical_file_availability": {
+        "byte_sha256_match": 194,
+        "different_byte_sha256": 1
+      }
+    }
+  },
+  "historical_private_results": {
+    "file_count": 18,
+    "collection_sha256": "3de5e8089d4fef83d0074459a28f6bd8df93e7df367868ee69e005e04a5316c2"
+  },
+  "local_preflight": {
+    "required_workspace_files": 154,
+    "local_roi_inputs": 65,
+    "local_a3_windows": 65,
+    "frozen_pd_pair_keys_present": 25
+  },
+  "runtime_versions": {
+    "python": "3.12.7",
+    "matplotlib": "3.9.2",
+    "numba": "0.60.0",
+    "numpy": "1.26.4",
+    "openpyxl": "3.1.5",
+    "pandas": "2.2.2",
+    "pillow": "10.4.0",
+    "pytest": "7.4.4",
+    "scikit-learn": "1.5.1",
+    "scipy": "1.13.1",
+    "statsmodels": "0.14.2",
+    "threadpoolctl": "3.5.0"
+  }
+}
