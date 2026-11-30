@@ -49,13 +49,21 @@ g_t=\sqrt{\frac{1}{78}\sum_{r=1}^{78}\left(y_{t,r}-\bar y_t\right)^2}
 
 #### 第三步　用训练组的峰值帧学习四张模板
 
-按受试者分五折，同一患者的 ON 和 OFF 放在同一折，每轮只用另外四折的峰值帧拟合四张模板，保留总体得分最高的一套。
+**加权改进 K-means** 从四张训练峰值图起步，按空间相关的平方把每张峰值图分给最像的模板，再用每一类的第一主方向更新模板，重复这两步直到分组稳定。
 
 ```math
-Q=\frac{\sum_{m=1}^{M}a_m\max_{1\le k\le4}c_{m,k}^{2}}{\sum_{m=1}^{M}a_m}
+\begin{aligned}
+z_m &= \underset{1\le k\le 4}{\arg\max}\; c_{m,k}^{2} \\[2pt]
+S_k &= \sum_{m\,\colon\,z_m=k} a_m\,\mathbf u_m\mathbf u_m^{\top} \\[2pt]
+\mathbf M_k &\leftarrow \operatorname{eigvec}_{\max}(S_k)
+\end{aligned}
 ```
 
-**符号**　$`m`$ 是训练峰的序号，$`M`$ 是训练峰总数，$`k`$ 是模板编号。$`c_{m,k}`$ 是峰值图与模板的空间相关系数，每帧取四个相关平方中的最大值。$`a_m`$ 是该峰的训练权重，$`Q`$ 是所有峰加权平均后的匹配得分。
+**符号与读法**
+
+- **分组。** $`\mathbf u_m`$ 是第 $`m`$ 张峰值图，由 78 个脑区的信号去空间均值并归一化得到。$`c_{m,k}`$ 是它与第 $`k`$ 张模板的空间相关，$`z_m`$ 记录相关平方最大的模板编号。
+- **合并同类峰值图。** $`a_m`$ 是该峰的训练权重，上标 $`\top`$ 表示转置。把类内每张图与自身的外积按权重相加，得到 78 × 78 矩阵 $`S_k`$。两张图若只差一个整体负号，外积就相同，合并时仍会加强同一个方向。
+- **更新模板。** $`\operatorname{eigvec}_{\max}`$ 取 $`S_k`$ 最大特征值对应的单位特征向量，也就是最能代表这一类峰值图的空间方向。这个向量的 78 个数就是新模板 $`\mathbf M_k`$ 的脑区权重。
 
 #### 第四步　给留出扫描的有效帧标上状态
 
@@ -112,7 +120,7 @@ t\in\mathcal T_{\mathrm{peak}} &\iff g_t>\max(g_{t-1},g_{t+1})
 
 **符号**　$`\mathbf y_t`$ 是一帧的 78 区标准化信号，$`\mathbf 1`$ 是 78 个 1 构成的向量，$`\lVert\cdot\rVert_2`$ 是欧氏长度，$`\mathbf u_t`$ 是缩放到单位长度后的图。$`\mathcal T_{\mathrm{peak}}`$ 是训练峰值帧集合，判断峰值的三帧必须相邻且均有效。
 
-**训练和跨折匹配。** G1 的每名训练受试者总权重为 1，患者 ON 和 OFF 各占 0.5，各次扫描再把自身权重均分给峰值帧。峰值图与模板之间、模板与模板之间，都按同一 78 个脑区的 Pearson 空间相关比较。
+**训练和跨折匹配。** 按受试者分五折，同一患者的 ON 和 OFF 共用由另外四折训练的模板。每名训练受试者总权重为 1，患者 ON 和 OFF 各占 0.5，各次扫描再把自身权重均分给峰值帧。每折尝试 50 组起始模板，在收敛结果中保留峰值图与所属模板的相关平方加权平均最高的一套。峰值图与模板之间、模板与模板之间，都按同一 78 个脑区的 Pearson 空间相关比较。 [模板更新与择优代码](../../../V4_Microstate_Statistical_Significance/workflow/source/V4_BOLD_Microstate_Reliability/scripts/v4_models.py#L111-L190) · [训练参数](../../../V4_Microstate_Statistical_Significance/workflow/source/V4_BOLD_Microstate_Reliability/configs/protocol.json#L40-L55)
 
 ```math
 \begin{aligned}
