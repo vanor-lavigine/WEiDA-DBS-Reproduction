@@ -54,8 +54,8 @@ g_t=\sqrt{\frac{1}{78}\sum_{r=1}^{78}\left(y_{t,r}-\bar y_t\right)^2}
 ```math
 \begin{aligned}
 z_m &= \underset{1\le k\le 4}{\arg\max}\; c_{m,k}^{2} \\[2pt]
-S_k &= \sum_{m\,\colon\,z_m=k} a_m\,\mathbf u_m\mathbf u_m^{\top} \\[2pt]
-\mathbf M_k &\leftarrow \operatorname{eigvec}_{\max}(S_k)
+S_k &= \sum_{m:\,z_m=k} a_m\,\mathbf u_m\mathbf u_m^{\top} \\[2pt]
+\mathbf M_k &\leftarrow \mathrm{eigvec}_{\max}(S_k)
 \end{aligned}
 ```
 
@@ -63,7 +63,7 @@ S_k &= \sum_{m\,\colon\,z_m=k} a_m\,\mathbf u_m\mathbf u_m^{\top} \\[2pt]
 
 - **分组。** $`\mathbf u_m`$ 是第 $`m`$ 张峰值图，由 78 个脑区的信号去空间均值并归一化得到。$`c_{m,k}`$ 是它与第 $`k`$ 张模板的空间相关，$`z_m`$ 记录相关平方最大的模板编号。
 - **合并同类峰值图。** $`a_m`$ 是该峰的训练权重，上标 $`\top`$ 表示转置。把类内每张图与自身的外积按权重相加，得到 78 × 78 矩阵 $`S_k`$。两张图若只差一个整体负号，外积就相同，合并时仍会加强同一个方向。
-- **更新模板。** $`\operatorname{eigvec}_{\max}`$ 取 $`S_k`$ 最大特征值对应的单位特征向量，也就是最能代表这一类峰值图的空间方向。这个向量的 78 个数就是新模板 $`\mathbf M_k`$ 的脑区权重。
+- **更新模板。** $`\mathrm{eigvec}_{\max}`$ 取 $`S_k`$ 最大特征值对应的单位特征向量，也就是最能代表这一类峰值图的空间方向。这个向量的 78 个数就是新模板 $`\mathbf M_k`$ 的脑区权重。
 
 #### 第四步　给留出扫描的有效帧标上状态
 
