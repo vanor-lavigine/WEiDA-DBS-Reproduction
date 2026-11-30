@@ -25,76 +25,54 @@ HC 指健康对照。本队列有 15 名 HC 提供影像参照，WEiDA 原论文
 
 ### 1.2 微状态怎么计算
 
-一帧是一个时刻的脑图，一张模板描述 78 个脑区反复出现的一种信号分布。M1 到 M4 是四种模板的编号，微状态序列记录每个有效时刻被分给哪一种模板。
-
-#### 第一步　提取 78 个脑区的信号
-
-每隔 2.1 秒取一帧已按 0.01–0.08 Hz 预处理的 BOLD 图像，按 AAL 图谱分别求 78 个脑区的体素平均信号。
+**1. 提取脑区信号**　每个时刻取各脑区的体素均值，一次扫描得到 78 列 BOLD 时序。
 
 ```math
-x_{t,r}=\frac{1}{|V_r|}\sum_{v\in V_r}b_{t,v}
+x_{ti}=\frac{1}{|V_i|}\sum_{v\in V_i} B_v(t),\qquad
+\mathbf X=(x_{ti})\in\mathbb R^{T\times78}.
 ```
 
-**符号**　$`t`$ 是帧号，$`r`$ 是脑区编号，$`V_r`$ 是该区的体素集合，$`|V_r|`$ 是体素数。$`b_{t,v}`$ 是帧 $`t`$ 中体素 $`v`$ 的信号，$`x_{t,r}`$ 是该区在这一帧的平均信号。将这些值按帧和脑区排列，就得到 $`T\times78`$ 的矩阵，$`T`$ 是原扫描帧数。
-
-#### 第二步　挑出脑区间差异突出的帧
-
-对每个脑区去趋势并按时间标准化，再选出脑区间差异严格高于前后相邻有效帧的时刻作为训练峰值。
+**2. 标准化空间图**　脑区时序去线性趋势得 $`y_{ti}`$，沿时间标准化后逐帧减去空间均值。
 
 ```math
-g_t=\sqrt{\frac{1}{78}\sum_{r=1}^{78}\left(y_{t,r}-\bar y_t\right)^2}
+z_{ti}=\frac{y_{ti}-\bar y_i}{s_i},\qquad
+u_{ti}=z_{ti}-\frac{1}{78}\sum_{j=1}^{78} z_{tj}.
 ```
 
-**符号**　$`y_{t,r}`$ 是脑区 $`r`$ 在帧 $`t`$ 的标准化信号，$`\bar y_t`$ 是这一帧 78 个脑区的均值。$`g_t`$ 是这一帧的空间总体标准差，即全局场功率（GFP）。
+**3. 选取训练峰**　取空间幅度 $`A_t`$ 高于前后有效帧的时刻，用其单位空间图 $`\mathbf q_t`$ 训练。
 
-#### 第三步　用训练组的峰值帧学习四张模板
+```math
+A_t=\frac{\|\mathbf u_t\|_2}{\sqrt{78}},\qquad
+\mathbf q_t=\frac{\mathbf u_t}{\|\mathbf u_t\|_2},\qquad
+A_t>\max(A_{t-1}, A_{t+1}).
+```
 
-**加权改进 K-means** 从四张训练峰值图起步，按空间相关的平方把每张峰值图分给最像的模板，再用每一类的第一主方向更新模板，重复这两步直到分组稳定。
+**4. 学习四张模板**　按人分五折（同人 ON/OFF 同折），在训练折用参与者等权的改进 K 均值将峰图聚为四类。
+
+```math
+\widehat{\mathbf M}=\arg\max_{\|\mathbf m_k\|_2=1}
+\sum_{p\in\mathcal P_{\mathrm{train}}} w_p
+\max_{1\le k\le4}(\mathbf q_p^{\mathsf T}\mathbf m_k)^2.
+```
+
+**5. 逐帧标注状态**　对留出扫描逐帧算空间相关绝对值，在每个连续块内选总代价最低的序列，每切换一次加 0.04。
 
 ```math
 \begin{aligned}
-z_m &= \underset{1\le k\le 4}{\arg\max}\; c_{m,k}^{2} \\[2pt]
-S_k &= \sum_{m:\,z_m=k} a_m\,\mathbf u_m\mathbf u_m^{\top} \\[2pt]
-\mathbf M_k &\leftarrow \mathrm{eigvec}_{\max}(S_k)
+r_{tk}&=\left|\mathbf q_t^{\mathsf T}\mathbf m_k\right|,\qquad
+c_t(k)=\frac{A_t^2}{\langle A^2\rangle_{\mathrm{valid}}}(1-r_{tk}^2),\\[0pt]
+\widehat{\boldsymbol\ell}_B&=\arg\min_{\boldsymbol\ell}
+\left[\sum_{t\in B}c_t(\ell_t)+0.04\sum_{t,\,t+1\in B}\mathbb I(\ell_t\ne\ell_{t+1})\right].
 \end{aligned}
 ```
 
-**符号与读法**
-
-- **分组。** $`\mathbf u_m`$ 是第 $`m`$ 张峰值图，由 78 个脑区的信号去空间均值并归一化得到。$`c_{m,k}`$ 是它与第 $`k`$ 张模板的空间相关，$`z_m`$ 记录相关平方最大的模板编号。
-- **合并同类峰值图。** $`a_m`$ 是该峰的训练权重，上标 $`\top`$ 表示转置。把类内每张图与自身的外积按权重相加，得到 78 × 78 矩阵 $`S_k`$。两张图若只差一个整体负号，外积就相同，合并时仍会加强同一个方向。
-- **更新模板。** $`\mathrm{eigvec}_{\max}`$ 取 $`S_k`$ 最大特征值对应的单位特征向量，也就是最能代表这一类峰值图的空间方向。这个向量的 78 个数就是新模板 $`\mathbf M_k`$ 的脑区权重。
-
-#### 第四步　给留出扫描的有效帧标上状态
-
-在留出扫描的共同有效窗内，逐段选择与四张模板匹配最好、同时计入每次切换代价的标签序列。
+**6. 汇总每次扫描**　在 $`N`$ 帧内按各态帧数 $`n_k`$、段数 $`b_k`$ 和拟合度，求占用率、平均停留时间与解释方差贡献（GEV）。
 
 ```math
-L_B(z)=\sum_{t\in B}w_t\left(1-c_{t,z_t}^{2}\right)+0.04\cdot S_B(z)
+C_k=\frac{n_k}{N},\qquad
+D_k=2.1\,\frac{n_k}{b_k}\ \mathrm{s},\qquad
+\mathrm{GEV}_k=\frac{\sum_{t:\,\hat\ell_t=k} A_t^2 r_{tk}^2}{\sum_{t\in\mathcal W}A_t^2}.
 ```
-
-**符号**　$`B`$ 是一个连续有效段，$`z`$ 是一条候选序列，$`z_t`$ 是帧 $`t`$ 的候选标签。$`c_{t,z_t}`$ 是该帧与候选模板的空间相关，$`w_t`$ 是由该帧 GFP 平方得到的权重。$`S_B(z)`$ 是段内切换次数，0.04 是每次切换的固定代价。动态规划选择总代价 $`L_B(z)`$ 最低的序列。
-
-#### 第五步　让五折使用相同的 M1–M4 编号
-
-将每折的四张模板与参考折（第 0 折）的四张模板一一配对，用总相似度最高的配法统一标签编号。
-
-```math
-A_f(\pi)=\sum_{k=1}^{4}\left|h^{(f)}_{k,\pi(k)}\right|
-```
-
-**符号**　$`f`$ 是折号，$`k`$ 是本折模板编号，$`\pi(k)`$ 是配对方案 $`\pi`$ 为它指定的参考编号。$`h^{(f)}_{k,\pi(k)}`$ 是这对模板的空间相关系数。竖线表示取绝对值，所以模板整体变号时，配对得分 $`A_f(\pi)`$ 相同。
-
-#### 第六步　用标签计算持续时间、占用率、出现率和转移概率
-
-把连续同号的有效帧算作一段，遇到缺帧或换号就分段，并只在同一有效块内统计紧邻两帧的状态去向。
-
-```math
-\left(D_k,C_k,O_k,P_{ij}\right)
-=\left(\frac{\tau F_k}{R_k},\frac{F_k}{F},\frac{R_k}{\tau F},\frac{N_{ij}}{N_i}\right)
-```
-
-**符号**　$`D_k`$ 是状态 $`k`$ 的平均段长（秒），$`C_k`$ 是占用比例，$`O_k`$ 是每个有效秒内的段数，$`P_{ij}`$ 是从状态 $`i`$ 到 $`j`$ 的概率。$`F_k`$、$`R_k`$ 分别是该状态的帧数和段数，$`F`$ 是共同窗中全部已标记帧数，$`\tau`$ 是一帧的时长（TR，2.1 秒）。$`N_{ij}`$ 是从 $`i`$ 到 $`j`$ 的有效相邻帧对数，$`N_i`$ 是从 $`i`$ 出发且有有效下一帧的总对数，含留在原状态的帧对。分母为零时，对应指标记为未定义。
 
 ### 1.3 计算口径与表格读法
 
@@ -106,43 +84,7 @@ q_{(i)}=\min\left(1,\min_{i\le j\le m}\frac{m}{j}p_{(j)}\right)
 
 **符号**　$`m`$ 是该家族的检验总数，$`p_{(j)}`$ 是按从小到大排列的第 $`j`$ 个原始 P 值。$`q_{(i)}`$ 是第 $`i`$ 项的 BH 校正值，报表时还原到原检验项目，$`q\lt 0.05`$ 表示该项通过本家族校正。
 
-**冻结 A3 的计算细节。** 每次扫描使用原有的 210 帧时间轴。五折训练、解码和统一编号依照既有结果，本次统计复用冻结标签。 [输入与滤波核查](https://github.com/vanor-lavigine/WEiDA-DBS-Reproduction/blob/2d66fb12b5883aa3a81f30c5cf9bd749d6ffaaad/V3_BOLD_Microstate_Method_Optimization/reports/input_and_filter_audit.md) · [冻结 A3 方法](https://github.com/vanor-lavigine/WEiDA-DBS-Reproduction/blob/2d66fb12b5883aa3a81f30c5cf9bd749d6ffaaad/V4_Microstate_Statistical_Significance/reports/Statistical_Methods.md) · [标签核验](https://github.com/vanor-lavigine/WEiDA-DBS-Reproduction/blob/58bb1ad27964150cfa5765018967f4604804222f/BOLD_Microstate_Behavior_ON_OFF/round4/transition/results/Transition_Run_Manifest.json)
-
-**从脑区信号到峰值图。** F1 在每个连续有效段内去除线性趋势和均值，N0 再按每个脑区在本次扫描有效帧上的样本标准差做时间标准化。下面三行依次给出帧内均值、用于比较形状的单位图以及 GFP 峰值条件。
-
-```math
-\begin{aligned}
-\bar y_t &= \frac{1}{78}\sum_{r=1}^{78} y_{t,r} \\[2pt]
-\mathbf u_t &= \frac{\mathbf y_t-\bar y_t\mathbf 1}{\lVert\mathbf y_t-\bar y_t\mathbf 1\rVert_2} \\[2pt]
-t\in\mathcal T_{\mathrm{peak}} &\iff g_t>\max(g_{t-1},g_{t+1})
-\end{aligned}
-```
-
-**符号**　$`\mathbf y_t`$ 是一帧的 78 区标准化信号，$`\mathbf 1`$ 是 78 个 1 构成的向量，$`\lVert\cdot\rVert_2`$ 是欧氏长度，$`\mathbf u_t`$ 是缩放到单位长度后的图。$`\mathcal T_{\mathrm{peak}}`$ 是训练峰值帧集合，判断峰值的三帧必须相邻且均有效。
-
-**训练和跨折匹配。** 按受试者分五折，同一患者的 ON 和 OFF 共用由另外四折训练的模板。每名训练受试者总权重为 1，患者 ON 和 OFF 各占 0.5，各次扫描再把自身权重均分给峰值帧。每折尝试 50 组起始模板，在收敛结果中保留峰值图与所属模板的相关平方加权平均最高的一套。峰值图与模板之间、模板与模板之间，都按同一 78 个脑区的 Pearson 空间相关比较。 [模板更新与择优代码](../../../V4_Microstate_Statistical_Significance/workflow/source/V4_BOLD_Microstate_Reliability/scripts/v4_models.py#L111-L190) · [训练参数](../../../V4_Microstate_Statistical_Significance/workflow/source/V4_BOLD_Microstate_Reliability/configs/protocol.json#L40-L55)
-
-```math
-\begin{aligned}
-c_{m,k} &= \mathrm{corr}(\mathbf u_m,\mathbf M_k^{(f)}) \\[2pt]
-h^{(f)}_{k,j} &= \mathrm{corr}(\mathbf M_k^{(f)},\mathbf M_j^{(0)}) \\[2pt]
-\pi_f &= \underset{\pi}{\arg\max}\ A_f(\pi)
-\end{aligned}
-```
-
-**符号**　$`\mathbf M_k^{(f)}`$ 是留出折为 $`f`$ 时、用其余四折训练得到的第 $`k`$ 张单位模板。$`\pi_f`$ 是四个编号全部一一排列中得分最高的冻结映射。统一后的标签用 $`s_t=\pi_f(z_t^*)`$ 表示，其中 $`z_t^*`$ 是最优序列在帧 $`t`$ 的本折编号。
-
-**逐帧解码。** S1 用下式计算第四步中的帧权重和切换次数，再在每个连续块中独立选择一条总代价最低的序列。
-
-```math
-\begin{aligned}
-w_t &= \frac{g_t^2}{\left(\sum_{u\in\mathcal V}g_u^2\right)/|\mathcal V|} \\[2pt]
-S_B(z) &= \sum_{(s,t)\in E_B}\mathbf 1(z_s\ne z_t) \\[2pt]
-z_B^* &= \underset{z}{\arg\min}\ L_B(z)
-\end{aligned}
-```
-
-**符号**　$`\mathcal V`$ 是本次扫描原本有效的帧集合，分母是这些帧的 GFP 平方均值。$`E_B`$ 是块 $`B`$ 内前后紧邻的有效帧对。$`\mathbf 1(z_s\ne z_t)`$ 在标签改变时取 1，否则取 0。$`z_B^*`$ 是该块的最优标签序列，每帧可取四个状态中的一个。
+**冻结 A3 的计算细节。** 每次扫描使用原有的 210 帧时间轴。五折训练、解码和统一编号依照既有结果，本次统计复用冻结标签。 [六步流程原文](https://github.com/vanor-lavigine/WEiDA-DBS-Reproduction/blob/9f28e37e7ea377ce4cb836bca52a6e5e566c1a9a/reports/BOLD_Microstate_Research_Progress_and_Methods.md#bold-微状态是怎样计算的) · [输入与滤波核查](https://github.com/vanor-lavigine/WEiDA-DBS-Reproduction/blob/2d66fb12b5883aa3a81f30c5cf9bd749d6ffaaad/V3_BOLD_Microstate_Method_Optimization/reports/input_and_filter_audit.md) · [冻结 A3 方法](https://github.com/vanor-lavigine/WEiDA-DBS-Reproduction/blob/2d66fb12b5883aa3a81f30c5cf9bd749d6ffaaad/V4_Microstate_Statistical_Significance/reports/Statistical_Methods.md) · [标签核验](https://github.com/vanor-lavigine/WEiDA-DBS-Reproduction/blob/58bb1ad27964150cfa5765018967f4604804222f/BOLD_Microstate_Behavior_ON_OFF/round4/transition/results/Transition_Run_Manifest.json)
 
 ---
 
