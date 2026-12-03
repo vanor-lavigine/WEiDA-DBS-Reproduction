@@ -1,0 +1,11 @@
+﻿window,pattern,count,proportion,n_pairs
+main,both_shorter,10,0.4,25
+main,only_m2_shorter,5,0.2,25
+main,only_m4_shorter,9,0.36,25
+main,both_longer,1,0.04,25
+main,zero_in_either,0,0.0,25
+fd_s1,both_shorter,13,0.52,25
+fd_s1,only_m2_shorter,4,0.16,25
+fd_s1,only_m4_shorter,8,0.32,25
+fd_s1,both_longer,0,0.0,25
+fd_s1,zero_in_either,0,0.0,25

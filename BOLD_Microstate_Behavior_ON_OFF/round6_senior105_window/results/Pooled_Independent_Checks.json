@@ -1,0 +1,10 @@
+{
+  "independently_recounted_matrix_cells": 2080,
+  "independently_recomputed_clinical_slots": 480,
+  "checked_duration_families": 4,
+  "checked_behavior_families": 24,
+  "verified_complete": true,
+  "aggregate_output_csvs": 44,
+  "figure_verified": true,
+  "offhc_independent_12d_separate": true
+}

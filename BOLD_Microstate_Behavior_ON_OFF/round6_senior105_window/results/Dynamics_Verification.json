@@ -1,0 +1,180 @@
+{
+  "original_clock_sequence_checks": 195,
+  "matrices_per_window": 65,
+  "within_window_frames_checked": 40950,
+  "independently_recounted_cells": 3120,
+  "adjusted_slots_verified": {
+    "Duration_ONOFF": 8,
+    "Duration_OFFHC": 8,
+    "Transition_Corrections": 144,
+    "Transition_ILR_Omnibus": 10,
+    "Omnibus_Transition_Results": 2,
+    "Scalar_Group_Comparisons": 198,
+    "V6_Path_12": 24,
+    "V6_Omnibus_2": 4,
+    "Motion_Models": 8
+  },
+  "round4_counts": {
+    "main": {
+      "ExitConditional OFF-HC": {
+        "BH": 3,
+        "Holm": 1,
+        "slots": 12
+      },
+      "ExitConditional ON-HC": {
+        "BH": 0,
+        "Holm": 0,
+        "slots": 12
+      },
+      "ExitConditional ON-OFF": {
+        "BH": 2,
+        "Holm": 0,
+        "slots": 12
+      },
+      "WEiDA OFF-HC": {
+        "BH": 2,
+        "Holm": 0,
+        "slots": 12
+      },
+      "WEiDA ON-HC": {
+        "BH": 0,
+        "Holm": 0,
+        "slots": 12
+      },
+      "WEiDA ON-OFF": {
+        "BH": 0,
+        "Holm": 0,
+        "slots": 12
+      }
+    },
+    "fd_s1": {
+      "ExitConditional OFF-HC": {
+        "BH": 0,
+        "Holm": 0,
+        "slots": 12
+      },
+      "ExitConditional ON-HC": {
+        "BH": 0,
+        "Holm": 0,
+        "slots": 12
+      },
+      "ExitConditional ON-OFF": {
+        "BH": 0,
+        "Holm": 0,
+        "slots": 12
+      },
+      "WEiDA OFF-HC": {
+        "BH": 0,
+        "Holm": 0,
+        "slots": 12
+      },
+      "WEiDA ON-HC": {
+        "BH": 0,
+        "Holm": 0,
+        "slots": 12
+      },
+      "WEiDA ON-OFF": {
+        "BH": 0,
+        "Holm": 0,
+        "slots": 12
+      }
+    }
+  },
+  "figures": {
+    "Dynamics_01_OFF_HC_Duration.png": [
+      1483,
+      713
+    ],
+    "Dynamics_02_ON_OFF_Duration.png": [
+      1693,
+      730
+    ],
+    "Dynamics_03_HC_Distance.png": [
+      1518,
+      643
+    ],
+    "Dynamics_04_Transitions.png": [
+      1809,
+      752
+    ],
+    "Dynamics_05_M4_Paths.png": [
+      1728,
+      748
+    ],
+    "Dynamics_06_Coverage_Decomposition.png": [
+      1658,
+      678
+    ]
+  },
+  "public_csv_count": 32,
+  "public_csv_sha256": {
+    "Dynamics_Coverage_ILR_Results.csv": "946701f34952f4efeaf96af218b27b97578f5f4525ea56bf643bb6c0bcc33d96",
+    "Dynamics_Duration_OFFHC.csv": "198c02f11ebda9bc38ddf120f2878bfaa41a525c0f5f287b164fbaf6b14c65ea",
+    "Dynamics_Duration_ONOFF.csv": "fb0740e6ff9263595ec8702f27be04b97964a37d73dd5f40065a2bf7d5af4679",
+    "Dynamics_Exploratory_Global_Corrections.csv": "81ee09696650d32158dd6cda2e10beabcd9d6dd7ee78e7476db4b49d2ad0c7a0",
+    "Dynamics_M2_M4_Patterns.csv": "a44c2b57d67aa7d19137f53c77369edf259da858f95ffa579e5f4d9c26bb8e0d",
+    "Dynamics_M2_M4_Statistics.csv": "5254969b3beac3f9b4c5713efc2d58d39ee37ea2f44699cdc3d56c8294ccadaa",
+    "Dynamics_M4_Dynamics_Decomposition.csv": "de0b6eeb03d1707ae2da8bb2c85f772001b6eceaed0d3610f005bd39aebc564d",
+    "Dynamics_M4_Dynamics_Paired_Effects.csv": "4fa0ef40abee0a229e37d467ae46dbe134db612b2f836aaf9f228f6697f7d2e9",
+    "Dynamics_M4_Entry_Exit_Analysis.csv": "568514f0849c369758e5fa562ac9053d5bcfdf11fb743cbada56c18a9e9ba5cc",
+    "Dynamics_M4_HC_Reference.csv": "611a94f1744462d05d1af17b4e0a1ded71d08414d690af1f09dad82aa36ed32d",
+    "Dynamics_M4_Transition_Summary.csv": "20f5fc509932ae871ccc31dd35d64af185f935643dece6ed0dc54ce1e2c4a54e",
+    "Dynamics_Motion_Mask_Comparison.csv": "0af6abc642b49c633e8cc58b1ab6abbde18e28a569c1e7c470d003c2b60a1cbf",
+    "Dynamics_Motion_Models.csv": "8238df0137ce4d11086fc6a090a3847f716f835d746eec44df4967978cbc2964",
+    "Dynamics_Omnibus_Transition_Covariance.csv": "aaf906a6d48decb3c21a3e1fee9d0b27793d5f11fcfad67b740a504305b1dc1d",
+    "Dynamics_Omnibus_Transition_Results.csv": "613677cc407eb67feb6df2a82010a5baf5a3b9735b49a42ff372e5f434ec7b6e",
+    "Dynamics_Omnibus_Transition_Sensitivity.csv": "23b9eb0b45638660706fda2ad5b8ba588b02e99f103c6e621c952cc173aec961",
+    "Dynamics_Omnibus_Transition_Vector.csv": "8502a40346e89f9f36aceca7a937b21287d0e33e59037c1834434dae8cc7957d",
+    "Dynamics_Scalar_Group_Comparisons.csv": "b115659d473638dd6cec25238a14fb79654d3c4b5cfbf9320f5b060c2966a10e",
+    "Dynamics_Scan_Order.csv": "2a7d36fd8413d5e5f310f4a251358efca4bc229b313f0245be8cd30c825f6bf4",
+    "Dynamics_Shared_PD_Direction_Results.csv": "4164d82a10a2244250ae87b6fddff40ac1e8da8186f97a4de6250f654d703f6f",
+    "Dynamics_Transition_Contrasts.csv": "27eb7a47ee990c39c5d388fc6392b3f96c74dbb72398db4c6a9f6b039bd6663d",
+    "Dynamics_Transition_Corrections.csv": "c2662750ed07cba1b81b641df9ca57540595c98fa01e99cd5e1bf0b172630dc8",
+    "Dynamics_Transition_Exposure.csv": "46654e87efeddf6c94f798a3d449296a8364c292d8d20a9374e4725a38862cad",
+    "Dynamics_Transition_Groups.csv": "d3f130c332b018eae2ea3bd05f33acd8d0e7f85b1865b8548fea54413766a456",
+    "Dynamics_Transition_HC_Reference.csv": "2f17850f649b08d723bebdc259079478e19998769801d0ce4d6778dc57d8a1a6",
+    "Dynamics_Transition_ILR_Omnibus.csv": "1546c71bce550b404e7dee11f10a279dbca2465add255adb4e404bd83948f243",
+    "Dynamics_Transition_ILR_Results.csv": "c2a8c4dc26b0e1fae22f3166546a69872edf51c98038f26b8502291eae013cfd",
+    "Dynamics_Transition_ILR_Sensitivity.csv": "0d3db59a5918de989a06abb72bcd996d76ab6d0100155885133cddb39ccd55fa",
+    "Dynamics_V6_Omnibus_2.csv": "2417a392e11b7e8504580b741e7b1ee75dfe012a0320a7222f49734725e2299a",
+    "Dynamics_V6_Path_12.csv": "d70c57d6b369c04e95f7ce9684ab7ef8a264b76daca7e8e28e2be2ff0b9546fe",
+    "Dynamics_V6_Scalar_Families.csv": "d3d862524dc95958ab4966c9836a4519f2d00ec8bca1425dd15327c48721a669",
+    "Dynamics_Window_Comparison.csv": "78220afb7b558a51f9ed09e21a5268737bd288c6e116e7ef166a0e69e8ffd0c9"
+  },
+  "source_implementations": {
+    "WEiDA-Behavior-ON-OFF": {
+      "commit": "a2c75e18a1653b3acdbb4a414de8395f8c432be5",
+      "source_sha256_lf": {
+        "BOLD_Microstate_Behavior_ON_OFF/scripts/behavior_stats.py": "f5989e34e5821c178f764912744fd2d729d3da7adc5437e799637e9a2f51f5a6",
+        "BOLD_Microstate_Behavior_ON_OFF/round2/scripts/brain.py": "ab3fc1ee73258af4801f07e9e86b4f7e2dd0dd6f1bf5a62e7c99a6141679c64d",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/transition/scripts/transition_sources.py": "2f8530c9910222fc2c7b3ae0fe2579b922e2f1ca978c39d26f4316b42048a60d",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/transition/scripts/transition_stats.py": "3cdbf45e2026fe99817c7fa5cf13a516dd7307366ffaf0a8be9a1cb2587c196c",
+        "BOLD_Microstate_Behavior_ON_OFF/round4/transition/scripts/transition_summaries.py": "01cb26c71e3f40e59c226228c8fb3321c407f5c406872fb9b1aee524c957fb61",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/scripts/m4_dynamics.py": "954910b26524933fc845726a69ce464c7b11df32aa07d0c782899b237b245d36",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/scripts/motion_sensitivity.py": "ca5d3d34c5bb40a3147fe8dab9691341cefdf6cfdee6ff5fa5f665bb6fa8f8cf",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/scripts/row_ilr.py": "a777b07537f84d03d28b8f0c297a2073834408386c046719ef7ad96c4f59ab25",
+        "BOLD_Microstate_Behavior_ON_OFF/round5/scripts/omnibus.py": "edf49fd6e594eac13d529db72b5f81baded36b3e9cf991775dc6415b752d03d0",
+        "V4_Microstate_Statistical_Significance/scripts/micro_inference.py": "132962b9de7c203b9bf129ede5a6007a011df6bdc1db1a7a8cf1dbeadc9d3562",
+        "V4_Microstate_Statistical_Significance/scripts/micro_inputs.py": "17847abac3dc4901b4f76791402bb9f7830826d98081bd7f85757ec683b92096",
+        "V4_WEiDA_Statistical_Framework_Microstate/scripts/statistics_v4.py": "f941c53eb6d178e42b305b82f9fdfa351c02da733e07ff1179940e6a872894ee",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/scripts/v5_data.py": "f4e143b2b9a989ef285214cfe553a72c76098092b91c74349aa0a9e9c60f9f99",
+        "V5_Microstate_Nonsignificant_Endpoint_Optimization/scripts/v5_stats.py": "25d64c02c931a660b1d0548ecefb4bd40945ff3230cf2b56970b67d92d1f622d",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/scripts/paired.py": "dbf0cbd2f7eb056ebcbfb44600eea9f8b4da29a230b2b722582f4fc1f6f1bc5f",
+        "V6_DBS_ON_OFF_Microstate_Dynamics/scripts/v6_common.py": "0638d7aa133b73b698479515e1f3e8bd79804366ba5b4dd331d6ef73819efeb9"
+      }
+    },
+    "WEiDA-A3-Pooled-20261130": {
+      "commit": "a760282e89c463c7122c49c00ec8466f848ffc0c",
+      "source_sha256_lf": {
+        "BOLD_Microstate_Pooled_No5Fold/scripts/pooled_statistics.py": "36eeb673d3b282cda78381c9f3f4c70e1b65dbed607ffb812ccccf35d3397831",
+        "BOLD_Microstate_Pooled_No5Fold/scripts/pooled_stats_round5.py": "7263fd8cc7554ba85f3d2f9a280606d418a606540e2f944c7b4dd30f3c8ef5be"
+      }
+    },
+    "WEiDA-Behavior-OFFHC": {
+      "commit": "97e471a3fea058d469c60a023d8f028d3ad82b6d",
+      "source_sha256_lf": {
+        "BOLD_Microstate_Behavior_OFF_HC/scripts/run_behavior_offhc.py": "83b6aa7f71022c4f835130e44df2ab43a15c5aad4deebc12501ca66bac5f2c54"
+      }
+    }
+  }
+}

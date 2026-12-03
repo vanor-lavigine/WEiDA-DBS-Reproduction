@@ -1,0 +1,5 @@
+window,bank,contrast,n_off,n_hc,dimensions,ridge,permutations,seed,statistic,extreme_permutations,raw_p,scope,family
+main,shared,OFF-HC,25,15,12,0.10000000000000001,10000,20261127,41.028341856789027,74,0.0074992500749925008,supplementary_group_label_permutation,"independent companion, one vector test per window"
+main,fivefold,OFF-HC,25,15,12,0.10000000000000001,10000,20261127,37.792280967800608,122,0.0122987701229877,supplementary_group_label_permutation,"independent companion, one vector test per window"
+fd_s1,shared,OFF-HC,25,15,12,0.10000000000000001,10000,20261127,40.064926387627338,68,0.0068993100689931008,supplementary_group_label_permutation,"independent companion, one vector test per window"
+fd_s1,fivefold,OFF-HC,25,15,12,0.10000000000000001,10000,20261127,35.123511170348962,134,0.013498650134986502,supplementary_group_label_permutation,"independent companion, one vector test per window"

@@ -1,0 +1,4 @@
+condition,roi_rows,annotated_frames,gfp_peaks,qc_frames,new_common_frames,new_common_qc_frames,old_common_frames,old_common_intersection_frames,unchanged_vs_fixed_labels,scans,participants
+HC,3150,2968,589,2534,2664,2284,2912,2859,2767,15,15
+OFF,5249,4997,1051,4482,4573,4092,4852,4805,4762,25,25
+ON,5248,4952,1019,4216,4484,3838,4810,4712,4672,25,25

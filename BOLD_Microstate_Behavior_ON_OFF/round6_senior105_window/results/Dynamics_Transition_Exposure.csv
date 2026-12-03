@@ -1,0 +1,7 @@
+﻿window,condition,n_scans,valid_trs,blocks,valid_adjacent_pairs,min_valid_trs,max_valid_trs
+main,HC,15,2968,15,2953,188,208
+main,OFF,25,4997,25,4972,178,208
+main,ON,25,4952,25,4927,173,206
+fd_s1,HC,15,2534,55,2479,79,208
+fd_s1,OFF,25,4482,97,4385,67,208
+fd_s1,ON,25,4216,142,4074,60,206

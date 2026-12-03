@@ -1,0 +1,21 @@
+{
+  "n_clinical": 25,
+  "n_hc": 15,
+  "registry_rows": 26,
+  "mc_draws": 10000,
+  "bootstrap_draws": 9999,
+  "independent_transition_cells": {
+    "main": 1040,
+    "fd_s1": 1040
+  },
+  "empirical_main_edges": 1040,
+  "date_samples": [
+    22,
+    22
+  ],
+  "seed_round1": 20261127,
+  "seed_round2": 20261127,
+  "seed_round4": 20261125,
+  "seed_round5": 20261127,
+  "historical_reference_only": true
+}

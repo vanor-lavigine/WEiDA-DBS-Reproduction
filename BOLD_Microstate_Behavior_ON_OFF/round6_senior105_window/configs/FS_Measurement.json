@@ -1,0 +1,37 @@
+{
+  "atlas": "AAL78",
+  "k": 4,
+  "tr_seconds": 2.1,
+  "band_hz": [
+    0.01,
+    0.08
+  ],
+  "template_method": "A3/F1/N0/G1/S1",
+  "lambda": 0.04,
+  "folds": 5,
+  "frozen_states": [
+    "M1",
+    "M2",
+    "M3",
+    "M4"
+  ],
+  "modules": {
+    "A": "weight > 0",
+    "B": "weight < 0",
+    "exact_zero": "excluded"
+  },
+  "roi_time_series": "Frozen already bandpassed AAL78 ROI cache, with existing F1 temporal linear detrending and temporal centering on native contiguous finite runs before selecting either window. Before N0 framewise spatial centering and L2 normalization. No refiltering.",
+  "fc": "Pearson correlation then Fisher-z atanh for each unique undirected required ROI edge",
+  "within": "Pooled arithmetic mean of all unique A-A and B-B non-diagonal edges",
+  "between": "Arithmetic mean of all unique A-B edges",
+  "fs": "within minus between",
+  "minimum_retained_frames": 3,
+  "perfect_correlation_tolerance_float64_eps": 8,
+  "undefined": "NA if either required edge set is empty or any required edge is undefined due to nonfinite input, zero temporal variance or |r| within the specified tolerance of 1",
+  "schema": "A3-refitted-senior105-middle-FS-v1",
+  "fold_templates_sha256": "7abfd0ec90057012e06200db39b2e87d7a8a6ee2727a4c2db2d712c4a0579ed3",
+  "windows": {
+    "primary": "all valid frames of the scan-specific 1-based inclusive 105 middle interval",
+    "quality": "primary intersect original-clock FD>0.50 exclusion from -1 to +2 TR"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "scan_count": 65,
+  "measurements": 520,
+  "eligible": 520,
+  "paired_windows_and_states": 200,
+  "template_sign_flip_invariant_partitions": 20,
+  "independent_pooled_edge_max_error": 1.1102230246251565e-16,
+  "measurement_protocol_hash": "7baf42a7e802ccd2418fc86148b8fb583f6228ed45aa5c389224bb0255a8161e",
+  "windows": {
+    "original_common": "senior105_middle",
+    "fd_censor": "senior105_middle_fd"
+  },
+  "behavioural_data_used": false
+}

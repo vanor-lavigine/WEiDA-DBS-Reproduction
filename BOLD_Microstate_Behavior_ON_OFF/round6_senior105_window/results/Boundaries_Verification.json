@@ -1,0 +1,12 @@
+{
+  "archived_frozen_omnibus_reproduced": true,
+  "all_36_raw_and_fdr_transition_p_reproduced": true,
+  "original_four_on_off_four_off_hc_q_and_fd_off_hc_q_reproduced": true,
+  "bootstrap_draws": 9999,
+  "significance_families": "within each variant, four state durations or coverages per contrast; all 36 directed edges across three contrasts and supplementary 12 per contrast",
+  "one_row_per_participant_and_condition": true,
+  "fits": "no new model estimation or state rearrangement in this comparison",
+  "variants": 10,
+  "participant_scan_variants": 650,
+  "variant_pairs": 45
+}

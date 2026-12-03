@@ -1,0 +1,6 @@
+pattern,count,proportion,n_pairs
+both_shorter,10,0.40000000000000002,25
+only_m2_shorter,5,0.20000000000000001,25
+only_m4_shorter,9,0.35999999999999999,25
+both_longer,1,0.040000000000000001,25
+zero_in_either,0,0,25

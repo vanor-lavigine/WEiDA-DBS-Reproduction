@@ -1,0 +1,9 @@
+﻿window,analysis,endpoint,n,n_expected,dimensions,effect,ci95_low,ci95_high,bootstrap_valid,units,unadjusted_effect,cosine_to_unadjusted,correction_slot,status,note
+main,fd_mask_only,omnibus_12,25,25,12,0.09856386370418369,0.07633170409966075,0.160786461067549,9999,probability_vector_norm,0.10167260497069355,0.9671536465379538,False,ok,"descriptive whole-pair bootstrap, no new pathway test"
+main,fd_mask_only,P41,25,25,1,0.04509282039200748,0.003723934207530815,0.09014522917888457,9999,probability_difference,0.047604005516653974,1.0,False,ok,"descriptive whole-pair bootstrap, no new pathway test"
+main,fd_mask_only,P34,25,25,1,-0.05582015716565155,-0.10444250139225647,-0.00766534346463596,9999,probability_difference,-0.07000367298729557,1.0,False,ok,"descriptive whole-pair bootstrap, no new pathway test"
+main,fd_mask_only,P44,25,25,1,-0.07054851072689566,-0.1149841460186355,-0.027717662650091963,9999,probability_difference,-0.05556385285067256,1.0,False,ok,"descriptive whole-pair bootstrap, no new pathway test"
+main,fd_s1,omnibus_12,25,25,12,0.09781795126809152,0.07581212465736442,0.15790206179428226,9999,probability_vector_norm,0.10167260497069355,0.9725101329310191,False,ok,"descriptive whole-pair bootstrap, no new pathway test"
+main,fd_s1,P41,25,25,1,0.04128247110570193,0.0020420409089067933,0.08425371676658333,9999,probability_difference,0.047604005516653974,1.0,False,ok,"descriptive whole-pair bootstrap, no new pathway test"
+main,fd_s1,P34,25,25,1,-0.06158447460782921,-0.1085838744375601,-0.01679577064920481,9999,probability_difference,-0.07000367298729557,1.0,False,ok,"descriptive whole-pair bootstrap, no new pathway test"
+main,fd_s1,P44,25,25,1,-0.05141604597193578,-0.09619699990997904,-0.007472556078403351,9999,probability_difference,-0.05556385285067256,1.0,False,ok,"descriptive whole-pair bootstrap, no new pathway test"

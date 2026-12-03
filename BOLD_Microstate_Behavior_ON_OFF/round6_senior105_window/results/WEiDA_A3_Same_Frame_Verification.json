@@ -1,0 +1,61 @@
+{
+  "seed": 20261201,
+  "draws": 19999,
+  "participants": 40,
+  "scans": 65,
+  "valid_frames": {
+    "HC": 2968,
+    "ALL": 12917,
+    "OFF": 4997,
+    "ON": 4952
+  },
+  "valid_blocks": {
+    "HC": 15,
+    "ALL": 65,
+    "OFF": 25,
+    "ON": 25
+  },
+  "source_audit": {
+    "source_matches_author_receipt": true,
+    "source_seed0_labels_identical": true,
+    "all_intervals_match_native_weida_complete_dwell": true,
+    "max_weida_dwell_difference_seconds": 3.552713678800501e-15
+  },
+  "mutual_information_nats": 0.07302130786518649,
+  "circular_shift_mean_mi_nats": 0.060124894822225,
+  "excess_mi_nats": 0.012896413042961484,
+  "omnibus_shift_p": 0.0002,
+  "positive_cells_holm16": 4,
+  "weight": "Each of 40 people equally. A patient's OFF and ON scans split one person's weight.",
+  "null": "Independent uniform circular rotations including zero in each contiguous valid segment of each scan.",
+  "cells": "16 one-sided enrichment tests. Baselines are computed from each scan's W and M margins. Holm across 16. HC/OFF/ON descriptive only.",
+  "omnibus": "Participant-weighted mean of scan-specific empirical mutual information, in nats. One upper-tail test; Monte Carlo P includes the observed configuration as the plus-one correction.",
+  "version": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scipy": "1.13.1"
+  },
+  "paired_change": {
+    "pairs": 25,
+    "permutations": 99999,
+    "seed": 20261201,
+    "norm_pp": 2.785848712746934,
+    "p": 0.26336
+  },
+  "boundaries": {
+    "participants": 40,
+    "scans": 65,
+    "eligible_frames": 12917,
+    "adjacent_pairs": 12852,
+    "seed": 20261202,
+    "draws": 49999,
+    "boundary_W_change_percent": 24.21488634692917,
+    "interior_W_change_percent": 22.947843278696816,
+    "difference_pp": 1.2670430682323541,
+    "bootstrap_95ci_pp": [
+      -0.5179222009971192,
+      3.0313555912647328
+    ],
+    "two_sided_shift_p": 0.16916
+  }
+}

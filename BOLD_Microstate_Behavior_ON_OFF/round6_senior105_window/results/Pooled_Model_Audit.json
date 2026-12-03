@@ -1,0 +1,27 @@
+{
+  "n_scans": 65,
+  "n_people": 40,
+  "training_and_evaluation_share_people": true,
+  "annotated_frames": 12917,
+  "quality_frames": 11232,
+  "gfp_peak_count": 2659,
+  "fixed_template_count": 4,
+  "unique_training_banks": 1,
+  "seed": 961407,
+  "n_starts": 50,
+  "converged": 50,
+  "polished": 50,
+  "best_weighted_r2": 0.22472043461417698,
+  "equal_subject_training_mass": true,
+  "total_training_mass": 40.0,
+  "old_pooled_and_fivefold_mapping_passed": true,
+  "validated_n0_units_scans": 65,
+  "independent_fit_audit": true,
+  "previous_method_config": {
+    "seed": 961407,
+    "n_init": 50,
+    "max_iter": 240,
+    "axis_tolerance": 2e-05,
+    "relative_objective_tolerance": 1e-06
+  }
+}

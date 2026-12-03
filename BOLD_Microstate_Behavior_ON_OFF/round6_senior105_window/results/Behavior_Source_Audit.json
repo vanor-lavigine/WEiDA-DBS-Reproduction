@@ -1,0 +1,38 @@
+{
+  "matched_author_pairs": 25,
+  "original_stn_clinical_pairs": 27,
+  "exact_author_totals": 50,
+  "author_original_excel_rows_verified": 50,
+  "original_item_comparisons": 54,
+  "matched_33_item_records": 50,
+  "old_comparison_workbook_byte_hash_still_equal": false,
+  "on_off_date_verified": 22,
+  "off_only_date_verified": 22,
+  "both_same_day": 21,
+  "confirmed_same_visit_both": 0,
+  "order_summary": {
+    "ON first": 24,
+    "unverified": 1
+  },
+  "timing_groups": {
+    "B": 25
+  },
+  "clinical_hc_covered": 15,
+  "hc_documented_scores": 0,
+  "clinical_scale": "33 manual items; official version unconfirmed",
+  "manual_components": {
+    "n_clinical_pairs": 25,
+    "original_clinical_summary_checks": 5,
+    "clinical_direction": "OFF minus ON",
+    "rate_rule": "OFF minus ON divided by OFF; NA at OFF = 0",
+    "additive_component_checks": 50,
+    "composition_status": "verified_from_archived_manual_items"
+  },
+  "zero_off_rates": {
+    "total": 0,
+    "rigidity": 0,
+    "bradykinesia": 0,
+    "tremor": 6,
+    "gait_balance": 0
+  }
+}
