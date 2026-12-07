@@ -1,0 +1,4 @@
+condition,scans,physical_frames,retained_frames
+HC,15,3150,2704
+OFF,25,5249,4711
+ON,25,5248,4485
