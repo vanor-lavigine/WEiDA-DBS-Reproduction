@@ -1,0 +1,4 @@
+condition,n_scans,workbook_frames,original_qc_frames,retained_frames,shortest_window,longest_window
+HC,15,2968,2704,2534,188,208
+OFF,25,4997,4711,4482,178,208
+ON,25,4952,4485,4216,173,206
