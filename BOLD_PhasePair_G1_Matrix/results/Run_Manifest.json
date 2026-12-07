@@ -1,0 +1,59 @@
+{
+  "cohort": {
+    "scans": 65,
+    "counts": {
+      "HC": 15,
+      "OFF": 25,
+      "ON": 25
+    },
+    "patient_pairs": 25,
+    "clinical_pairs": 25,
+    "physical_frames": 13647,
+    "valid_frames": 11900,
+    "missing_first_tr_scans": 3,
+    "phase_inputs": {
+      "cached_hilbert_phase": 65
+    }
+  },
+  "input_provenance": {
+    "report_commit": "06322ee25712828a6d5024fa0b6e087df20b9bcb",
+    "pooled_model_source_commit": "a760282e89c463c7122c49c00ec8466f848ffc0c",
+    "frozen_template_and_edge_order_verified": true,
+    "legacy_vector_files_used": 65,
+    "clinical_file_available": true
+  },
+  "matrix_weighted_g1": {
+    "objective": 0.034245484612530415,
+    "frozen_objective": 0.034245484614355344,
+    "absolute_objective_difference": 1.824929096727601e-12
+  },
+  "coverage_statistics_max_abs_difference": {
+    "coverage": {
+      "matrix_vs_vector": 0.0,
+      "matrix_vs_archived_csv": 4.718447854656915e-16
+    },
+    "coverage_motor": {
+      "matrix_vs_vector": 0.0,
+      "matrix_vs_archived_csv": 4.996003610813204e-16
+    }
+  },
+  "protocol_sha256": "62fd884f36a0c94eb0e1b12c133e5bcef56f9bcbd000c6e01f10a9a47b4cb34d",
+  "software": {
+    "python": "3.12.7",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scipy": "1.13.1"
+  },
+  "results_sha256": {
+    "AAL78_Order.csv": "5914b3d9dfd1a8dc07e7617b86acd4fb16cba4746c6b126709b9ff13414e5ff0",
+    "Coverage_Comparisons.csv": "bd98c8285ea9d8a5353a9a21b97134c96fbdbc031becbf45675eb0e21e086774",
+    "Coverage_Motor_Associations.csv": "8d05023a7f9ddb7626ba09b0c8304066e9eed79b5e7a2fa074af80faede5d82a",
+    "Frame_Score_Equivalence.csv": "64ab908fc098f3c84be8891a92b77619b7c1b666e9bb376362232ab495b36a64",
+    "Label_Coverage_Equivalence.csv": "3d2826fe15ee3d31689315b378c1f724a8f0b4e3bb4d53182cf92cf53ea9906a",
+    "P3_Edge_Motor_Associations.csv": "dfa5710947240177bdcb954fecf66d71637e4cd31753a9a6f152a8d918dafd76",
+    "P3_Frame_Count_Summary.csv": "53a3af909f509f2c49bbe5dbd1c3d5918052f08c9b431f1bc16fb35abec72100",
+    "P3_Frame_Matched_Sensitivity.csv": "b57df00996cf8fe7a8b4ab1fb4974d8946666adf8b1a4213ab82b33eaf537ecc",
+    "P3_Group_Edges.csv": "b7a2d42ab0278fa706ad5a165ef0baf3be8db658b65363c045d6113b621b1d27"
+  },
+  "elapsed_seconds": 22.01
+}

@@ -1,0 +1,31 @@
+{
+  "analysis": "AAL78 relative phase matrix G1 and P3 motor association",
+  "prior_report_commit": "06322ee25712828a6d5024fa0b6e087df20b9bcb",
+  "prior_report_blob": "1c629187081ddfb56036c9efd92c955aa0d7b885",
+  "prior_model_source_commit": "a760282e89c463c7122c49c00ec8466f848ffc0c",
+  "expected": {"ON": 25, "OFF": 25, "HC": 15, "pairs": 25, "valid_frames": 11900},
+  "roi_count": 78,
+  "edge_count": 3003,
+  "original_tr_count": 210,
+  "tr_seconds": 2.1,
+  "phase_band_hz": [0.04, 0.07],
+  "phase_filter": {"order": 2, "padlen": 12, "by_physical_segment": true},
+  "fd_rule": {"threshold_mm": 0.5, "tr_before": 1, "tr_after": 2},
+  "templates": {"states": ["P1", "P2", "P3", "P4"], "scan_mass": {"ON": 0.5, "OFF": 0.5, "HC": 1.0}, "source_seed": 961407, "source_initializations": 50},
+  "decoding": {"primary": 0.04, "lambda_zero": 0},
+  "angular_zero_tolerance": 1e-12,
+  "r_min_frames_per_condition": 2,
+  "coverage_bootstrap_seed": 20261206,
+  "coverage_bootstrap_draws": 9999,
+  "permutations": 9999,
+  "permutation_seeds": {"primary": 2026120601, "lambda_zero": 2026120602},
+  "alpha": 0.05,
+  "matched_frames": {
+    "repeats": 1000,
+    "seeds": {"primary": 2026120603, "lambda_zero": 2026120604},
+    "nominate_top_abs_rho_per_decoder": 5,
+    "add_every_edge_passing_maxT": true,
+    "evaluate_union_in_both_decoders": true
+  },
+  "descriptive_top_edges": 5
+}

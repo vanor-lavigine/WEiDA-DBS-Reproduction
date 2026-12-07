@@ -1,0 +1,3 @@
+window,lambda,valid_frames,matrix_vs_vector_label_mismatches,matrix_vs_archived_label_mismatches,vector_vs_archived_label_mismatches,matrix_vs_float64_vector_label_mismatches,mismatching_frames_near_score_tie,frames_with_near_score_tie,continuous_blocks_checked,max_abs_coverage_error_vs_vector,max_abs_coverage_error_vs_archived
+primary,0.04,11900,0,0,0,0,0,0,308,0,0
+lambda_zero,0,11900,0,0,0,0,0,0,308,0,0
