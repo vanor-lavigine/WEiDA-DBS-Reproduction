@@ -1,0 +1,14 @@
+{
+  "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:17:27) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "numpy": "1.26.4",
+  "scipy": "1.13.1",
+  "sklearn": "1.5.1",
+  "hmmlearn": "0.3.3",
+  "pandas": "2.2.2",
+  "matplotlib": "3.9.2",
+  "statsmodels": "0.14.2",
+  "threadpoolctl": "3.5.0",
+  "Pillow": "10.4.0",
+  "checkout_revision_at_prepare": "d101ed5a4414ba413011e9db0c45f9dadbb33997"
+}

@@ -1,0 +1,12 @@
+{
+  "seed": 260805,
+  "converged": true,
+  "iterations": 11,
+  "elbo": -1706481.5374872456,
+  "free_energy": 1706481.5374872456,
+  "loglik": -1347860.2880998424,
+  "min_fo": 0.0455709618454868,
+  "max_condition": 2702.745880212527,
+  "eligible": true,
+  "seconds": 2.8439999999827705
+}

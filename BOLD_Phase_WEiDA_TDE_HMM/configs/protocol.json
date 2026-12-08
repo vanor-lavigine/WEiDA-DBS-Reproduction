@@ -1,0 +1,35 @@
+{
+  "tr": 2.1,
+  "clock": 210,
+  "roi": 78,
+  "main": {
+    "k": 4,
+    "lags": 1,
+    "reference": 0
+  },
+  "alternative_reference": 1,
+  "near_gap_relative": 0.05,
+  "rank_tolerance": 1e-12,
+  "phase_tolerance": 1e-12,
+  "seeds": [
+    260801,
+    260802,
+    260803,
+    260804,
+    260805,
+    260806,
+    260807,
+    260808,
+    260809,
+    260810
+  ],
+  "max_iter": 150,
+  "convergence_elbo_per_frame": 0.0001,
+  "min_fraction": 0.01,
+  "bootstrap": 9999,
+  "stats_seed": 20261208,
+  "model_selection": "Converged noncollapsed finite fits only; greatest final ELBO, break within 1 total ELBO by highest median aligned posterior similarity. Stability reported across fits.",
+  "pilot_prior": "Original identity target, ten K4 runs all below the minimum occupancy criterion. Retained in pilot_identity.",
+  "prior": "After the failed pilot, before outcome testing: Normal-Wishart, degrees of freedom D+2, scale (D+2) times [0.975 pooled covariance + 0.025 identity] on globally standardized features, beta=1; uniform Dirichlet(1) starts and rows.",
+  "sensitivity": "Ten random starts per configuration; raw eigenvector signs, reference ROI 2, five-point TDE, K3, K5, and masking near-degenerate frames before embedding."
+}

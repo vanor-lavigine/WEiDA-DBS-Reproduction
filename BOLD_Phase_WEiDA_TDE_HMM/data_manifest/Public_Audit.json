@@ -1,0 +1,14 @@
+{
+  "scans": 65,
+  "patients": 25,
+  "valid": 11900,
+  "near": 181,
+  "max_matrix_error": 7.216449660063518e-16,
+  "max_tail_ratio": 8.444745961602069e-16,
+  "physical": 13647,
+  "fd_removed": 1747,
+  "roi_order_sha256": "145740d64448526807caa805705518f9205faadc482718488e7ce358752b51e5",
+  "hc": 15,
+  "on": 25,
+  "off": 25
+}

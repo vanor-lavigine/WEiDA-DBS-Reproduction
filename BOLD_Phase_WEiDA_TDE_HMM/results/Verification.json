@@ -1,0 +1,62 @@
+{
+  "source_hashes": 138,
+  "reference_phase_invariance_max_abs": 1.7763568394002505e-15,
+  "checks": [
+    {
+      "scenario": "main",
+      "centers": 11323,
+      "segments": 242,
+      "adjacent": 11081,
+      "eligible": 10,
+      "passed": true
+    },
+    {
+      "scenario": "ref2",
+      "centers": 11323,
+      "segments": 242,
+      "adjacent": 11081,
+      "eligible": 10,
+      "passed": true
+    },
+    {
+      "scenario": "raw",
+      "centers": 11323,
+      "segments": 242,
+      "adjacent": 11081,
+      "eligible": 10,
+      "passed": true
+    },
+    {
+      "scenario": "five",
+      "centers": 10858,
+      "segments": 208,
+      "adjacent": 10650,
+      "eligible": 10,
+      "passed": true
+    },
+    {
+      "scenario": "k3",
+      "centers": 11323,
+      "segments": 242,
+      "adjacent": 11081,
+      "eligible": 10,
+      "passed": true
+    },
+    {
+      "scenario": "k5",
+      "centers": 11323,
+      "segments": 242,
+      "adjacent": 11081,
+      "eligible": 10,
+      "passed": true
+    },
+    {
+      "scenario": "no_near",
+      "centers": 10899,
+      "segments": 356,
+      "adjacent": 10543,
+      "eligible": 10,
+      "passed": true
+    }
+  ]
+}

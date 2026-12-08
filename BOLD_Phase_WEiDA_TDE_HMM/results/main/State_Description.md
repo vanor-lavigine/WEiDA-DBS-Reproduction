@@ -1,0 +1,6 @@
+| 状态 | 全组 FO | 后验有效帧质量 | 先验权重 | 协方差条件数 | 中心绝对权重最大的 ROI | 偏离四状态均值最大的相位边（Δcos） |
+|---|---|---|---|---|---|---|
+| 1 | 0.05113 | 579 | 0.2896 | 894.5 | Occipital_Inf_R (-0.020), Occipital_Inf_L (-0.020), Supp_Motor_Area_R (+0.019) | Frontal_Inf_Orb_L ↔ Frontal_Sup_Medial_R (-0.119), Frontal_Mid_L ↔ Supp_Motor_Area_R (+0.118), Frontal_Inf_Orb_L ↔ Cingulum_Post_L (-0.118) |
+| 2 | 0.6244 | 7070 | 0.0323 | 8771 | Precentral_L (+0.023), Postcentral_L (+0.015), Supp_Motor_Area_R (+0.014) | ParaHippocampal_L ↔ Lingual_R (+0.106), Frontal_Sup_Medial_L ↔ Angular_L (+0.095), Precentral_L ↔ Precentral_R (+0.093) |
+| 3 | 0.2967 | 3359 | 0.06565 | 1931 | Precentral_L (+0.024), Supp_Motor_Area_R (+0.013), Parietal_Inf_L (+0.010) | Cingulum_Ant_R ↔ Occipital_Sup_L (-0.084), Frontal_Inf_Tri_R ↔ Fusiform_R (-0.077), Frontal_Inf_Orb_R ↔ Precuneus_L (-0.075) |
+| 4 | 0.02782 | 315 | 0.4283 | 1074 | Precentral_L (+0.031), Occipital_Inf_L (+0.028), Occipital_Inf_R (+0.027) | Cingulum_Ant_R ↔ Occipital_Sup_L (+0.176), Frontal_Sup_Medial_R ↔ Occipital_Sup_L (+0.159), Precentral_R ↔ Occipital_Mid_L (-0.154) |

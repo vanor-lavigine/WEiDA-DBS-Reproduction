@@ -1,0 +1,9 @@
+.deps/
+__pycache__/
+*.pyc
+private/
+data_manifest/*
+!data_manifest/Public_Audit.json
+logs/*
+!logs/Environment.json
+results/fits/
