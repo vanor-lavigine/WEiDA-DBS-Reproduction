@@ -1,0 +1,8 @@
+{
+  "seed_fits": 160,
+  "seed_pair_comparisons": 1520,
+  "cv_fold_models": 40,
+  "clinical_tests": 488,
+  "verified_classifiers": 16,
+  "candidate_scan_exports": 130
+}

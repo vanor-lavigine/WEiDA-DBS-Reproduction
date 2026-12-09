@@ -1,0 +1,3 @@
+model,recommended_k,most_stable_k,seed,phiid_gate,ARI,min_phiID_pairs,K4_frozen_ARI
+SingleFrame,3,3,260814,False,0.2958666727641165,5,1.0
+ThreeFrame,3,3,260812,False,0.15286736705414544,5,1.0

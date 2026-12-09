@@ -1,0 +1,577 @@
+model,k,state,lag,network,BOLD
+SingleFrame,3,1,0,Default,-0.000763543888155718
+SingleFrame,3,1,0,Dorsal Attention,0.000742330589374892
+SingleFrame,3,1,0,Frontoparietal,0.0001812024200596234
+SingleFrame,3,1,0,Limbic,-0.0007377582162673883
+SingleFrame,3,1,0,Somatomotor,0.0025811292789507793
+SingleFrame,3,1,0,Unmapped Cortex,6.536100300255464e-06
+SingleFrame,3,1,0,Ventral Attention,0.0004080187094904592
+SingleFrame,3,1,0,Visual,-0.0016273314910163854
+SingleFrame,3,2,0,Default,-0.0009514176086067624
+SingleFrame,3,2,0,Dorsal Attention,-0.0013727809113913932
+SingleFrame,3,2,0,Frontoparietal,-0.0010483340374987794
+SingleFrame,3,2,0,Limbic,0.00041318069527258687
+SingleFrame,3,2,0,Somatomotor,0.0008336147359720003
+SingleFrame,3,2,0,Unmapped Cortex,-0.00034404635449378695
+SingleFrame,3,2,0,Ventral Attention,-0.0009599878584236562
+SingleFrame,3,2,0,Visual,0.00022091123419355267
+SingleFrame,3,3,0,Default,-0.0008444747877193199
+SingleFrame,3,3,0,Dorsal Attention,-3.747130043293322e-05
+SingleFrame,3,3,0,Frontoparietal,0.0006740226008574777
+SingleFrame,3,3,0,Limbic,-8.624185036980812e-06
+SingleFrame,3,3,0,Somatomotor,-0.0007085052720639559
+SingleFrame,3,3,0,Unmapped Cortex,-0.00021912652659620885
+SingleFrame,3,3,0,Ventral Attention,0.0012293793486683627
+SingleFrame,3,3,0,Visual,0.0003472115781362698
+SingleFrame,4,1,0,Default,0.003033258959928568
+SingleFrame,4,1,0,Dorsal Attention,0.003087057665679556
+SingleFrame,4,1,0,Frontoparietal,0.003827143074808726
+SingleFrame,4,1,0,Limbic,0.003679720663000715
+SingleFrame,4,1,0,Somatomotor,-0.0016069952715296722
+SingleFrame,4,1,0,Unmapped Cortex,0.0011427821849479987
+SingleFrame,4,1,0,Ventral Attention,-0.0009371459974069636
+SingleFrame,4,1,0,Visual,-0.00218905358308486
+SingleFrame,4,2,0,Default,-0.003020028923716546
+SingleFrame,4,2,0,Dorsal Attention,0.0010036022894635158
+SingleFrame,4,2,0,Frontoparietal,-0.0005626221235161838
+SingleFrame,4,2,0,Limbic,-0.0044012755673931946
+SingleFrame,4,2,0,Somatomotor,0.001400033595016044
+SingleFrame,4,2,0,Unmapped Cortex,-0.0006561104249156013
+SingleFrame,4,2,0,Ventral Attention,0.0004198113397435158
+SingleFrame,4,2,0,Visual,0.0004403965273464122
+SingleFrame,4,3,0,Default,0.0007868324350712769
+SingleFrame,4,3,0,Dorsal Attention,-0.0015098045693423669
+SingleFrame,4,3,0,Frontoparietal,0.00048317408236351846
+SingleFrame,4,3,0,Limbic,0.001004828081281509
+SingleFrame,4,3,0,Somatomotor,-0.0015981289105784094
+SingleFrame,4,3,0,Unmapped Cortex,-0.0005795961110450072
+SingleFrame,4,3,0,Ventral Attention,-0.0011291205059759564
+SingleFrame,4,3,0,Visual,-0.0006677284819249081
+SingleFrame,4,4,0,Default,-0.003451097513254894
+SingleFrame,4,4,0,Dorsal Attention,-0.002427972587094885
+SingleFrame,4,4,0,Frontoparietal,-0.0028846035817448904
+SingleFrame,4,4,0,Limbic,-0.0005960429863923092
+SingleFrame,4,4,0,Somatomotor,0.004341327605404213
+SingleFrame,4,4,0,Unmapped Cortex,-0.0004668739688347265
+SingleFrame,4,4,0,Ventral Attention,0.0022790449788141617
+SingleFrame,4,4,0,Visual,0.000693620485496897
+SingleFrame,5,1,0,Default,0.0033603366936030186
+SingleFrame,5,1,0,Dorsal Attention,-0.0017711626811962667
+SingleFrame,5,1,0,Frontoparietal,0.00023512082065546252
+SingleFrame,5,1,0,Limbic,0.004595038226181164
+SingleFrame,5,1,0,Somatomotor,0.004081532900924035
+SingleFrame,5,1,0,Unmapped Cortex,0.0020605293996359087
+SingleFrame,5,1,0,Ventral Attention,0.0026833022134247317
+SingleFrame,5,1,0,Visual,0.001390841173435441
+SingleFrame,5,2,0,Default,-0.002909457996779373
+SingleFrame,5,2,0,Dorsal Attention,0.0013034069378521584
+SingleFrame,5,2,0,Frontoparietal,-0.0014522159343717017
+SingleFrame,5,2,0,Limbic,-0.00478931138806194
+SingleFrame,5,2,0,Somatomotor,0.0012934969222625455
+SingleFrame,5,2,0,Unmapped Cortex,-0.000918822919882926
+SingleFrame,5,2,0,Ventral Attention,0.0017846263881937953
+SingleFrame,5,2,0,Visual,-0.0008623984504668976
+SingleFrame,5,3,0,Default,-0.0009080806327662408
+SingleFrame,5,3,0,Dorsal Attention,-0.0015329501517297806
+SingleFrame,5,3,0,Frontoparietal,-0.0016983588656044432
+SingleFrame,5,3,0,Limbic,-0.00040869646779182525
+SingleFrame,5,3,0,Somatomotor,0.0033551555228141113
+SingleFrame,5,3,0,Unmapped Cortex,0.00043829310305051867
+SingleFrame,5,3,0,Ventral Attention,0.0006044216779305575
+SingleFrame,5,3,0,Visual,0.002892028375291572
+SingleFrame,5,4,0,Default,-0.004418559373757375
+SingleFrame,5,4,0,Dorsal Attention,0.0018644592916074257
+SingleFrame,5,4,0,Frontoparietal,0.0009634694471837954
+SingleFrame,5,4,0,Limbic,-0.002290056644417498
+SingleFrame,5,4,0,Somatomotor,-0.004360240164403724
+SingleFrame,5,4,0,Unmapped Cortex,-0.002499840054120571
+SingleFrame,5,4,0,Ventral Attention,-0.002684018256929473
+SingleFrame,5,4,0,Visual,-0.0031713419405459417
+SingleFrame,5,5,0,Default,-0.00033915630974644905
+SingleFrame,5,5,0,Dorsal Attention,-0.0002220975042220636
+SingleFrame,5,5,0,Frontoparietal,0.0019343193982143386
+SingleFrame,5,5,0,Limbic,0.0010032976591816394
+SingleFrame,5,5,0,Somatomotor,-0.0010037013996455298
+SingleFrame,5,5,0,Unmapped Cortex,-0.0005742737225313681
+SingleFrame,5,5,0,Ventral Attention,-0.0013671876093144784
+SingleFrame,5,5,0,Visual,-0.0028358543736015265
+SingleFrame,6,1,0,Default,-0.0014602435294790432
+SingleFrame,6,1,0,Dorsal Attention,-0.002184239984279037
+SingleFrame,6,1,0,Frontoparietal,-0.0003251201584303741
+SingleFrame,6,1,0,Limbic,-0.001336013067102797
+SingleFrame,6,1,0,Somatomotor,-0.0015719833882436253
+SingleFrame,6,1,0,Unmapped Cortex,-0.0017662037648875266
+SingleFrame,6,1,0,Ventral Attention,-0.004040768051789061
+SingleFrame,6,1,0,Visual,-0.0029217463145246895
+SingleFrame,6,2,0,Default,0.002904967443009064
+SingleFrame,6,2,0,Dorsal Attention,0.0017925223020719707
+SingleFrame,6,2,0,Frontoparietal,0.004428672700377303
+SingleFrame,6,2,0,Limbic,0.002051235648876809
+SingleFrame,6,2,0,Somatomotor,0.0026890942286451136
+SingleFrame,6,2,0,Unmapped Cortex,0.0016595273404767443
+SingleFrame,6,2,0,Ventral Attention,0.0046734461387089865
+SingleFrame,6,2,0,Visual,-0.0014051659947691493
+SingleFrame,6,3,0,Default,-0.0012774588401791324
+SingleFrame,6,3,0,Dorsal Attention,0.001148901167908049
+SingleFrame,6,3,0,Frontoparietal,-2.766997845707546e-05
+SingleFrame,6,3,0,Limbic,0.00041188074253273885
+SingleFrame,6,3,0,Somatomotor,0.0031772846674074894
+SingleFrame,6,3,0,Unmapped Cortex,0.001044220706318085
+SingleFrame,6,3,0,Ventral Attention,0.0022425071039821544
+SingleFrame,6,3,0,Visual,0.0032551322146735567
+SingleFrame,6,4,0,Default,0.0015091992551712686
+SingleFrame,6,4,0,Dorsal Attention,0.0002961848666037953
+SingleFrame,6,4,0,Frontoparietal,0.001963747929929474
+SingleFrame,6,4,0,Limbic,0.0022508323058987915
+SingleFrame,6,4,0,Somatomotor,-0.0026575322550023888
+SingleFrame,6,4,0,Unmapped Cortex,0.0001204710849034143
+SingleFrame,6,4,0,Ventral Attention,-0.0028118870495802543
+SingleFrame,6,4,0,Visual,-0.0008788411794923025
+SingleFrame,6,5,0,Default,-0.0027483937262103475
+SingleFrame,6,5,0,Dorsal Attention,2.4417727567656923e-07
+SingleFrame,6,5,0,Frontoparietal,-0.0015199305079235963
+SingleFrame,6,5,0,Limbic,-0.00037604922247111335
+SingleFrame,6,5,0,Somatomotor,0.0018719447389804803
+SingleFrame,6,5,0,Unmapped Cortex,-0.000664531075616938
+SingleFrame,6,5,0,Ventral Attention,0.001814829969437787
+SingleFrame,6,5,0,Visual,-0.0009846701458720397
+SingleFrame,6,6,0,Default,-0.005085771972141504
+SingleFrame,6,6,0,Dorsal Attention,-0.0029032302929431243
+SingleFrame,6,6,0,Frontoparietal,-0.005878955742965364
+SingleFrame,6,6,0,Limbic,-0.004989999356757325
+SingleFrame,6,6,0,Somatomotor,0.002189814394702846
+SingleFrame,6,6,0,Unmapped Cortex,-0.0020342193006894567
+SingleFrame,6,6,0,Ventral Attention,0.00016855289781823686
+SingleFrame,6,6,0,Visual,0.00042869091397524094
+ThreeFrame,3,1,-1,Default,-0.0017794033408805583
+ThreeFrame,3,1,-1,Dorsal Attention,-0.0009278025910939737
+ThreeFrame,3,1,-1,Frontoparietal,-0.0025639887267685864
+ThreeFrame,3,1,-1,Limbic,-0.003404737800395829
+ThreeFrame,3,1,-1,Somatomotor,-0.0003121913231523902
+ThreeFrame,3,1,-1,Unmapped Cortex,-3.586606703082323e-05
+ThreeFrame,3,1,-1,Ventral Attention,-0.0018155654999506981
+ThreeFrame,3,1,-1,Visual,0.005162401957807764
+ThreeFrame,3,1,0,Default,-0.003391605250129511
+ThreeFrame,3,1,0,Dorsal Attention,-0.003662606013647876
+ThreeFrame,3,1,0,Frontoparietal,-0.004143302228269432
+ThreeFrame,3,1,0,Limbic,-0.005732018789201387
+ThreeFrame,3,1,0,Somatomotor,-0.0023823819432134117
+ThreeFrame,3,1,0,Unmapped Cortex,-0.002521565469940599
+ThreeFrame,3,1,0,Ventral Attention,-0.0023078391483428882
+ThreeFrame,3,1,0,Visual,0.0011516639973762374
+ThreeFrame,3,1,1,Default,-0.003355454498376923
+ThreeFrame,3,1,1,Dorsal Attention,-0.004385793660775425
+ThreeFrame,3,1,1,Frontoparietal,-0.0035604699078534223
+ThreeFrame,3,1,1,Limbic,-0.0050439845815311675
+ThreeFrame,3,1,1,Somatomotor,-0.003477579301931066
+ThreeFrame,3,1,1,Unmapped Cortex,-0.0037155189654737623
+ThreeFrame,3,1,1,Ventral Attention,-0.002035019435934405
+ThreeFrame,3,1,1,Visual,-0.0030099369761828914
+ThreeFrame,3,2,-1,Default,-0.0004887035801557055
+ThreeFrame,3,2,-1,Dorsal Attention,0.0004832088693548509
+ThreeFrame,3,2,-1,Frontoparietal,0.0015908899382870087
+ThreeFrame,3,2,-1,Limbic,0.0008876270118648655
+ThreeFrame,3,2,-1,Somatomotor,0.0016663979788324118
+ThreeFrame,3,2,-1,Unmapped Cortex,0.00016574239992830916
+ThreeFrame,3,2,-1,Ventral Attention,0.0013725407274892006
+ThreeFrame,3,2,-1,Visual,-0.0016193881273850906
+ThreeFrame,3,2,0,Default,0.00018954098085192266
+ThreeFrame,3,2,0,Dorsal Attention,0.0004012473894213042
+ThreeFrame,3,2,0,Frontoparietal,0.002208003752061759
+ThreeFrame,3,2,0,Limbic,0.001450409013391953
+ThreeFrame,3,2,0,Somatomotor,0.0003573632838320631
+ThreeFrame,3,2,0,Unmapped Cortex,0.000284174083582858
+ThreeFrame,3,2,0,Ventral Attention,0.0011159178159695668
+ThreeFrame,3,2,0,Visual,-0.0015996611160903392
+ThreeFrame,3,2,1,Default,0.0007939987942682015
+ThreeFrame,3,2,1,Dorsal Attention,2.8353929619839316e-05
+ThreeFrame,3,2,1,Frontoparietal,0.0018721885753292626
+ThreeFrame,3,2,1,Limbic,0.0014890179464418405
+ThreeFrame,3,2,1,Somatomotor,-0.0012516232695091187
+ThreeFrame,3,2,1,Unmapped Cortex,0.0002639491375418875
+ThreeFrame,3,2,1,Ventral Attention,0.0003502996298631045
+ThreeFrame,3,2,1,Visual,-0.0008285274642268507
+ThreeFrame,3,3,-1,Default,-0.00026138452168969413
+ThreeFrame,3,3,-1,Dorsal Attention,-0.000489887691681899
+ThreeFrame,3,3,-1,Frontoparietal,-0.00029764449905431806
+ThreeFrame,3,3,-1,Limbic,0.0035420628949490687
+ThreeFrame,3,3,-1,Somatomotor,0.003872841605635347
+ThreeFrame,3,3,-1,Unmapped Cortex,0.0004711247010339618
+ThreeFrame,3,3,-1,Ventral Attention,0.0014187236901096634
+ThreeFrame,3,3,-1,Visual,-0.0005069670636708984
+ThreeFrame,3,3,0,Default,-9.524422213940688e-06
+ThreeFrame,3,3,0,Dorsal Attention,0.0007123260381766403
+ThreeFrame,3,3,0,Frontoparietal,-0.000269052528810658
+ThreeFrame,3,3,0,Limbic,0.0030746059568665285
+ThreeFrame,3,3,0,Somatomotor,0.004293650521531046
+ThreeFrame,3,3,0,Unmapped Cortex,0.0012540651767900357
+ThreeFrame,3,3,0,Ventral Attention,0.0005913166916348216
+ThreeFrame,3,3,0,Visual,0.0025450665976603304
+ThreeFrame,3,3,1,Default,0.0004444068055576966
+ThreeFrame,3,3,1,Dorsal Attention,0.0018048317157657913
+ThreeFrame,3,3,1,Frontoparietal,7.42442353571271e-05
+ThreeFrame,3,3,1,Limbic,0.0010217874303854286
+ThreeFrame,3,3,1,Somatomotor,0.003174549354676894
+ThreeFrame,3,3,1,Unmapped Cortex,0.0015637904574061809
+ThreeFrame,3,3,1,Ventral Attention,-2.6699142677044028e-05
+ThreeFrame,3,3,1,Visual,0.004075974808053539
+ThreeFrame,4,1,-1,Default,-0.0031125492622539135
+ThreeFrame,4,1,-1,Dorsal Attention,-0.0022426318399782295
+ThreeFrame,4,1,-1,Frontoparietal,-0.005094740137155051
+ThreeFrame,4,1,-1,Limbic,0.0028413122827324272
+ThreeFrame,4,1,-1,Somatomotor,0.0031523214256971516
+ThreeFrame,4,1,-1,Unmapped Cortex,0.0014969482998622341
+ThreeFrame,4,1,-1,Ventral Attention,0.001367892785524394
+ThreeFrame,4,1,-1,Visual,0.012000017165954547
+ThreeFrame,4,1,0,Default,-0.0009406305753214234
+ThreeFrame,4,1,0,Dorsal Attention,-0.0018720344520053852
+ThreeFrame,4,1,0,Frontoparietal,-0.0036312973123133526
+ThreeFrame,4,1,0,Limbic,0.00464833912224371
+ThreeFrame,4,1,0,Somatomotor,0.002858862896747049
+ThreeFrame,4,1,0,Unmapped Cortex,0.002237675167777111
+ThreeFrame,4,1,0,Ventral Attention,0.002800416879909376
+ThreeFrame,4,1,0,Visual,0.010066102532149507
+ThreeFrame,4,1,1,Default,0.0018709963330857877
+ThreeFrame,4,1,1,Dorsal Attention,-0.00021662456692282873
+ThreeFrame,4,1,1,Frontoparietal,-0.00017727466652789199
+ThreeFrame,4,1,1,Limbic,0.00427621214044825
+ThreeFrame,4,1,1,Somatomotor,0.0015733585295340888
+ThreeFrame,4,1,1,Unmapped Cortex,0.002250224627708704
+ThreeFrame,4,1,1,Ventral Attention,0.0031473822827506374
+ThreeFrame,4,1,1,Visual,0.004019235308678167
+ThreeFrame,4,2,-1,Default,-0.00024347573118396683
+ThreeFrame,4,2,-1,Dorsal Attention,0.00027193177825786955
+ThreeFrame,4,2,-1,Frontoparietal,0.0005088154815551949
+ThreeFrame,4,2,-1,Limbic,-0.0005116280425419258
+ThreeFrame,4,2,-1,Somatomotor,0.0024365976163827074
+ThreeFrame,4,2,-1,Unmapped Cortex,0.0003478742384349615
+ThreeFrame,4,2,-1,Ventral Attention,0.002755401403196253
+ThreeFrame,4,2,-1,Visual,-0.0005183080063109048
+ThreeFrame,4,2,0,Default,0.0006797417155605164
+ThreeFrame,4,2,0,Dorsal Attention,-0.0004981359813901808
+ThreeFrame,4,2,0,Frontoparietal,0.0008532183652374246
+ThreeFrame,4,2,0,Limbic,0.0014486299754868709
+ThreeFrame,4,2,0,Somatomotor,0.0017267057538985751
+ThreeFrame,4,2,0,Unmapped Cortex,0.00025466133162775433
+ThreeFrame,4,2,0,Ventral Attention,0.002789406090229181
+ThreeFrame,4,2,0,Visual,-0.0010018307012750185
+ThreeFrame,4,2,1,Default,0.0015001486823405792
+ThreeFrame,4,2,1,Dorsal Attention,-0.0009763389712106975
+ThreeFrame,4,2,1,Frontoparietal,0.0009276446426455794
+ThreeFrame,4,2,1,Limbic,0.0026465703567603556
+ThreeFrame,4,2,1,Somatomotor,-0.0002526655323028681
+ThreeFrame,4,2,1,Unmapped Cortex,2.728961173845191e-05
+ThreeFrame,4,2,1,Ventral Attention,0.0012968664096657632
+ThreeFrame,4,2,1,Visual,-0.0008870929673573014
+ThreeFrame,4,3,-1,Default,-0.00031857867378049643
+ThreeFrame,4,3,-1,Dorsal Attention,-4.118640475536518e-05
+ThreeFrame,4,3,-1,Frontoparietal,0.0005194741740856766
+ThreeFrame,4,3,-1,Limbic,-0.0006486468133613518
+ThreeFrame,4,3,-1,Somatomotor,0.00138997794081661
+ThreeFrame,4,3,-1,Unmapped Cortex,-0.0002093962542633196
+ThreeFrame,4,3,-1,Ventral Attention,0.0004176830657092611
+ThreeFrame,4,3,-1,Visual,-0.001729422058721535
+ThreeFrame,4,3,0,Default,-0.0008560714199769017
+ThreeFrame,4,3,0,Dorsal Attention,-0.0016589187265156201
+ThreeFrame,4,3,0,Frontoparietal,-0.0005565331658157721
+ThreeFrame,4,3,0,Limbic,-0.0017349660564039845
+ThreeFrame,4,3,0,Somatomotor,-0.0003500299670061163
+ThreeFrame,4,3,0,Unmapped Cortex,-0.0010479278471990038
+ThreeFrame,4,3,0,Ventral Attention,-0.0012788603906284132
+ThreeFrame,4,3,0,Visual,-0.0013547897008538024
+ThreeFrame,4,3,1,Default,-0.0008076278147423618
+ThreeFrame,4,3,1,Dorsal Attention,-0.002576136896107769
+ThreeFrame,4,3,1,Frontoparietal,-0.001044177883193515
+ThreeFrame,4,3,1,Limbic,-0.0016124640593479901
+ThreeFrame,4,3,1,Somatomotor,-0.001908906068158167
+ThreeFrame,4,3,1,Unmapped Cortex,-0.001368553350130709
+ThreeFrame,4,3,1,Ventral Attention,-0.0022131728466566166
+ThreeFrame,4,3,1,Visual,-0.0007749879171751194
+ThreeFrame,4,4,-1,Default,-0.00022404489408710105
+ThreeFrame,4,4,-1,Dorsal Attention,0.0015857260823421554
+ThreeFrame,4,4,-1,Frontoparietal,0.004265501746527787
+ThreeFrame,4,4,-1,Limbic,0.0030124396997825587
+ThreeFrame,4,4,-1,Somatomotor,8.238021727132937e-05
+ThreeFrame,4,4,-1,Unmapped Cortex,-0.0002593841365652173
+ThreeFrame,4,4,-1,Ventral Attention,-0.002667312856639046
+ThreeFrame,4,4,-1,Visual,-0.005351358609488349
+ThreeFrame,4,4,0,Default,-0.0019999161075061633
+ThreeFrame,4,4,0,Dorsal Attention,0.004464615155217056
+ThreeFrame,4,4,0,Frontoparietal,0.0051522827671436405
+ThreeFrame,4,4,0,Limbic,-0.0009421285038496098
+ThreeFrame,4,4,0,Somatomotor,-0.0005320214050483337
+ThreeFrame,4,4,0,Unmapped Cortex,-0.0005835880632237653
+ThreeFrame,4,4,0,Ventral Attention,-0.002193624860997206
+ThreeFrame,4,4,0,Visual,-0.005022334718854745
+ThreeFrame,4,4,1,Default,-0.0034713979760785216
+ThreeFrame,4,4,1,Dorsal Attention,0.0053712555344378856
+ThreeFrame,4,4,1,Frontoparietal,0.003081249012874641
+ThreeFrame,4,4,1,Limbic,-0.004642549959683107
+ThreeFrame,4,4,1,Somatomotor,-0.0005631074247798826
+ThreeFrame,4,4,1,Unmapped Cortex,-0.0007046498942329477
+ThreeFrame,4,4,1,Ventral Attention,-0.000750187143610728
+ThreeFrame,4,4,1,Visual,-0.0018399940740116008
+ThreeFrame,5,1,-1,Default,0.003502421074670465
+ThreeFrame,5,1,-1,Dorsal Attention,0.000308149932607843
+ThreeFrame,5,1,-1,Frontoparietal,0.003178099971525981
+ThreeFrame,5,1,-1,Limbic,0.009915552624147379
+ThreeFrame,5,1,-1,Somatomotor,0.003517551554757395
+ThreeFrame,5,1,-1,Unmapped Cortex,0.003340391646290756
+ThreeFrame,5,1,-1,Ventral Attention,0.00400463527958063
+ThreeFrame,5,1,-1,Visual,0.0022465094978261083
+ThreeFrame,5,1,0,Default,0.002372463184018748
+ThreeFrame,5,1,0,Dorsal Attention,0.002718435444339624
+ThreeFrame,5,1,0,Frontoparietal,0.0010386796259565468
+ThreeFrame,5,1,0,Limbic,0.005649507931624297
+ThreeFrame,5,1,0,Somatomotor,0.002724871133626455
+ThreeFrame,5,1,0,Unmapped Cortex,0.0038059007897020304
+ThreeFrame,5,1,0,Ventral Attention,0.0009104571334443086
+ThreeFrame,5,1,0,Visual,0.007715165847302731
+ThreeFrame,5,1,1,Default,-0.0001478149719410735
+ThreeFrame,5,1,1,Dorsal Attention,0.003772963405993992
+ThreeFrame,5,1,1,Frontoparietal,-0.0017652538004501927
+ThreeFrame,5,1,1,Limbic,-0.002153753545471089
+ThreeFrame,5,1,1,Somatomotor,0.0005114379521844875
+ThreeFrame,5,1,1,Unmapped Cortex,0.0022897900680839056
+ThreeFrame,5,1,1,Ventral Attention,-0.0026014032851615922
+ThreeFrame,5,1,1,Visual,0.009630806192494297
+ThreeFrame,5,2,-1,Default,-0.0034102619902452837
+ThreeFrame,5,2,-1,Dorsal Attention,0.00234456130538736
+ThreeFrame,5,2,-1,Frontoparietal,0.002707034152197895
+ThreeFrame,5,2,-1,Limbic,-0.004885353811389305
+ThreeFrame,5,2,-1,Somatomotor,0.0007183531958399565
+ThreeFrame,5,2,-1,Unmapped Cortex,-0.0005539690303419464
+ThreeFrame,5,2,-1,Ventral Attention,0.0011582262669595702
+ThreeFrame,5,2,-1,Visual,-0.00029589286011533135
+ThreeFrame,5,2,0,Default,-0.0022282320662058474
+ThreeFrame,5,2,0,Dorsal Attention,0.0007908978589078528
+ThreeFrame,5,2,0,Frontoparietal,0.0005661230299498041
+ThreeFrame,5,2,0,Limbic,-0.005395382746166006
+ThreeFrame,5,2,0,Somatomotor,-0.0022532234295013424
+ThreeFrame,5,2,0,Unmapped Cortex,-0.0015267047786330834
+ThreeFrame,5,2,0,Ventral Attention,-0.001488027941558352
+ThreeFrame,5,2,0,Visual,-0.0014028289773726332
+ThreeFrame,5,2,1,Default,-0.0001787109346518718
+ThreeFrame,5,2,1,Dorsal Attention,-0.0009207913693763761
+ThreeFrame,5,2,1,Frontoparietal,-0.0017942212236127355
+ThreeFrame,5,2,1,Limbic,-0.003546263193538623
+ThreeFrame,5,2,1,Somatomotor,-0.003898687951642441
+ThreeFrame,5,2,1,Unmapped Cortex,-0.0016973925861664446
+ThreeFrame,5,2,1,Ventral Attention,-0.0030201068480808424
+ThreeFrame,5,2,1,Visual,-0.0018111595598148318
+ThreeFrame,5,3,-1,Default,-5.442314784329871e-05
+ThreeFrame,5,3,-1,Dorsal Attention,-0.0006865499320466535
+ThreeFrame,5,3,-1,Frontoparietal,-0.00044136845330576194
+ThreeFrame,5,3,-1,Limbic,0.0015414614032594328
+ThreeFrame,5,3,-1,Somatomotor,0.00037816701307087685
+ThreeFrame,5,3,-1,Unmapped Cortex,-0.0005569510853600161
+ThreeFrame,5,3,-1,Ventral Attention,-0.0010098448329981886
+ThreeFrame,5,3,-1,Visual,-0.0015276670976379753
+ThreeFrame,5,3,0,Default,0.0006399444125703081
+ThreeFrame,5,3,0,Dorsal Attention,-0.0017611567175460777
+ThreeFrame,5,3,0,Frontoparietal,0.00015427782713339758
+ThreeFrame,5,3,0,Limbic,0.001976397394908606
+ThreeFrame,5,3,0,Somatomotor,-0.0013200853434501712
+ThreeFrame,5,3,0,Unmapped Cortex,-0.0006643664773624131
+ThreeFrame,5,3,0,Ventral Attention,-0.0014249250893588654
+ThreeFrame,5,3,0,Visual,-0.0015560231054261148
+ThreeFrame,5,3,1,Default,0.00127180623504797
+ThreeFrame,5,3,1,Dorsal Attention,-0.002125341097454071
+ThreeFrame,5,3,1,Frontoparietal,0.0007734048653672094
+ThreeFrame,5,3,1,Limbic,0.0019554423836674706
+ThreeFrame,5,3,1,Somatomotor,-0.0023633822893247215
+ThreeFrame,5,3,1,Unmapped Cortex,-0.0003759567364315855
+ThreeFrame,5,3,1,Ventral Attention,-0.0011110339876393227
+ThreeFrame,5,3,1,Visual,-0.0008642228042112951
+ThreeFrame,5,4,-1,Default,9.211672718673444e-05
+ThreeFrame,5,4,-1,Dorsal Attention,0.0009032680201523336
+ThreeFrame,5,4,-1,Frontoparietal,0.003728149535069638
+ThreeFrame,5,4,-1,Limbic,-1.282147897417968e-05
+ThreeFrame,5,4,-1,Somatomotor,0.00422677249432107
+ThreeFrame,5,4,-1,Unmapped Cortex,0.00210247532977671
+ThreeFrame,5,4,-1,Ventral Attention,0.004734314214309573
+ThreeFrame,5,4,-1,Visual,0.002116382927950369
+ThreeFrame,5,4,0,Default,-0.002359658431999315
+ThreeFrame,5,4,0,Dorsal Attention,0.001372859930415008
+ThreeFrame,5,4,0,Frontoparietal,0.0026549051936986057
+ThreeFrame,5,4,0,Limbic,-8.82624049829653e-05
+ThreeFrame,5,4,0,Somatomotor,0.005094319054117167
+ThreeFrame,5,4,0,Unmapped Cortex,0.0016295563036663443
+ThreeFrame,5,4,0,Ventral Attention,0.005647283896994469
+ThreeFrame,5,4,0,Visual,0.0025983085981249703
+ThreeFrame,5,4,1,Default,-0.0036499951987771493
+ThreeFrame,5,4,1,Dorsal Attention,0.001218924907874779
+ThreeFrame,5,4,1,Frontoparietal,0.0005073430614709573
+ThreeFrame,5,4,1,Limbic,-5.9791618929965273e-05
+ThreeFrame,5,4,1,Somatomotor,0.0030534959201154936
+ThreeFrame,5,4,1,Unmapped Cortex,0.00027683297356710993
+ThreeFrame,5,4,1,Ventral Attention,0.0033360260231741204
+ThreeFrame,5,4,1,Visual,0.0016165994178302275
+ThreeFrame,5,5,-1,Default,-0.004241553186467698
+ThreeFrame,5,5,-1,Dorsal Attention,-0.002609615967180656
+ThreeFrame,5,5,-1,Frontoparietal,-0.007782066205770557
+ThreeFrame,5,5,-1,Limbic,-0.0036285370541237635
+ThreeFrame,5,5,-1,Somatomotor,0.0023428089009087183
+ThreeFrame,5,5,-1,Unmapped Cortex,-0.001745942689770756
+ThreeFrame,5,5,-1,Ventral Attention,-0.002866812186302564
+ThreeFrame,5,5,-1,Visual,0.0018326695860416617
+ThreeFrame,5,5,0,Default,-0.003389609362069514
+ThreeFrame,5,5,0,Dorsal Attention,-0.003066776442573981
+ThreeFrame,5,5,0,Frontoparietal,-0.00397865779443198
+ThreeFrame,5,5,0,Limbic,-0.0029755631730814702
+ThreeFrame,5,5,0,Somatomotor,0.0027427129002908232
+ThreeFrame,5,5,0,Unmapped Cortex,-0.0024651596858512254
+ThreeFrame,5,5,0,Ventral Attention,-6.326489200109209e-05
+ThreeFrame,5,5,0,Visual,-0.003626051253706076
+ThreeFrame,5,5,1,Default,-0.0007840145942375794
+ThreeFrame,5,5,1,Dorsal Attention,-0.0014844309850155465
+ThreeFrame,5,5,1,Frontoparietal,0.0023041426571601535
+ThreeFrame,5,5,1,Limbic,-0.000514995001689401
+ThreeFrame,5,5,1,Somatomotor,0.0022157081637206744
+ThreeFrame,5,5,1,Unmapped Cortex,-0.001717917811131355
+ThreeFrame,5,5,1,Ventral Attention,0.0031205535894410115
+ThreeFrame,5,5,1,Visual,-0.007055749119599158
+ThreeFrame,6,1,-1,Default,-0.007537594042330234
+ThreeFrame,6,1,-1,Dorsal Attention,0.004301396279256447
+ThreeFrame,6,1,-1,Frontoparietal,-0.0014812933620141494
+ThreeFrame,6,1,-1,Limbic,-0.007119642562622817
+ThreeFrame,6,1,-1,Somatomotor,0.00017470491112671712
+ThreeFrame,6,1,-1,Unmapped Cortex,-0.00149351640202331
+ThreeFrame,6,1,-1,Ventral Attention,-0.005502904157163412
+ThreeFrame,6,1,-1,Visual,0.0038665758719097676
+ThreeFrame,6,1,0,Default,-0.011590460038127078
+ThreeFrame,6,1,0,Dorsal Attention,0.004822741651757129
+ThreeFrame,6,1,0,Frontoparietal,-0.003967155677484004
+ThreeFrame,6,1,0,Limbic,-0.011497755667339363
+ThreeFrame,6,1,0,Somatomotor,-0.0006587019437191327
+ThreeFrame,6,1,0,Unmapped Cortex,-0.003078661150095933
+ThreeFrame,6,1,0,Ventral Attention,-0.006268461206080286
+ThreeFrame,6,1,0,Visual,0.00423229990475655
+ThreeFrame,6,1,1,Default,-0.009811802044643398
+ThreeFrame,6,1,1,Dorsal Attention,0.0024978251364842713
+ThreeFrame,6,1,1,Frontoparietal,-0.004680356637415092
+ThreeFrame,6,1,1,Limbic,-0.009974283952760349
+ThreeFrame,6,1,1,Somatomotor,-0.0018298385603074117
+ThreeFrame,6,1,1,Unmapped Cortex,-0.003324281293486591
+ThreeFrame,6,1,1,Ventral Attention,-0.004590454547997777
+ThreeFrame,6,1,1,Visual,0.002531751528912121
+ThreeFrame,6,2,-1,Default,-0.005324276833913965
+ThreeFrame,6,2,-1,Dorsal Attention,-0.00265750197289565
+ThreeFrame,6,2,-1,Frontoparietal,-0.0039169259455679286
+ThreeFrame,6,2,-1,Limbic,-0.00402316889812353
+ThreeFrame,6,2,-1,Somatomotor,0.00032972546545129746
+ThreeFrame,6,2,-1,Unmapped Cortex,-0.0026122625025554193
+ThreeFrame,6,2,-1,Ventral Attention,-0.0014990377596358112
+ThreeFrame,6,2,-1,Visual,-0.000396299790204193
+ThreeFrame,6,2,0,Default,-0.006640268651355195
+ThreeFrame,6,2,0,Dorsal Attention,-0.002882188280498396
+ThreeFrame,6,2,0,Frontoparietal,-0.0034269335330833904
+ThreeFrame,6,2,0,Limbic,-0.00615115346681769
+ThreeFrame,6,2,0,Somatomotor,-9.673137300689708e-05
+ThreeFrame,6,2,0,Unmapped Cortex,-0.0026813637576434527
+ThreeFrame,6,2,0,Ventral Attention,-0.00043979157659930094
+ThreeFrame,6,2,0,Visual,-0.000291733643117318
+ThreeFrame,6,2,1,Default,-0.005031002024522179
+ThreeFrame,6,2,1,Dorsal Attention,-0.0014823804460679828
+ThreeFrame,6,2,1,Frontoparietal,-0.0008594750180225583
+ThreeFrame,6,2,1,Limbic,-0.0055017497787768965
+ThreeFrame,6,2,1,Somatomotor,-0.00033129298432980024
+ThreeFrame,6,2,1,Unmapped Cortex,-0.0014210279917819082
+ThreeFrame,6,2,1,Ventral Attention,0.0009005660012312758
+ThreeFrame,6,2,1,Visual,-0.00028887758208029135
+ThreeFrame,6,3,-1,Default,-0.00031219976576353254
+ThreeFrame,6,3,-1,Dorsal Attention,-0.0010208034537022882
+ThreeFrame,6,3,-1,Frontoparietal,0.0003753387861565746
+ThreeFrame,6,3,-1,Limbic,0.002624526967720229
+ThreeFrame,6,3,-1,Somatomotor,0.0028458532418018704
+ThreeFrame,6,3,-1,Unmapped Cortex,0.0002833708474307085
+ThreeFrame,6,3,-1,Ventral Attention,0.0012492232199493051
+ThreeFrame,6,3,-1,Visual,-0.0012564697695727142
+ThreeFrame,6,3,0,Default,0.0007015507426430816
+ThreeFrame,6,3,0,Dorsal Attention,-0.0016646299502904767
+ThreeFrame,6,3,0,Frontoparietal,0.0007168319346803231
+ThreeFrame,6,3,0,Limbic,0.002048760503396817
+ThreeFrame,6,3,0,Somatomotor,0.0016628078515752009
+ThreeFrame,6,3,0,Unmapped Cortex,0.0003036472239557303
+ThreeFrame,6,3,0,Ventral Attention,0.0011167575853301974
+ThreeFrame,6,3,0,Visual,-0.0008994359622962714
+ThreeFrame,6,3,1,Default,0.0015463984138083258
+ThreeFrame,6,3,1,Dorsal Attention,-0.0015660825282204829
+ThreeFrame,6,3,1,Frontoparietal,0.0009912011692980902
+ThreeFrame,6,3,1,Limbic,0.0010092319914888697
+ThreeFrame,6,3,1,Somatomotor,-0.0003168057645302081
+ThreeFrame,6,3,1,Unmapped Cortex,0.00021913798330431015
+ThreeFrame,6,3,1,Ventral Attention,0.000673112095095578
+ThreeFrame,6,3,1,Visual,-0.0004069746202979867
+ThreeFrame,6,4,-1,Default,0.0032544046013059384
+ThreeFrame,6,4,-1,Dorsal Attention,-0.001784975685281462
+ThreeFrame,6,4,-1,Frontoparietal,0.001227040144850563
+ThreeFrame,6,4,-1,Limbic,0.00274122169212458
+ThreeFrame,6,4,-1,Somatomotor,0.0004396638708079151
+ThreeFrame,6,4,-1,Unmapped Cortex,0.0012541420984398342
+ThreeFrame,6,4,-1,Ventral Attention,-0.0007472560932637556
+ThreeFrame,6,4,-1,Visual,-0.00023276341238231336
+ThreeFrame,6,4,0,Default,0.003361817835494025
+ThreeFrame,6,4,0,Dorsal Attention,-0.0004681032712077812
+ThreeFrame,6,4,0,Frontoparietal,0.0024634385829728446
+ThreeFrame,6,4,0,Limbic,0.0040393531112500715
+ThreeFrame,6,4,0,Somatomotor,0.0007985773350453312
+ThreeFrame,6,4,0,Unmapped Cortex,0.0009048229760799609
+ThreeFrame,6,4,0,Ventral Attention,0.0010808206266650678
+ThreeFrame,6,4,0,Visual,-0.0036043184875930497
+ThreeFrame,6,4,1,Default,0.0018555879721219991
+ThreeFrame,6,4,1,Dorsal Attention,0.0008895510003510758
+ThreeFrame,6,4,1,Frontoparietal,0.0022199224309022046
+ThreeFrame,6,4,1,Limbic,0.003291747847283899
+ThreeFrame,6,4,1,Somatomotor,-1.2545970749299387e-05
+ThreeFrame,6,4,1,Unmapped Cortex,-0.00012764949512505922
+ThreeFrame,6,4,1,Ventral Attention,0.0012761094820574377
+ThreeFrame,6,4,1,Visual,-0.00529686629624989
+ThreeFrame,6,5,-1,Default,0.0007655742142705118
+ThreeFrame,6,5,-1,Dorsal Attention,0.002770532041043479
+ThreeFrame,6,5,-1,Frontoparietal,0.0025734601248831156
+ThreeFrame,6,5,-1,Limbic,-0.00102753606963503
+ThreeFrame,6,5,-1,Somatomotor,-0.0012082408420372513
+ThreeFrame,6,5,-1,Unmapped Cortex,0.0012707854538312991
+ThreeFrame,6,5,-1,Ventral Attention,0.0015720961484099983
+ThreeFrame,6,5,-1,Visual,0.004050262651281009
+ThreeFrame,6,5,0,Default,0.0026675402150827775
+ThreeFrame,6,5,0,Dorsal Attention,0.0015907904789707495
+ThreeFrame,6,5,0,Frontoparietal,0.002752309638795418
+ThreeFrame,6,5,0,Limbic,0.001628877999982516
+ThreeFrame,6,5,0,Somatomotor,-0.005247745899736836
+ThreeFrame,6,5,0,Unmapped Cortex,0.0005796891871106837
+ThreeFrame,6,5,0,Ventral Attention,-0.003875946100003224
+ThreeFrame,6,5,0,Visual,0.003886420435725833
+ThreeFrame,6,5,1,Default,0.0034377068879594174
+ThreeFrame,6,5,1,Dorsal Attention,0.00014576830772829383
+ThreeFrame,6,5,1,Frontoparietal,0.0017759443600367962
+ThreeFrame,6,5,1,Limbic,0.0033775163475831442
+ThreeFrame,6,5,1,Somatomotor,-0.005444522287119427
+ThreeFrame,6,5,1,Unmapped Cortex,0.00015097377953099387
+ThreeFrame,6,5,1,Ventral Attention,-0.006454508425621881
+ThreeFrame,6,5,1,Visual,0.003100690644175799
+ThreeFrame,6,6,-1,Default,0.0029627382080817956
+ThreeFrame,6,6,-1,Dorsal Attention,0.0010748205065103259
+ThreeFrame,6,6,-1,Frontoparietal,0.001974218927131667
+ThreeFrame,6,6,-1,Limbic,0.0038802836354986723
+ThreeFrame,6,6,-1,Somatomotor,0.004822976967934389
+ThreeFrame,6,6,-1,Unmapped Cortex,0.002101931077866698
+ThreeFrame,6,6,-1,Ventral Attention,0.006329953598355825
+ThreeFrame,6,6,-1,Visual,-0.0007971787636228185
+ThreeFrame,6,6,0,Default,0.0026930782523477475
+ThreeFrame,6,6,0,Dorsal Attention,-0.0002514989305926433
+ThreeFrame,6,6,0,Frontoparietal,0.0008118018418070913
+ThreeFrame,6,6,0,Limbic,0.004963411190106083
+ThreeFrame,6,6,0,Somatomotor,0.004762236072674319
+ThreeFrame,6,6,0,Unmapped Cortex,0.0017583617814495467
+ThreeFrame,6,6,0,Ventral Attention,0.0064155600401064345
+ThreeFrame,6,6,0,Visual,-0.0007445665565386846
+ThreeFrame,6,6,1,Default,0.0009613806690074738
+ThreeFrame,6,6,1,Dorsal Attention,-0.0009352638608647764
+ThreeFrame,6,6,1,Frontoparietal,-0.0007540918989946789
+ThreeFrame,6,6,1,Limbic,0.003071942321451503
+ThreeFrame,6,6,1,Somatomotor,0.0023034571152472805
+ThreeFrame,6,6,1,Unmapped Cortex,0.0005792783147309576
+ThreeFrame,6,6,1,Ventral Attention,0.0034999490152138055
+ThreeFrame,6,6,1,Visual,-0.00014223760585505626

@@ -1,0 +1,31 @@
+{
+  "software": {
+    "python": "3.12.7",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "sklearn": "1.5.1"
+  },
+  "input_models": [
+    {
+      "route": "SingleFrame",
+      "N": 11900,
+      "D": 78,
+      "segments": 308,
+      "input_sha256": "f26e2ed7af83016d4ee40597e9ed46d72aa2417cddb72d54f3778a02f979c37d",
+      "model_sha256": "4d165afc9ebe1943cb0b73238b9c6ab9d0905b61909ee34eeadb8acca9514962"
+    },
+    {
+      "route": "ThreeFrame",
+      "N": 11323,
+      "D": 234,
+      "segments": 242,
+      "input_sha256": "97d27d6452a04c3eca5efdb078ed1c7da566f24738049a0614bb922c505ca19b",
+      "model_sha256": "dcf1cb974b55a189130301de43649c639b437280acfa90d6c3db59a8e57b9d30"
+    }
+  ],
+  "clinical_sha256": "99662dc4624146349613517630685f5d4ac606ffec4f6cc1ba7e96c540f196d7",
+  "clinical_strict_same_day": 21,
+  "scans_sha256": "018900f8fe93b21e89db0a13362c3efa9e331824d224e6964b1c4b656075aaf7",
+  "vb_sha256": "ad125dffadebad9db94742bfbac6d055d95595afaabd0c6d30ed6459ecf5f80b",
+  "network_mapping_sha256": "2d9aad4efd04db4ae7f374ca55099b4a1f4887874aff515603500dbeeb3c357b"
+}
