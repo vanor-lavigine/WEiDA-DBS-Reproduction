@@ -1,0 +1,9 @@
+model,contrast,level,tested,significant
+singleframe,ON_OFF,scan,57,0
+singleframe,ON_OFF,_Edges,171075,0
+singleframe,OFF_HC,scan,76,0
+singleframe,OFF_HC,_Edges,228192,3
+threeframe,ON_OFF,scan,57,0
+threeframe,ON_OFF,_Edges,170586,0
+threeframe,OFF_HC,scan,76,0
+threeframe,OFF_HC,_Edges,228207,1
