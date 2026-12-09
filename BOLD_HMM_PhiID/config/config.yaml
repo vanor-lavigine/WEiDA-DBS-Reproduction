@@ -1,0 +1,9 @@
+{
+  "minimum_pairs": 40,
+  "seed": 20261209,
+  "surrogates": 1000,
+  "condition_limit": 10000000000,
+  "reference": "6c5f2e9d33c985efbdf875d45cb5a2a6a5cdbf44",
+  "correction": "Holm over four states x nonduplicated metrics within model/contrast; edge Holm across all pairs/states/nonduplicated metrics within model/contrast",
+  "null": "39 fixed randomly paired ROIs covering all 78; subject-equal means per group, four states and Global; independent segment-wise Fourier surrogates"
+}
