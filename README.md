@@ -1,4 +1,10 @@
-# WEiDA-DBS Reproduction
+# stn不同脑状态
+
+## HMM 状态
+
+STN-DBS 相对相位 WEiDA-TDE-HMM 实验使用 65 次静息态 BOLD 扫描，在共同状态空间中比较 DBS ON、OFF 和健康对照。四状态主分析中，组间差异及转移与运动总分改善的关联均未通过预定的多重比较校正。
+
+[实验主报告](https://github.com/vanor-lavigine/stn-brain-states/blob/experiment/weida-tde-hmm-20261208/BOLD_Phase_WEiDA_TDE_HMM/reports/WEiDA_TDE_HMM_Main_Report.md) · [统计结果](https://github.com/vanor-lavigine/stn-brain-states/blob/experiment/weida-tde-hmm-20261208/BOLD_Phase_WEiDA_TDE_HMM/reports/WEiDA_TDE_HMM_Statistical_Report.md) · [复现步骤](https://github.com/vanor-lavigine/stn-brain-states/blob/experiment/weida-tde-hmm-20261208/BOLD_Phase_WEiDA_TDE_HMM/README.md)
 
 ## 最新微状态总结
 
