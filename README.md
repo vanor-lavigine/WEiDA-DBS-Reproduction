@@ -1,4 +1,17 @@
-# WEiDA-DBS Reproduction
+# stn不同脑状态
+
+## HMM 状态报告版本
+
+两个 BOLD 版本均使用同一批 25 名患者的 DBS ON/OFF 扫描和 15 名健康对照，分别拟合一套 K=4 模型。S1–S4 是各版本内部的状态编号。三帧主报告提供了在共同有效 TR 上与单帧模型的匹配结果。
+
+| 实验版本 | 每个观测的输入 | 报告 |
+|---|---|---|
+| BOLD v1 · 单帧 | 当前 TR 的 78 区实值 BOLD，共 11,900 帧 | [单帧主报告](BOLD_SingleFrame_HMM/reports/BOLD_SingleFrame_HMM_Main_Report.md) |
+| BOLD v2 · 三帧 | 前、中、后三个 TR 的实值 BOLD，234 维，共 11,323 个中心帧 | [三帧主报告与单帧对照](BOLD_ThreeFrame_HMM/reports/BOLD_ThreeFrame_HMM_Main_Report.md) · [同一拟合按 WEiDA 统计方法复算](BOLD_ThreeFrame_HMM/reports/BOLD_ThreeFrame_HMM_WEiDA_Statistics.md) |
+
+两版主报告均按临床终点对 16 条转移做 BH16。三帧 WEiDA 复算报告按每个影像指标对 5 个临床终点做 BH5，并按 FO 筛选组间转移。
+
+[相对相位 WEiDA-TDE-HMM 基线报告](BOLD_Phase_WEiDA_TDE_HMM/reports/WEiDA_TDE_HMM_Main_Report.md)
 
 ## 最新微状态总结
 
