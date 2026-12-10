@@ -1,0 +1,18 @@
+{
+  "AAL78": {
+    "scans": 110,
+    "patients": 11,
+    "original_center_clock_verified": 21473,
+    "adjacent_opportunities": 21151,
+    "clinical_rows": 216,
+    "holm9_hits": 0
+  },
+  "Schaefer400": {
+    "scans": 110,
+    "patients": 11,
+    "original_center_clock_verified": 21473,
+    "adjacent_opportunities": 21151,
+    "clinical_rows": 216,
+    "holm9_hits": 0
+  }
+}

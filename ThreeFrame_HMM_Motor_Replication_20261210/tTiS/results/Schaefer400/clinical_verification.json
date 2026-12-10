@@ -1,0 +1,10 @@
+{
+  "clinical_sha256": "bbe692cc790f8b8e63ab8626ef930b0f5af77dc45c231e2a104609e3f5fd84dc",
+  "model_sha256": "412a1950bef56275dcf2d0bbae5e60b0f1024531ecae5b0c20b8fcb9d1d042c5",
+  "permutations": 9999,
+  "permutation_seed": 20261209,
+  "tests": 216,
+  "testable": 216,
+  "holm9_below_05": 0,
+  "independent_scan_recount": true
+}

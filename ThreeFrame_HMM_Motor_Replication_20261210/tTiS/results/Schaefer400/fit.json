@@ -1,0 +1,38 @@
+{
+  "commit": "0347e34031a3d3bc4b7360023d2f6fc05b6583a6",
+  "seed": 260812,
+  "k": 3,
+  "atlas": "Schaefer400",
+  "cohort": "tTiS",
+  "threads": 8,
+  "scans_sha256": "250b8de5ac25d2f5598f5f5914bd5d2f9108c4389cec760f1615b2bae37c8221",
+  "rois_sha256": "773706e3bb9ee3fb85e0a3169133ae107bf4e949c62f81e65c737558757f43f0",
+  "feature_sha256": "5d1cbe27156ccd12acbe4222d6a7bed121b231c1b2a287e605a5028032d1f35c",
+  "lengths_sha256": "0f4c4caaef3e5c24ec60b4255dcdaa4a836a647aa7507ea2072dec56a5592413",
+  "n_scans": 110,
+  "n_subjects": 11,
+  "n_centers": 21473,
+  "features": 1200,
+  "segments": 322,
+  "opportunities": 21151,
+  "iterations": 31,
+  "converged": true,
+  "elbo": -6949631.553295961,
+  "cov_condition_numbers": [
+    20542.66672535493,
+    26567.6334327887,
+    20398.172909811692
+  ],
+  "posterior_occupancy": [
+    0.2348519817937207,
+    0.5242384315265518,
+    0.24090958667973364
+  ],
+  "hard_occupancy": [
+    0.2348530712988404,
+    0.5242397429329856,
+    0.240907185768174
+  ],
+  "runtime_seconds": 54.66,
+  "model_sha256": "412a1950bef56275dcf2d0bbae5e60b0f1024531ecae5b0c20b8fcb9d1d042c5"
+}
