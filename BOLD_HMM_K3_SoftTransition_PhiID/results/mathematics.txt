@@ -1,0 +1,17 @@
+test_continuous (test_math.Math.test_continuous) ... ok
+test_discrete (test_math.Math.test_discrete) ... ok
+test_missing (test_math.Math.test_missing) ... ok
+test_mixed (test_math.Math.test_mixed) ... ok
+test_poset (test_math.Math.test_poset) ... ok
+test_raw_pipeline (test_math.Math.test_raw_pipeline) ... ok
+test_constant_state_limit (__main__.SoftMath.test_constant_state_limit) ... ok
+test_cpu_density_and_marginals (__main__.SoftMath.test_cpu_density_and_marginals) ... ok
+test_degenerate_and_underflow_diagnostics (__main__.SoftMath.test_degenerate_and_underflow_diagnostics) ... ok
+test_one_hot_direct_groups (__main__.SoftMath.test_one_hot_direct_groups) ... ok
+test_permutations_and_signed_inversion (__main__.SoftMath.test_permutations_and_signed_inversion) ... ok
+test_xi_enumeration (__main__.SoftMath.test_xi_enumeration) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.481s
+
+OK

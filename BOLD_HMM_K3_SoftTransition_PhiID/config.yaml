@@ -1,0 +1,37 @@
+experiment: BOLD_HMM_K3_SoftTransition_PhiID
+reference: 0347e34031a3d3bc4b7360023d2f6fc05b6583a6
+model: {route: ThreeFrame, k: 3, seed: 260812, atlas: AAL78, d: 234, train_scans: 65, patients: 25, hc: 15, iterations: 150, tol: 0.0001, tr_seconds: 2.1}
+validation: {atol: 1.0e-8, rtol: 1.0e-6, marginal_atol: 1.0e-8, lattice_atol: 1.0e-10}
+lag: 1
+state_order: [1, 2, 3]
+signal: raw_filtered_center_before_embedding_standardization
+primary_edge: F_soft
+support: {expected_min: 10, kish_min: 10, rule: flag_only}
+estimator: {lambda_cov: 0.10, ridge_rel: 1.0e-6, pilot_lambdas: [0.05, 0.20], log: natural, units: nat}
+mi_sources: [V, S, VS]
+mi_targets: [V, S, VS]
+atoms: [R, U_V, U_S, Syn]
+pilot_pairs:
+  - [Precentral_L, Precentral_R]
+  - [Precentral_L, Parietal_Inf_L]
+  - [Insula_L, Paracentral_Lobule_L]
+integration:
+  seeds: [260812, 260813, 260814, 260815]
+  samples: [1024, 4096, 16384]
+  maximum_refinement: 65536
+  rule: "For all 9 MI and 16 atoms SE <= max(0.001, 0.01*abs(value)); every pilot uses at least 4096. Report successive differences separately. Reject unresolved rows at the cap."
+  abs_tol: 0.001
+  rel_tol: 0.01
+  design: "Scrambled Sobol-4. Each base seed spawns a fixed independent stream per cell. Gaussian self-log terms integrated analytically; common samples for all mixture corrections."
+  batch_pairs: 256
+  pilot_gate: "All 150 soft and 150 matched hard fits at lambda 0.10 must pass numerical and reconstruction checks. Low support alone does not veto."
+  full_support: "Use patients with nonempty paired valid sets; intersect all included scans. No outcome-based selections."
+statistics:
+  endpoints: [total, gait_balance, rigidity, tremor, bradykinesia]
+  phi_endpoints: [total, tremor]
+  permutations: 9999
+  seed: 20261209
+  test: two_sided_spearman_average_ranks
+  families: [Holm9, Holm45, Holm16, Holm32]
+  constant: NA
+  missing_in_holm: count_as_one_retain_NA

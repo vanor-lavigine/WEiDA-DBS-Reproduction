@@ -1,0 +1,14 @@
+{
+  "count": 223,
+  "inventory_sha256": "c284951d1fa6d504a62c01f2181c3ea2649809029a021a87ea58c60a09f56ba1",
+  "training": {
+    "seed": 260812,
+    "model_sha256": "e974035dd9dbbb3889b8dbc1a6b0e9986d6d7266659ea81de9c8bffbdd999bb2",
+    "fit_sha256": "22909a8e8ff93ee3f1fe4b738af740b8df3a2b0266c8b3d1b569647d3824a9c0",
+    "input_sha256": "97d27d6452a04c3eca5efdb078ed1c7da566f24738049a0614bb922c505ca19b"
+  },
+  "clinical_sha256": "99662dc4624146349613517630685f5d4ac606ffec4f6cc1ba7e96c540f196d7",
+  "vb": "ad125dffadebad9db94742bfbac6d055d95595afaabd0c6d30ed6459ecf5f80b",
+  "old_report_matches_git": true,
+  "reference": "0347e34031a3d3bc4b7360023d2f6fc05b6583a6"
+}

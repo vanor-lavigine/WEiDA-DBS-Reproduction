@@ -1,0 +1,28 @@
+{
+  "recorded": "2026-12-10T15:39:03.185999+08:00",
+  "stage": "recovery",
+  "commit": "04743907d438612cc21c7a3fc0c6874dd4ee07fc",
+  "reference": "0347e34031a3d3bc4b7360023d2f6fc05b6583a6",
+  "python": "3.12.7",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "dependencies": {
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "pandas": "2.2.2",
+    "hmmlearn": "0.3.3",
+    "scikit-learn": "1.5.1",
+    "matplotlib": "3.9.2",
+    "PyYAML": "6.0.1"
+  },
+  "files": {
+    "common.py": "54e441fb9d0839bf44aa6deea38a759378c283eff663f7d8de9520d789d05e51",
+    "config.yaml": "c64a7656560f6dc3c6b47e5485a75d07ff2ab66e588e8fd6390b3bc3f6a905bb",
+    "information.py": "0b94e8f6e2ea53d19775de2fa7132efe6b75bc5ef6a4a378ec66c337d88ff984",
+    "mixture.cu": "ea75d44d92f85aee05ec45755bb0fe61e3d13dc13e3b5f9d9f3448402729498c",
+    "Protocol.md": "c1f12e54e4989bd2ab6670b452d07009a8e7a4d081a51e42b7f6bd1d541c86d6",
+    "restore.py": "838fd8108887bb887cdd772ec2647a0924afca85fb99ed3c6ae5afd243e7fb5e",
+    "run.py": "9ed48e927d7eca457a2368f5456b0dbc823e8c628d374d255561adbc7012fe04",
+    "test_numerics.py": "b5b489afbf3804e317c7a29ac43c3fbb299f6ebf35ff8ae407648e6d25af331b",
+    "transition.py": "9633cf6ebb974ec1c6f37715191a034421d139c669e94a8dab98c485c9ae677f"
+  }
+}

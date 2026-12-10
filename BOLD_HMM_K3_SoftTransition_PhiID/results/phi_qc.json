@@ -1,0 +1,29 @@
+{
+  "computed": 150150,
+  "complete_scans": 50,
+  "complete_patients": 25,
+  "expected": 150150,
+  "status_reasons": {},
+  "all_cells_adequate_scans": 0,
+  "min_cov_eigenvalue": 0.00026757981653796603,
+  "max_cov_condition": 20729.647382456962,
+  "max_lattice_error": 6.661338147750939e-16,
+  "max_SE_ratio": 0.9999316888920469,
+  "max_MI_violation_ratio": 0.0033160525222901177,
+  "max_numerical_SE": 0.0042261625022895636,
+  "counts_by_points": {
+    "1024": 143071,
+    "4096": 6928,
+    "16384": 151
+  },
+  "high_counts_by_points": {
+    "4096": 149987,
+    "16384": 163
+  },
+  "high_accepted": 150150,
+  "matrix_count": 1250,
+  "negative_atoms": 695264,
+  "included_patients": 25,
+  "common_pairs": 3003,
+  "common_coverage": 1.0
+}

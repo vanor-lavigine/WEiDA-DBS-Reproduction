@@ -1,0 +1,24 @@
+{
+  "state": "verified",
+  "timestamp": "2026-12-10T15:49:40.924828+08:00",
+  "commit": "04743907d438612cc21c7a3fc0c6874dd4ee07fc",
+  "fingerprint": "5060f1d8caa5d3aaa2684266c8158e6d6918cfd915d9136c4b66fa2fce8e70a1",
+  "inputs_checked": 223,
+  "tests": 12,
+  "patient_pairs": 25,
+  "scans": 50,
+  "common_roi_pairs": 3003,
+  "verified_scan_pairs": 150150,
+  "verified_symmetric_matrices": 1250,
+  "recomputed_tests": {
+    "hard": 45,
+    "soft": 45,
+    "phi_motor": 32,
+    "phi_transition": 16
+  },
+  "report_count": 8,
+  "figure_count": 3,
+  "build_sha256": "e1fefc0d02e238a18b3cfeaee5d48bf6a3eccf7c42490f8e07343bc84fde28a7",
+  "posterior_sha256": "d3322cd1ab87760740c46086b1d1d64ce48c13b08fb23da4c305825d89857e9a",
+  "public_output_list_sha256": "67d8c1783d51206cb29c700a3b63e1804e3c3a0816a0a17d8c9a47d5e78baf2d"
+}
