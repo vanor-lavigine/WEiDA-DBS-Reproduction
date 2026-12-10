@@ -1,0 +1,33 @@
+name: STN-DBS ThreeFrame K3 Motor Network-specific PhiID
+reference: 18da1fd0e9965090290e5a22e5870182b3615fc0
+baseline: BOLD_HMM_K3_SoftTransition_PhiID
+fingerprint: 5060f1d8caa5d3aaa2684266c8158e6d6918cfd915d9136c4b66fa2fce8e70a1
+model: {route: ThreeFrame, k: 3, seed: 260812, atlas: AAL78, tr_seconds: 2.1, patients: 25}
+lag: 1
+posterior: xi
+estimator: {lambda_cov: 0.10, ridge_rel: 1.0e-6, log: natural, units: nat}
+redundancy: MMI
+atoms: [R, U_V, U_S, Syn]
+motor:
+  Precentral_L: 0
+  Precentral_R: 1
+  Supp_Motor_Area_L: 18
+  Supp_Motor_Area_R: 19
+  Postcentral_L: 52
+  Postcentral_R: 53
+  Paracentral_Lobule_L: 64
+  Paracentral_Lobule_R: 65
+pair_counts: {MM: 28, MO: 560, OO: 2415}
+endpoints: [total, tremor, gait_balance, rigidity, bradykinesia]
+primary: [total, tremor]
+permutations: 199999
+bootstrap: 10000
+random_sets: 10000
+seed: 20261210
+atol: 1.0e-10
+alpha: 0.05
+families:
+  paired: {Specific: 16, per_network: 16, pooled_networks: 48, pooled_supplemental: 48, GLOBAL: 16}
+  motor: {per_endpoint_group: 16, Specific_primary: 32, Specific_expanded: 80, networks: 240, GLOBAL_reference: 32, GLOBAL_expanded: 80}
+  F32: {per_group: 16, pooled: 64}
+  cmi: {each_BCD: 3, each_BCD_motor: 15, networks: 9, networks_motor: 45, A: 1, A_motor: 5}

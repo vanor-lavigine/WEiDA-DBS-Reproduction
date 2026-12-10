@@ -1,0 +1,25 @@
+{
+  "started": "2026-12-10T17:06:07+08:00",
+  "finished": "2026-12-10T17:06:40+08:00",
+  "seconds": 33.092,
+  "subprocesses": {
+    "freeze": 0.802,
+    "aggregate": 2.892,
+    "inference": 3.738,
+    "spatial": 1.757,
+    "validate": 3.596,
+    "figures": 19.178,
+    "reports": 1.129
+  },
+  "python": "3.12.7",
+  "libraries": {
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "pandas": "2.2.2",
+    "statsmodels": "0.14.2",
+    "matplotlib": "3.9.2",
+    "threadpoolctl": "3.5.0",
+    "pyyaml": "6.0.1",
+    "Pillow": "10.4.0"
+  }
+}
