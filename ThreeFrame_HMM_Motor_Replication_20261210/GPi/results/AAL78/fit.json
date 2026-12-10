@@ -1,0 +1,38 @@
+{
+  "commit": "0347e34031a3d3bc4b7360023d2f6fc05b6583a6",
+  "seed": 260812,
+  "k": 3,
+  "atlas": "AAL78",
+  "cohort": "GPi",
+  "threads": 3,
+  "scans_sha256": "e377823d4a9d5424ddc38166eb4fdd80edb3bb3efca38c26c5a70df1a4ce1a43",
+  "rois_sha256": "f5e8839d9c3c135155cfbee21bf01a9097b1aeb5212f11e311b26e9bc6f5b006",
+  "feature_sha256": "6050538906b74494996da0dbc17350796916a7cfbfb3cceb4d891b30c3958f3e",
+  "lengths_sha256": "552d8f543700e0d48dd4062c7b21ebd008c8c1933a9360c8da1ba1c74cff5a80",
+  "n_scans": 52,
+  "n_subjects": 26,
+  "n_centers": 9601,
+  "features": 234,
+  "segments": 170,
+  "opportunities": 9431,
+  "iterations": 38,
+  "converged": true,
+  "elbo": -1104385.6538473472,
+  "cov_condition_numbers": [
+    7326.311563417323,
+    9246.332167115992,
+    6458.268623699845
+  ],
+  "posterior_occupancy": [
+    0.23528655568498394,
+    0.5308212234214353,
+    0.23389222089358505
+  ],
+  "hard_occupancy": [
+    0.23528799083428809,
+    0.5308821997708572,
+    0.2338298093948547
+  ],
+  "runtime_seconds": 4.17,
+  "model_sha256": "c3ade029adf033b4bf9f21c5abad925e35a02ec7642432ede888ba36151530f2"
+}

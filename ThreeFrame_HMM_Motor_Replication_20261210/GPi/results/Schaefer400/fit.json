@@ -1,0 +1,38 @@
+{
+  "commit": "0347e34031a3d3bc4b7360023d2f6fc05b6583a6",
+  "seed": 260812,
+  "k": 3,
+  "atlas": "Schaefer400",
+  "cohort": "GPi",
+  "threads": 6,
+  "scans_sha256": "44f8865816d7ecda3bd0094e52c12f9b01fd9bf82582c0564ae3d4d0b66179b0",
+  "rois_sha256": "773706e3bb9ee3fb85e0a3169133ae107bf4e949c62f81e65c737558757f43f0",
+  "feature_sha256": "2bdbede1d14da2ac28a139c6260ef30ab38676d210a04476de177a2966e0435b",
+  "lengths_sha256": "552d8f543700e0d48dd4062c7b21ebd008c8c1933a9360c8da1ba1c74cff5a80",
+  "n_scans": 52,
+  "n_subjects": 26,
+  "n_centers": 9601,
+  "features": 1200,
+  "segments": 170,
+  "opportunities": 9431,
+  "iterations": 18,
+  "converged": true,
+  "elbo": -5121914.300478617,
+  "cov_condition_numbers": [
+    7035.097869372473,
+    9158.636483089658,
+    8231.190570515779
+  ],
+  "posterior_occupancy": [
+    0.2627850442222697,
+    0.4056870465791896,
+    0.3315279091985359
+  ],
+  "hard_occupancy": [
+    0.2627851265493178,
+    0.4056869076137902,
+    0.331527965836892
+  ],
+  "runtime_seconds": 23.3,
+  "model_sha256": "e489ec7ee882f778a3d9fac69495410fa8338d729951a48b628f1f625e9e5a65"
+}

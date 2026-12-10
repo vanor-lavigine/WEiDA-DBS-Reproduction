@@ -1,0 +1,11 @@
+{
+  "reference_commit": "0347e34031a3d3bc4b7360023d2f6fc05b6583a6",
+  "replayed_scans": 50,
+  "spearman_rows": 45,
+  "holm9_rows": 45,
+  "gait_max_stat_rows": 9,
+  "filter_F0_equivalence": true,
+  "fd_threshold_boundaries": true,
+  "gap_recount": true,
+  "constant_missing": true
+}

@@ -1,0 +1,16 @@
+contrast,endpoint,n,edges,testable,holm9_below_05,max9_below_05
+ON_minus_OFF,arising,26,9,9,0,0
+ON_minus_OFF,bradykinesia,26,9,9,0,0
+ON_minus_OFF,facial_expression,26,9,9,0,0
+ON_minus_OFF,gait,26,9,9,0,0
+ON_minus_OFF,gait_balance,26,9,9,0,0
+ON_minus_OFF,gait_freezing,26,9,9,0,0
+ON_minus_OFF,kinetic_tremor,26,9,9,0,0
+ON_minus_OFF,postural_stability,26,9,9,0,0
+ON_minus_OFF,postural_tremor,26,9,9,0,0
+ON_minus_OFF,posture,26,9,9,0,0
+ON_minus_OFF,rest_tremor,26,9,9,0,0
+ON_minus_OFF,rigidity,26,9,9,0,0
+ON_minus_OFF,speech,26,9,9,0,0
+ON_minus_OFF,total,26,9,9,0,0
+ON_minus_OFF,tremor,26,9,9,0,0
